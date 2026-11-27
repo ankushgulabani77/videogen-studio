@@ -1,119 +1,99 @@
 ---
 name: ankush
-description: Master human documentary act production engine for Dreams Untold (@Dreamsuntoldyt). Enforces the Ankushskills + Ankushskillmg + Bloomberg Originals standard. Use when the user types /ankush or asks to produce an act for a new or ongoing documentary with a reference video link and act number.
+description: Master Fast-Growth Tech & Human Documentary Production Engine v2.0 for Dreams Untold (@Dreamsuntoldyt). Enforces Copyright-Safe Primary Sourcing, Interactive UI Screen Proof, High-CTR Capability Hooks, and the Zero Render Gate.
 ---
 
-# /ankush — Master Human Documentary Production Engine
+# /ankush v2.0 — Fast-Growth & Copyright-Safe Production Engine
 **Channel Standard**: Dreams Untold (`@Dreamsuntoldyt`)  
-**Methodology**: Ankushskills + Ankushskillmg + Bloomberg Originals Pattern  
-**Core Doctrine**: High-retention, broadcast-grade investigative documentaries built from authentic research, verified soundbites, and 100% face-free cinematic B-roll under narration.
+**Core Shift (v2.0)**: Empirically tuned to `@Dreamsuntoldyt`'s breakout winners (`GPT-6.1 Terra` 4.2K, `RTX Spark` 1.8K, `Claude Duet` 1.1K) while eliminating corporate-history slow openers (`<80` views) and mixed-niche detours (`<15` views).  
+**Safety Guarantee**: 100% Copyright-Safe Music, 100% Self-Owned UI/Code Visuals + Short Transformative Primary-Source Excerpts Only (ZERO external YouTubers, ZERO creator tutorial lifts).
 
 ---
 
 ## 1. HOW TO INVOKE `/ankush`
 
-Whenever the user invokes `/ankush`, parse the arguments into one of two workflows:
-
-### Scenario A: Starting a NEW Documentary Project
-**User Input**:
+### Scenario A: Starting a NEW Video Project
+```text
+/ankush act 1 <REFERENCE_YOUTUBE_URL_OR_TOPIC>
 ```
-/ankush act 1 <REFERENCE_YOUTUBE_URL>
-```
-*Example*: `/ankush act 1 https://www.youtube.com/watch?v=k1zS_523uoc`
-
 **Agent Execution**:
-1. Identify the documentary subject from the URL and initialize project assets in `public/<project>/` and `scratch/<project>/`.
-2. Extract the reference video transcript and subtitle cues via `yt-dlp`.
-3. Map out the full multi-act documentary arc (Acts 1 through 6) based on the reference video's investigative structure, modernizing all metrics and facts to today's date.
-4. Execute the 7-Step Pipeline for **Act 1 ONLY** in Editorial Development Mode.
+1. Extract reference topic/structure (chapter map, key claims, dates, release names) from the reference URL and verify every claim against primary official sources (`anthropic.com`, `openai.com`, `deepmind.google`, `nvidia.com`, arXiv, SEC filings) updated through today's date.
+2. **Niche & Topic Check**: Confirm the angle serves **AI Tools, Models, Developer Workflows, or Breakthrough Hardware** with immediate practical value (*"What changed and what you can actually do with it"*) — NO corporate history timelines unless the user explicitly invokes **Documentary Mode**.
+3. Initialize `public/<project>/` and `scratch/<project>/` cleanly.
+4. Draft the **Full Multi-Act Arc (5–6 Acts, 6–9 minutes total)** and build **Act 1 ONLY** in Editorial Development Mode (`Step 1` -> `Step 7`).
 
----
-
-### Scenario B: Continuing a RUNNING Documentary Project
-**User Input**:
-```
+### Scenario B: Continuing an Active Project
+```text
 /ankush act [X]
 ```
-*Example*: `/ankush act 3`
-
-**Agent Execution**:
-1. Identify the active project and verify all previously completed acts (Acts 1 to [X-1]).
-2. Load `scratch/used_assets_master.txt` to guarantee 0% asset duplication.
-3. Scan the corresponding chapter of the reference documentary.
-4. Execute the 7-Step Pipeline for **Act [X] ONLY**.
+Load `scratch/used_assets_master.txt`, `scratch/<project>/copyright_audit.md`, map Act `[X]` only, harvest/capture fresh non-duplicate assets, and execute Steps 2–7.
 
 ---
 
-## 2. THE 14 NON-NEGOTIABLE LAWS ("HALL OF MISTAKES")
+## 2. v2.0 EDITORIAL & GROWTH DOCTRINE (FAST CHANNEL SCALE)
 
-Every act must strictly comply with these 14 laws:
-
-1. **Zero Clip & Soundbite Repetition**:
-   - Every single subshot MUST have a 100% unique visual asset.
-   - Zero clip reuse within the act, and zero overlap with any previous act.
-   - Zero duplicate interview quotes across the entire master video.
-   - **STRICT BAN ON TEASER TRAILERS**: Never re-slice the official 90-second teaser trailer across multiple acts. Harvest fresh, authentic 4K gameplay from top creators and developer making-of archives.
-
-2. **Original Vector SVG Logos & High-Res Portraits Only**:
-   - Never procedurally approximate, draw, or generate mock logos.
-   - Download the official vector SVG (Wikimedia Commons / verified brand kit). Dock cleanly in `EntitySpotlight`.
-
-3. **Lower-Third TV Ticker Collision Clearance**:
-   - Broadcast news footage (CNBC, Bloomberg, ABC7) comes with burned-in lower-third tickers.
-   - MANDATE: Scale up footage by 10%–15% (`crop=1280:500:0:0` on 720p) to push burned-in TV graphics completely out of frame before placing Dreams Untold typography.
-
-4. **Face-Free Under Narrator VO & YouTuber Ban**:
-   - Visuals under narrator VO must be **100% FACE-FREE** (pure gameplay, developer tools, telemetry, architecture charts, cityscapes).
-   - STRICT BAN on external YouTubers, influencers, bedroom podcasters, or people speaking into microphones in gaming chairs.
-   - NEVER show a human face mouthing words silently under narrator VO.
-
-5. **Syllable 1 Lock, Full Sentence Completion & Breath Decay**:
-   - Audio and video for unmuted soundbites MUST originate from the exact same master timecode.
-   - Start cleanly on Syllable 1.
-   - The speaker MUST complete their full grammatical thought (ending cleanly on a period, verified with Whisper word-level timestamps). Never cut off on a comma or dangling clause.
-   - Mandatory **18–24 frame (0.6s–0.8s) natural acoustic breath decay** AFTER the speaker finishes before narrator VO resumes.
-   - Transcode video to All-Intra CRF 18 fastdecode 1080p, audio normalized to -14.0 LUFS 48kHz stereo WAV.
-
-6. **Visual-to-Badge Consistency**:
-   - Corner badges and labels must 100% match the on-screen physical hardware or subject.
-
-7. **Chronological Data & Milestone Integrity**:
-   - Financial valuations, funding rounds, and milestone metrics must follow strict chronological progression across the script.
-
-8. **Phonetic TTS Script Mastering**:
-   - Write difficult acronyms, proper names, or portmanteau words phonetically in the TTS text input (`Sass-pocalypse`, `Ah-mo-day`, `Preh-see-tah Park`).
-   - Voiceover normalized to -14.0 LUFS (`en-US-AndrewMultilingualNeural`, `rate="+3%"`).
-
-9. **Permanent Watermark Anchor**:
-   - Dreams Untold channel watermark locked to the top-right corner, covering any burned-in third-party watermark. Never collide with titles or badges.
-
-10. **Ban on Artificial Shake & Abstract Gradients**:
-    - Zero simulated camera wobble. Zero generic pastel/Canva gradients. Real physical footage only, with subtle Ken Burns drift (`scale: 1.0` ➔ `1.04`).
-
-11. **Direct-on-Footage Typography (`ankushskillmg`)**:
-    - ZERO floating UI boxes, ZERO red wireframe containers.
-    - Pure white `#FFFFFF` typography with dual-tier drop shadow (`textShadow: '0 2px 8px rgba(0,0,0,0.95), 0 4px 20px rgba(0,0,0,0.85)'`).
-    - Maximum ONE `#EF4444` red punch word per title.
-
-12. **Frozen Still Image Hold Ban (>1.5s Hold Ban)**:
-    - Still documents, filings, and press headlines have a STRICT MAXIMUM LIFESPAN of 45–50 frames (1.5s–1.67s). Must immediately cut to rapid-motion 1080p B-roll.
-
-13. **Mathematical Headroom Rule (Zero Freezes)**:
-    - Available packets $X \ge$ Timeline duration $Y$ ($Y \le X$).
-    - Positive headroom of +60f to +90f minimum on all video files.
-
-14. **Strict Rule 10 Render Gate**:
-    - NEVER trigger full video renders (`npx remotion render`) without explicit user instruction: *"proceed to render"*.
-    - Only render QA still frames (`npx remotion still`) for frame-by-frame visual audit.
+1. **Zero Corporate Backstory Openers**:
+   - **BANNED**: *"Six years ago..."*, *"Founded in 2021..."*, *"The $60B valuation race..."*
+   - **MANDATORY**: Start at `0:00` *in media res* on live capability proof and concrete viewer stakes (*"Anthropic dropped 7 updates to Claude — turning a text box into a full interactive workspace."*).
+2. **Feature-Blitz & Practical Value Narrative (Mode A Default)**:
+   - Organize acts around **tangible features, live demos, benchmarks, and real limitations** (`Dave2D` / `MKBHD` / `Fireship` clarity) rather than vague Wall Street drama.
+   - Include an **honest reality check** on every feature (e.g., when to use Opus 5.5 vs Fable 5.2, what is still in beta, real pricing/speed tradeoffs) to maximize watch time and viewer trust.
+3. **Lean 6–9 Minute Pacing (`10,800 – 16,200` frames)**:
+   - High information density beats 18-minute padding on small channels. Every beat must earn its second on screen.
+4. **Hook Subscribe Integration (Frame-Locked Sleek CTA)**:
+   - Include one unobtrusive `DREAMS UNTOLD` interactive subscribe pill in Beat 3/4 (~18–24s) ONLY after delivering the initial 8-second visual payoff. Never interrupt mid-sentence.
+5. **Pre-Publish High-CTR Packaging Pairing (`tools/title.py`)**:
+   - Titles strictly `<= 45` chars (`100/100` on `title.py`), paired with **3-word max** thumbnails featuring official brand icon + live UI/product visual + zero word overlap.
 
 ---
 
-## 3. THE 7-STEP HUMAN ACT PRODUCTION PIPELINE
+## 3. COPYRIGHT SAFETY SHIELD (ZERO STRIKES / ZERO CONTENT ID)
 
-1. **Step 1: Reference Forensic Scan**: Parse the reference video chapter, map the core conflict and data points, and update all metrics through today's frontier date.
-2. **Step 2: Primary-Source Asset Harvesting**: Extract authentic unmuted soundbites from master footage; harvest 100% unique 4K gameplay and developer making footage (banning trailer re-use).
-3. **Step 3: Zero-Repetition Audit**: Cross-reference against `scratch/used_assets_master.txt` and visually inspect sample frames (`read_file`).
-4. **Step 4: Soundbite Mastering**: Verify Syllable 1 lock, complete sentences with Whisper timestamps, 18–24f breath decay, and crop TV banners.
-5. **Step 5: Scriptwriting & TTS**: Narration locked to physical assets ("what we say is on screen at that exact frame"), 5–8 word spoken beats, phonetic spelling, -14.0 LUFS. **Present script to user for approval**.
-6. **Step 6: Remotion Assembly & Headroom Verification**: Build cleanly in `src/<project>/actX_data.ts` using `<OffthreadVideo>` ONLY, positive headroom, and dynamic audio ducking.
-7. **Step 7: QA Still Audits & Render Gate**: Render key transition frames (`npx remotion still`), visually inspect via `read_file`, compile audit artifact, and **await explicit user command before triggering any video render**.
+Every asset used in `public/<project>/` MUST pass this audit and be logged in `scratch/<project>/copyright_audit.md`:
+
+1. **100% Copyright-Safe Music Bed Only**:
+   - **BANNED**: `NON-PROFIT ONLY` SoundCloud/BeatStars/Type-Beats, commercial pop/rock/synth tracks, or unverified downloads.
+   - **APPROVED**: Verified royalty-free tracks from **Karl Casey @ White Bat Audio** (with mandatory description credit `Music: Karl Casey @ White Bat Audio`), **YouTube Audio Library**, or **100% procedurally generated/public-domain SFX** (`ffmpeg`/Python synthesized sub-hits, whooshes, UI clicks).
+2. **Zero External YouTuber / Creator B-Roll or Audio**:
+   - **STRICT BAN** on taking screen recordings, face-cam clips, or commentary from fellow creators (`Paul J Lipsky`, `Matt Wolfe`, `MKBHD`, `Dave2D`, `CNBC`, `Bloomberg TV`) when covering product updates. Even muted screen captures from a YouTuber's video belong to that creator.
+3. **Sourcing Hierarchy for 100% Clean Video Clips**:
+   - **Tier 1 (Preferred — Zero Claim Risk)**:
+     * **Real Live Browser & Terminal Screen Captures** recorded cleanly via Playwright/Chromium from official docs, changelogs, or interactive sandboxes.
+     * **Interactive Motion-Master Remotion UI Workflows** (`src/motion_master/patterns/workflows/`: `TactileMacWindow`, `InteractiveCursorFlyover`, `CinematicTerminal3D`, `WorkflowAssemblyLine`, `BenchmarkLeaderboardBarChart`, `PricingSaaSKillerMatrix`) displaying actual real workflows, diffs, sheets, whiteboards, and telemetry.
+   - **Tier 2 (Official Primary-Source Transformative Excerpts — Strictly Fair Use)**:
+     * Official company product launches and engineering videos (`@anthropic-ai`, `@OpenAI`, `@GoogleDeepMind`, `@NVIDIA`, `anthropic.com`).
+     * Hard cut cap: **4s–9s max per continuous B-roll shot** under original Dreams Untold voiceover + motion typography/analysis, or **6s–13s** unmuted official researcher/founder quote clearly attributed (`AUTHENTIC RECORDING · <SPEAKER>`).
+     * Never play >15s uninterrupted from any single official trailer or launch stream, and NEVER mute/re-encode whole commercial ads.
+4. **Verified Vector SVG Logos Only**:
+   - Official brand SVGs from `public/brand/` or Wikimedia Commons (`anthropic_logo.svg`, `anthropic_a_logo.svg`, etc.). Never draw crude mock logos.
+
+---
+
+## 4. THE 14 TECHNICAL & EDITORIAL LAWS (NON-NEGOTIABLE)
+
+1. **Zero Clip & Soundbite Repetition**: Every subshot across ALL acts must have a 100% unique visual source (verified against `scratch/used_assets_master.txt`). Zero repeated teaser trailer slicing.
+2. **Literal Visual-to-Verbal Sync**: What narration says MUST literally be on screen at that exact frame (`"Whiteboard nodes"` -> real whiteboard nodes, `"spreadsheet"` -> real spreadsheet grid). Zero metaphorical fluff.
+3. **Face-Free Under Narrator VO**: Visuals under narrator voiceover must be **100% face-free** (live UI, browser captures, code, hardware, clean telemetry). NEVER show anyone mouthing words silently under VO.
+4. **Syllable 1 Lock, Full Sentence & Breath Decay (Unmuted Quotes)**: Official executive/researcher quotes start on Syllable 1, finish the complete grammatical thought (`Whisper` timestamp verified), avoid cutting on commas/trailing words, preserve natural 16:9 framing (NO pixelated zoom-crops), and include **18–24 frames (`0.6s–0.8s`)** acoustic breath pause before VO resumes.
+5. **Broadcast Lower-Third Clearance**: If any primary press/interview clip contains lower-third banners, scale cleanly (`10%–15%`) to crop burned-in graphics out before adding Dreams Untold typography.
+6. **Chronological & Current-Date Integrity**: All model names, dates, pricing, and benchmark metrics must be verified accurate as of today's date (`2026-11`).
+7. **Phonetic TTS Script Mastering**: Spell non-standard acronyms/names phonetically for TTS input (`en-US-AndrewMultilingualNeural`, `rate="+3%"`), normalized strictly to **`-14.0 LUFS`** (`48kHz` stereo WAV). Keep spoken beats punchy (**5–8 words**, natural contractions, zero AI buzzwords).
+8. **Hook Score Gate**: Cold open script must score **`>= 80/100`** on `tools/hookscore.py` and deliver visual payoff inside **8 seconds**.
+9. **Permanent Watermark Anchor**: Dreams Untold circular emblem docked cleanly top-right, never colliding with titles or badges.
+10. **Anti-AI Typography (`ankushskillmg`)**: Direct-on-footage pure white `#FFFFFF` typography with dual-tier dark shadow, **max ONE `#EF4444` punch word**, zero glowing neon borders, zero stacked dark boxes, zero fake camera wobble.
+11. **Zero Frozen Slides (>1.5s Still Ban)**: Static press screenshots / doc cards max **45 frames (`1.5s`)**, subtle continuous motion drift (`1.0 -> 1.04`) everywhere.
+12. **Fast-Decode All-Intra Transcoding & Mathematical Headroom**: Every MP4 clip transcoded with `-c:v libx264 -preset veryfast -tune fastdecode -bf 0 -g 1 -crf 18 -pix_fmt yuv420p -video_track_timescale 15360 -r 30 -fps_mode cfr -vf "setpts=N/FRAME_RATE/TB"` (with `scale=1920:1080` pad), **`start_pts=0` verified (`ffprobe` 0 issues)**, and `clip_packets >= sequence_frames + 30`.
+13. **Remotion `<OffthreadVideo>` + Smoothed Multi-Track Ducking**: `<OffthreadVideo>` ONLY (strict ban on `<Video>`). Music smoothly ramped (`0.16–0.18` under VO, `0.06` under soundbites, `0.26–0.30` during clean visual reveals/hooks), pre-ducked 6–9 frames ahead of speech.
+14. **Strict Rule 10 Zero Render Gate**: NEVER run `npx remotion render` / `renderMedia` automatically. Always finish timeline build, `npx tsc --noEmit`, `npx remotion still` frame inspection via `read_file`, and launch Remotion Studio preview — wait for explicit user approval (*"proceed to render"*) before full export.
+
+---
+
+## 5. ACT 1 PIPELINE CHECKLIST (STEPS 1–7)
+
+1. **Step 1 — Reference & Fact Audit**: Parse reference URL/topic, verify latest official specs/features/dates online, log full 5–6 Act blueprint.
+2. **Step 2 — Copyright Audit & Primary Asset Harvest**: Capture Tier 1 live browser/UI assets + harvest Tier 2 short official launch demos/keynotes (`public/<project>/assets/footage/`) + copyright-safe music (`Karl Casey @ White Bat Audio`) + log `scratch/<project>/copyright_audit.md`.
+3. **Step 3 — Visual Frame & PTS Verification**: Run `ffmpeg` sample frame extraction + `read_file` visual check on EVERY clip (0 muted faces, 0 YouTuber re-uploads, 0 PTS errors, `+30f` headroom minimum) and cross-check `scratch/used_assets_master.txt`.
+4. **Step 4 — Script Options & Soundbite Mastering**: Master any unmuted soundbites (`Whisper` verified full sentence + 20f breath decay), draft **3–4 distinct Act 1 hook/script angles** + full Act 1 beat-by-beat VO script locked to verified files on disk, check `hookscore.py >= 80`, and **present script + asset plan to user for selection/approval**.
+5. **Step 5 — TTS Generation & Remotion Timeline**: Generate `-14 LUFS` `edge-tts` WAVs, update frame timings cleanly in `src/<project>/act1_data.ts` using `src/motion_master` + `<OffthreadVideo>`.
+6. **Step 6 — Pre-Render QA**: Run `npx tsc --noEmit`, extract `npx remotion still` key frames (Hook, Subscribe CTA, Typography, Soundbite start & end, UI sequences), verify visually via `read_file`, and start Studio preview (`npm run start`).
+7. **Step 7 — Render Gate**: Wait for explicit *"proceed to render"*, then export `output/<project>_final.mp4` in the cloud, audit exported MP4 (`ffprobe` + `ebur128`), upload to Google Drive `renders/` (`python scripts/cloud_drive_sync.py upload-render output/<project>_final.mp4`), pull to `D:\Generated_Videos\<project>_final.mp4` on local PC only when requested (`python scripts/cloud_drive_sync.py pull-render <project>_final.mp4`), and build 4 `100/100` `title.py` thumbnails & metadata.
