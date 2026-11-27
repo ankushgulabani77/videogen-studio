@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "title": "Berkshire Hathaway Q2 2024 13F Deep Dive — Smart Money Forensics",
+    "fund": "BRK",
+    "quarter": "Q2 2024",
+    "durationFrames": 9000,
+    "fps": 30,
+    "aspect": "16:9",
+    "filedAt": "2024-08-14",
+    "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=13F-HR&dateb=&owner=include&count=40"
+  },
+  "audio": {
+    "mainVoUrl": "/assets/audio/vo_main.mp3",
+    "timestampsUrl": "/assets/audio/vo_timestamps.json"
+  },
+  "data": {
+    "holdingsKey": "brk_q2_2024_holdings",
+    "macroKey":    "macro_q2_2024"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "startFrame": 0,
+      "endFrame": 450,
+      "narration": "Warren Buffett just dropped one of the most jaw-dropping moves in financial history. Berkshire Hathaway slashed its Apple position — the crown jewel — by nearly fifty percent. That's a 90 billion dollar decision. And smart money is asking: What does the Oracle of Omaha know that Wall Street doesn't?",
+      "visual": {
+        "type": "HoldingSankey",
+        "dataKey": "apple_flows",
+        "config": {
+          "flows": [
+            { "source": "AAPL Prev", "target": "AAPL Kept", "value": 84355, "type": "hold" },
+            { "source": "AAPL Prev", "target": "Cash/T-Bills", "value": 90558, "type": "sell" }
+          ]
+        }
+      },
+      "brollQueries": ["warren buffett berkshire hathaway", "apple park headquarters", "stock market trading floor"],
+      "citations": [
+        { "label": "SEC 13F-HR Filed 2024-08-14 · Berkshire Hathaway CIK 0001067983", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095012324009968/0000950123-24-009968-index.htm" }
+      ]
+    },
+    {
+      "id": "holdings_table",
+      "startFrame": 450,
+      "endFrame": 1050,
+      "narration": "Let's pull the actual 13F filing. Filed August 14th, 2024. 46 positions. Total value: 284 billion dollars. Here are the top holdings and what changed.",
+      "visual": {
+        "type": "DataTable",
+        "dataKey": "top_holdings",
+        "config": {
+          "holdings": [
+            { "name": "Apple Inc.", "ticker": "AAPL", "cusip": "037833100", "value_usd": 84355481, "shares": 400000000, "sector": "Technology", "industry": "Consumer Electronics", "currentPrice": 220.27, "marketCap": 3350000000000, "shares_chg_pct": -49.3, "value_chg": -90558000, "action": "sell", "conviction_pct": 29.7 },
+            { "name": "Bank of America Corp", "ticker": "BAC", "cusip": "060505104", "value_usd": 41137980, "shares": 1032852006, "sector": "Financial Services", "industry": "Banks—Diversified", "currentPrice": 39.87, "marketCap": 298000000000, "shares_chg_pct": -12.8, "value_chg": -6000000, "action": "sell", "conviction_pct": 14.4 },
+            { "name": "American Express Co", "ticker": "AXP", "cusip": "025816109", "value_usd": 35145507, "shares": 151610700, "sector": "Financial Services", "industry": "Credit Services", "currentPrice": 231.63, "marketCap": 169000000000, "shares_chg_pct": 0, "value_chg": 0, "action": "hold", "conviction_pct": 12.3 },
+            { "name": "Coca-Cola Co", "ticker": "KO", "cusip": "191216100", "value_usd": 25736968, "shares": 400000000, "sector": "Consumer Defensive", "industry": "Beverages—Non-Alcoholic", "currentPrice": 64.34, "marketCap": 277000000000, "shares_chg_pct": 0, "value_chg": 0, "action": "hold", "conviction_pct": 9.0 },
+            { "name": "Chevron Corp", "ticker": "CVX", "cusip": "166764100", "value_usd": 18563088, "shares": 118610534, "sector": "Energy", "industry": "Oil & Gas Integrated", "currentPrice": 156.52, "marketCap": 287000000000, "shares_chg_pct": -3.3, "value_chg": -630000, "action": "sell", "conviction_pct": 6.5 },
+            { "name": "Chubb Ltd", "ticker": "CB", "cusip": "H1467J104", "value_usd": 6839970, "shares": 25923038, "sector": "Financial Services", "industry": "Insurance—Property & Casualty", "currentPrice": 263.85, "marketCap": 109000000000, "shares_chg_pct": 0, "value_chg": 0, "action": "new", "conviction_pct": 2.4 },
+            { "name": "Occidental Petroleum", "ticker": "OXY", "cusip": "674599105", "value_usd": 14942100, "shares": 255282591, "sector": "Energy", "industry": "Oil & Gas E&P", "currentPrice": 58.55, "marketCap": 53000000000, "shares_chg_pct": 2.8, "value_chg": 400000, "action": "buy", "conviction_pct": 5.2 },
+            { "name": "Kraft Heinz Co", "ticker": "KHC", "cusip": "500754106", "value_usd": 3963148, "shares": 325634818, "sector": "Consumer Defensive", "industry": "Packaged Foods", "currentPrice": 32.26, "marketCap": 39000000000, "shares_chg_pct": 0, "value_chg": 0, "action": "hold", "conviction_pct": 1.4 }
+          ]
+        }
+      },
+      "brollQueries": ["SEC filing documents", "financial data analysis", "stock market data"],
+      "citations": [
+        { "label": "SEC EDGAR 13F-HR · Q2 2024 · Filed 2024-08-14", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095012324009968/0000950123-24-009968-index.htm" }
+      ]
+    },
+    {
+      "id": "cash_pile",
+      "startFrame": 1050,
+      "endFrame": 1650,
+      "narration": "And here's the real bombshell. While Buffett was selling stocks, he was hoarding cash like it's 2008 all over again. Cash and T-Bills: 277 billion dollars. At today's 5.27% yield, Berkshire earns nearly 40 million dollars per day — just sitting there. This is not passive. This is a loaded gun.",
+      "visual": {
+        "type": "CashPileGauge",
+        "dataKey": "cash_pile",
+        "config": {
+          "cashBillions": 277,
+          "yieldPct": 5.27,
+          "label": "CASH + SHORT-TERM T-BILLS"
+        }
+      },
+      "brollQueries": ["cash vault gold bars", "treasury bills bonds", "federal reserve"],
+      "citations": [
+        { "label": "Berkshire 10-Q Q2 2024 · Cash & Equivalents", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=10-Q" },
+        { "label": "US Treasury 4-Week Bill Yield · 2024-08-14", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates" }
+      ]
+    },
+    {
+      "id": "conviction_radar",
+      "startFrame": 1650,
+      "endFrame": 2250,
+      "narration": "The conviction map tells the real story. After the Apple trim, American Express is now his most conviction-dense bet. Buffett has owned AXP since 1991. Thirty-three years. He's not selling. That's a thesis, not a trade.",
+      "visual": {
+        "type": "ConvictionRadar",
+        "dataKey": "conviction",
+        "config": {
+          "holdings": [
+            { "name": "Apple Inc.", "ticker": "AAPL", "cusip": "037833100", "value_usd": 84355481, "shares": 400000000, "sector": "Technology", "industry": "CE", "currentPrice": 220.27, "marketCap": 3350000000000, "shares_chg_pct": -49.3, "value_chg": -90558000, "action": "sell", "conviction_pct": 29.7 },
+            { "name": "Bank of America", "ticker": "BAC", "cusip": "060505104", "value_usd": 41137980, "shares": 1032852006, "sector": "Financial", "industry": "Banks", "currentPrice": 39.87, "marketCap": 298000000000, "shares_chg_pct": -12.8, "value_chg": -6000000, "action": "sell", "conviction_pct": 14.4 },
+            { "name": "American Express", "ticker": "AXP", "cusip": "025816109", "value_usd": 35145507, "shares": 151610700, "sector": "Financial", "industry": "Credit", "currentPrice": 231.63, "marketCap": 169000000000, "shares_chg_pct": 0, "value_chg": 0, "action": "hold", "conviction_pct": 12.3 },
+            { "name": "Coca-Cola", "ticker": "KO", "cusip": "191216100", "value_usd": 25736968, "shares": 400000000, "sector": "Consumer", "industry": "Beverages", "currentPrice": 64.34, "marketCap": 277000000000, "shares_chg_pct": 0, "value_chg": 0, "action": "hold", "conviction_pct": 9.0 },
+            { "name": "Chevron", "ticker": "CVX", "cusip": "166764100", "value_usd": 18563088, "shares": 118610534, "sector": "Energy", "industry": "Oil", "currentPrice": 156.52, "marketCap": 287000000000, "shares_chg_pct": -3.3, "value_chg": -630000, "action": "sell", "conviction_pct": 6.5 },
+            { "name": "Occidental", "ticker": "OXY", "cusip": "674599105", "value_usd": 14942100, "shares": 255282591, "sector": "Energy", "industry": "E&P", "currentPrice": 58.55, "marketCap": 53000000000, "shares_chg_pct": 2.8, "value_chg": 400000, "action": "buy", "conviction_pct": 5.2 }
+          ]
+        }
+      },
+      "brollQueries": ["warren buffett interview", "omaha nebraska", "berkshire annual meeting"],
+      "citations": [
+        { "label": "Capital Flows Analysis · SEC 13F-HR Q2 2024", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095012324009968/0000950123-24-009968-index.htm" }
+      ]
+    },
+    {
+      "id": "sector_rotation",
+      "startFrame": 2250,
+      "endFrame": 2850,
+      "narration": "The sector breakdown is a masterclass in defensive rotation. Technology exposure is now under 30% — down from 51% a year ago. Financial services holding steady. Energy climbing. Consumer defensives anchored. This isn't a random trim. This is a deliberate rotation into recession-proof cash flows.",
+      "visual": {
+        "type": "SectorTreemap",
+        "dataKey": "sector_allocation",
+        "config": {
+          "nodes": [
+            { "name": "Technology",    "value": 84355, "sector": "Technology" },
+            { "name": "Financials",    "value": 84100, "sector": "Financial Services" },
+            { "name": "Consumer Def.", "value": 30000, "sector": "Consumer Defensive" },
+            { "name": "Energy",        "value": 33505, "sector": "Energy" },
+            { "name": "Communication", "value": 15000, "sector": "Communication Services" },
+            { "name": "Healthcare",    "value": 4200,  "sector": "Healthcare" },
+            { "name": "Other",         "value": 33000, "sector": "Basic Materials" }
+          ]
+        }
+      },
+      "brollQueries": ["stock market sectors", "portfolio allocation", "financial planning"],
+      "citations": [
+        { "label": "SEC 13F-HR · Berkshire Hathaway Q2 2024", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095012324009968/0000950123-24-009968-index.htm" }
+      ]
+    },
+    {
+      "id": "macro_context",
+      "startFrame": 2850,
+      "endFrame": 3600,
+      "narration": "Now let's zoom out to the macro. The Fed's Reverse Repo facility has drained 2 trillion dollars since 2023. The Treasury General Account is being rebuilt. And the yield curve is still inverted — though barely. Buffett sees this. When everyone is borrowing, he's the one lending — to the US Government, at 5.27%.",
+      "visual": {
+        "type": "MacroChart",
+        "dataKey": "macro_rrp",
+        "config": {
+          "title": "FED LIQUIDITY PLUMBING — 2023–2024",
+          "unit": "B",
+          "series": [
+            {
+              "label": "RRP (Reverse Repos)",
+              "color": "#a78bfa",
+              "data": [
+                {"date":"2023-08-01","value":1700}, {"date":"2023-09-01","value":1500},
+                {"date":"2023-10-01","value":1300}, {"date":"2023-11-01","value":1100},
+                {"date":"2023-12-01","value":900},  {"date":"2024-01-01","value":750},
+                {"date":"2024-02-01","value":600},  {"date":"2024-03-01","value":500},
+                {"date":"2024-04-01","value":440},  {"date":"2024-05-01","value":400},
+                {"date":"2024-06-01","value":380},  {"date":"2024-07-01","value":360}
+              ]
+            },
+            {
+              "label": "Fed Funds Rate",
+              "color": "#f87171",
+              "data": [
+                {"date":"2023-08-01","value":5.33}, {"date":"2023-09-01","value":5.33},
+                {"date":"2023-10-01","value":5.33}, {"date":"2023-11-01","value":5.33},
+                {"date":"2023-12-01","value":5.33}, {"date":"2024-01-01","value":5.33},
+                {"date":"2024-02-01","value":5.33}, {"date":"2024-03-01","value":5.33},
+                {"date":"2024-04-01","value":5.33}, {"date":"2024-05-01","value":5.33},
+                {"date":"2024-06-01","value":5.33}, {"date":"2024-07-01","value":5.33}
+              ]
+            }
+          ]
+        }
+      },
+      "brollQueries": ["federal reserve building", "yield curve bond market", "monetary policy interest rates"],
+      "citations": [
+        { "label": "FRED · RRPONTSYD · Federal Reserve Bank of New York", "url": "https://fred.stlouisfed.org/series/RRPONTSYD" },
+        { "label": "FRED · DFF · Effective Federal Funds Rate", "url": "https://fred.stlouisfed.org/series/DFF" }
+      ]
+    },
+    {
+      "id": "outro",
+      "startFrame": 3600,
+      "endFrame": 3900,
+      "narration": "The Capital Flows verdict: Buffett is pricing in a hard landing. 277 billion in cash is not caution — it's positioning. He's waiting for the moment when everyone else is forced to sell. And that's when he buys. Follow the smart money. Subscribe to Capital Flows for weekly 13F deep dives.",
+      "visual": {
+        "type": "CashPileGauge",
+        "dataKey": "outro_gauge",
+        "config": {
+          "cashBillions": 277,
+          "yieldPct": 5.27,
+          "label": "BUFFETT'S WAR CHEST"
+        }
+      },
+      "brollQueries": ["wall street new york city skyline", "stock exchange closing bell"],
+      "citations": []
+    }
+  ]
+}

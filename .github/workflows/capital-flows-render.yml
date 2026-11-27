@@ -1,0 +1,125 @@
+name: Capital Flows — Weekly Video Pipeline
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'  # Monday 6 AM UTC (11:30 AM IST)
+  workflow_dispatch:
+    inputs:
+      fund:
+        description: 'Fund code (BRK, BLK, ARK, etc.)'
+        required: true
+        default: 'BRK'
+      quarter:
+        description: 'Quarter (latest or 2024Q2)'
+        required: true
+        default: 'latest'
+
+jobs:
+  build-and-render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    env:
+      FUND:            ${{ github.event.inputs.fund || 'BRK' }}
+      QUARTER:         ${{ github.event.inputs.quarter || 'latest' }}
+      PEXELS_API_KEY:  ${{ secrets.PEXELS_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      FRED_API_KEY:    ${{ secrets.FRED_API_KEY }}
+
+    steps:
+      # ── Setup ────────────────────────────────────────────────────────────
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install system deps (FFmpeg + Chrome)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg google-chrome-stable
+
+      - name: Install Python deps
+        run: |
+          pip install -r scripts/capital-flows/requirements.txt
+
+      - name: Install Node deps
+        run: npm ci
+
+      # ── Data Pipeline ────────────────────────────────────────────────────
+      - name: Fetch 13F holdings
+        run: |
+          python scripts/capital-flows/python/fetch_13f.py \
+            --fund ${{ env.FUND }} \
+            --quarter ${{ env.QUARTER }} \
+            --enrich
+
+      - name: Fetch macro data
+        run: |
+          python scripts/capital-flows/python/fetch_macro.py \
+            --series RRP TGA FFR T10Y2Y
+
+      - name: Download B-Roll & logos
+        run: |
+          python scripts/capital-flows/python/download_assets.py \
+            --script src/capital-flows/scripts/brk_q2_2024.script.json
+
+      - name: Generate voiceover
+        run: |
+          python scripts/capital-flows/python/generate_voiceover.py \
+            --script src/capital-flows/scripts/brk_q2_2024.script.json \
+            --engine auto
+
+      # ── Remotion Render ──────────────────────────────────────────────────
+      - name: Render Long Form (16:9)
+        run: |
+          mkdir -p out
+          npx remotion render remotion/index.ts CapitalFlowsMain \
+            out/${FUND}_${QUARTER}_long.mp4 \
+            --concurrency 4 \
+            --image-format png \
+            --log verbose
+
+      - name: Render Shorts (9:16) x3
+        run: |
+          for i in 0 1 2; do
+            npx remotion render remotion/index.ts CapitalFlowsShorts \
+              out/${FUND}_${QUARTER}_short_${i}.mp4 \
+              --input-props "{\"clipIndex\":${i}}" \
+              --concurrency 2
+          done
+
+      - name: Render Thumbnail
+        run: |
+          npx remotion still remotion/index.ts CapitalFlowsThumbnail \
+            out/${FUND}_${QUARTER}_thumb.png \
+            --frame 1
+
+      # ── Upload artifacts ─────────────────────────────────────────────────
+      - name: Upload renders
+        uses: actions/upload-artifact@v4
+        with:
+          name: capital-flows-renders-${{ env.FUND }}-${{ env.QUARTER }}
+          path: out/
+          retention-days: 7
+
+      # ── Optional: YouTube upload ─────────────────────────────────────────
+      # - name: Upload to YouTube
+      #   if: env.YT_REFRESH_TOKEN != ''
+      #   env:
+      #     YT_CLIENT_ID:     ${{ secrets.YT_CLIENT_ID }}
+      #     YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      #     YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      #   run: |
+      #     python scripts/capital-flows/python/upload_youtube.py \
+      #       --video out/${FUND}_${QUARTER}_long.mp4 \
+      #       --thumb out/${FUND}_${QUARTER}_thumb.png

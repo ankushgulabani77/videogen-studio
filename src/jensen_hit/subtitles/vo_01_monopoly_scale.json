@@ -1,0 +1,352 @@
+[
+  {
+    "word": "Every",
+    "start": 0.0,
+    "end": 0.386
+  },
+  {
+    "word": "hyperscaler",
+    "start": 0.386,
+    "end": 1.235
+  },
+  {
+    "word": "on",
+    "start": 1.235,
+    "end": 1.389
+  },
+  {
+    "word": "Earth",
+    "start": 1.389,
+    "end": 1.775
+  },
+  {
+    "word": "wants",
+    "start": 1.775,
+    "end": 2.161
+  },
+  {
+    "word": "to",
+    "start": 2.161,
+    "end": 2.316
+  },
+  {
+    "word": "break",
+    "start": 2.316,
+    "end": 2.702
+  },
+  {
+    "word": "free",
+    "start": 2.702,
+    "end": 3.01
+  },
+  {
+    "word": "from",
+    "start": 3.01,
+    "end": 3.319
+  },
+  {
+    "word": "Nvidia.",
+    "start": 3.319,
+    "end": 3.859
+  },
+  {
+    "word": "Google",
+    "start": 3.859,
+    "end": 4.323
+  },
+  {
+    "word": "has",
+    "start": 4.323,
+    "end": 4.554
+  },
+  {
+    "word": "TPUs.",
+    "start": 4.554,
+    "end": 4.94
+  },
+  {
+    "word": "Amazon",
+    "start": 4.94,
+    "end": 5.403
+  },
+  {
+    "word": "has",
+    "start": 5.403,
+    "end": 5.635
+  },
+  {
+    "word": "Trainium.",
+    "start": 5.635,
+    "end": 6.33
+  },
+  {
+    "word": "Meta",
+    "start": 6.33,
+    "end": 6.638
+  },
+  {
+    "word": "spent",
+    "start": 6.638,
+    "end": 7.024
+  },
+  {
+    "word": "billions",
+    "start": 7.024,
+    "end": 7.642
+  },
+  {
+    "word": "building",
+    "start": 7.642,
+    "end": 8.259
+  },
+  {
+    "word": "custom",
+    "start": 8.259,
+    "end": 8.722
+  },
+  {
+    "word": "ASICs.",
+    "start": 8.722,
+    "end": 9.186
+  },
+  {
+    "word": "On",
+    "start": 9.186,
+    "end": 9.34
+  },
+  {
+    "word": "paper,",
+    "start": 9.34,
+    "end": 9.803
+  },
+  {
+    "word": "these",
+    "start": 9.803,
+    "end": 10.189
+  },
+  {
+    "word": "tech",
+    "start": 10.189,
+    "end": 10.498
+  },
+  {
+    "word": "giants",
+    "start": 10.498,
+    "end": 10.961
+  },
+  {
+    "word": "control",
+    "start": 10.961,
+    "end": 11.501
+  },
+  {
+    "word": "the",
+    "start": 11.501,
+    "end": 11.733
+  },
+  {
+    "word": "cloud.",
+    "start": 11.733,
+    "end": 12.196
+  },
+  {
+    "word": "Yet",
+    "start": 12.196,
+    "end": 12.427
+  },
+  {
+    "word": "every",
+    "start": 12.427,
+    "end": 12.813
+  },
+  {
+    "word": "single",
+    "start": 12.813,
+    "end": 13.277
+  },
+  {
+    "word": "quarter,",
+    "start": 13.277,
+    "end": 13.894
+  },
+  {
+    "word": "their",
+    "start": 13.894,
+    "end": 14.28
+  },
+  {
+    "word": "CEOs",
+    "start": 14.28,
+    "end": 14.589
+  },
+  {
+    "word": "write",
+    "start": 14.589,
+    "end": 14.975
+  },
+  {
+    "word": "ten-billion-dollar",
+    "start": 14.975,
+    "end": 16.364
+  },
+  {
+    "word": "checks",
+    "start": 16.364,
+    "end": 16.827
+  },
+  {
+    "word": "straight",
+    "start": 16.827,
+    "end": 17.445
+  },
+  {
+    "word": "back",
+    "start": 17.445,
+    "end": 17.754
+  },
+  {
+    "word": "to",
+    "start": 17.754,
+    "end": 17.908
+  },
+  {
+    "word": "Jensen.",
+    "start": 17.908,
+    "end": 18.448
+  },
+  {
+    "word": "When",
+    "start": 18.448,
+    "end": 18.757
+  },
+  {
+    "word": "Bloomberg",
+    "start": 18.757,
+    "end": 19.452
+  },
+  {
+    "word": "sat",
+    "start": 19.452,
+    "end": 19.683
+  },
+  {
+    "word": "down",
+    "start": 19.683,
+    "end": 19.992
+  },
+  {
+    "word": "with",
+    "start": 19.992,
+    "end": 20.301
+  },
+  {
+    "word": "him",
+    "start": 20.301,
+    "end": 20.532
+  },
+  {
+    "word": "in",
+    "start": 20.532,
+    "end": 20.687
+  },
+  {
+    "word": "Paris",
+    "start": 20.687,
+    "end": 21.073
+  },
+  {
+    "word": "and",
+    "start": 21.073,
+    "end": 21.304
+  },
+  {
+    "word": "asked",
+    "start": 21.304,
+    "end": 21.69
+  },
+  {
+    "word": "if",
+    "start": 21.69,
+    "end": 21.845
+  },
+  {
+    "word": "the",
+    "start": 21.845,
+    "end": 22.076
+  },
+  {
+    "word": "world",
+    "start": 22.076,
+    "end": 22.462
+  },
+  {
+    "word": "had",
+    "start": 22.462,
+    "end": 22.694
+  },
+  {
+    "word": "become",
+    "start": 22.694,
+    "end": 23.157
+  },
+  {
+    "word": "dangerously",
+    "start": 23.157,
+    "end": 24.006
+  },
+  {
+    "word": "dependent",
+    "start": 24.006,
+    "end": 24.701
+  },
+  {
+    "word": "on",
+    "start": 24.701,
+    "end": 24.855
+  },
+  {
+    "word": "a",
+    "start": 24.855,
+    "end": 24.932
+  },
+  {
+    "word": "single",
+    "start": 24.932,
+    "end": 25.395
+  },
+  {
+    "word": "company,",
+    "start": 25.395,
+    "end": 26.013
+  },
+  {
+    "word": "Jensen",
+    "start": 26.013,
+    "end": 26.476
+  },
+  {
+    "word": "gave",
+    "start": 26.476,
+    "end": 26.785
+  },
+  {
+    "word": "an",
+    "start": 26.785,
+    "end": 26.939
+  },
+  {
+    "word": "answer",
+    "start": 26.939,
+    "end": 27.402
+  },
+  {
+    "word": "nobody",
+    "start": 27.402,
+    "end": 27.865
+  },
+  {
+    "word": "expected.",
+    "start": 27.865,
+    "end": 28.56
+  }
+]

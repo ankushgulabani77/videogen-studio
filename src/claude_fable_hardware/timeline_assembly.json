@@ -1,0 +1,300 @@
+{
+  "title": "Claude Fable: What It Can Actually Do & The Exact Cost Calculation",
+  "total_frames": 8051,
+  "fps": 30,
+  "duration_seconds": 268.3666666666667,
+  "duration_formatted": "4m 28s",
+  "items": [
+    {
+      "id": "scene_01",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_01",
+      "audio": "scene_01.wav",
+      "frames": 1412,
+      "badge": "PRICE INVERSION // $8 PER M TOKENS",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 1.1 // The Price Inversion",
+      "show_price_card": true,
+      "subclips": [
+        {
+          "video": "hq_api_pricing_dashboard.mp4",
+          "start_frame": 0,
+          "frames": 450
+        },
+        {
+          "video": "hq_fable_csv_instant_app.mp4",
+          "start_frame": 450,
+          "frames": 480
+        },
+        {
+          "video": "hq_live_app_preview_coding.mp4",
+          "start_frame": 930,
+          "frames": 482
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": 1412
+    },
+    {
+      "id": "scene_02",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_02",
+      "audio": "scene_02.wav",
+      "frames": 742,
+      "badge": "CREATIVE DIRECTION // HIGGSFIELD MCP",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 2.1 // Giving Claude Hands via MCP",
+      "subclips": [
+        {
+          "video": "hq_higgsfield_mcp_connector_setup.mp4",
+          "start_frame": 0,
+          "frames": 380
+        },
+        {
+          "video": "hq_claude_code_parallel_agents.mp4",
+          "start_frame": 380,
+          "frames": 362
+        }
+      ],
+      "start_frame": 1412,
+      "end_frame": 2154
+    },
+    {
+      "id": "scene_03",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_03",
+      "audio": "scene_03.wav",
+      "frames": 859,
+      "badge": "MULTI-MODEL STUDIO // 28-CENT CAMPAIGN",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 2.2 // The One-Person Video Agency",
+      "show_higgsfield_price": true,
+      "subclips": [
+        {
+          "video": "hq_higgsfield_claude_video_generation.mp4",
+          "start_frame": 0,
+          "frames": 430
+        },
+        {
+          "video": "hq_higgsfield_batch_marketing_workflows.mp4",
+          "start_frame": 430,
+          "frames": 429
+        }
+      ],
+      "start_frame": 2154,
+      "end_frame": 3013
+    },
+    {
+      "id": "scene_04",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_04",
+      "audio": "scene_04.wav",
+      "frames": 883,
+      "badge": "AUTONOMOUS DEV // RAW CSV TO CODE",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 3.1 // Dragging Raw Data into Claude Code",
+      "subclips": [
+        {
+          "video": "hq_fable_ai_os_desktop.mp4",
+          "start_frame": 0,
+          "frames": 440
+        },
+        {
+          "video": "hq_fable_csv_instant_app.mp4",
+          "start_frame": 440,
+          "frames": 443
+        }
+      ],
+      "start_frame": 3013,
+      "end_frame": 3896
+    },
+    {
+      "id": "scene_05",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_05",
+      "audio": "scene_05.wav",
+      "frames": 585,
+      "badge": "HOT RELOAD // SELF-DEBUGGING TS ERRORS",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 3.2 // Self-Debugging & Hot Reload",
+      "show_app_price": true,
+      "subclips": [
+        {
+          "video": "hq_fable_realtime_speed_terminal.mp4",
+          "start_frame": 0,
+          "frames": 290
+        },
+        {
+          "video": "hq_live_app_preview_coding.mp4",
+          "start_frame": 290,
+          "frames": 295
+        }
+      ],
+      "start_frame": 3896,
+      "end_frame": 4481
+    },
+    {
+      "id": "scene_06",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_06",
+      "audio": "scene_06.wav",
+      "frames": 410,
+      "badge": "PHYSICAL WORLD // AUTODESK FUSION 3D",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 4.1 // The Diode Teardown & 3D CAD",
+      "subclips": [
+        {
+          "video": "hq_autodesk_fusion_cad_3d.mp4",
+          "start_frame": 0,
+          "frames": 205
+        },
+        {
+          "video": "hq_pcb_macro_traces_microscope.mp4",
+          "start_frame": 205,
+          "frames": 205
+        }
+      ],
+      "start_frame": 4481,
+      "end_frame": 4891
+    },
+    {
+      "id": "scene_07",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_07",
+      "audio": "scene_07.wav",
+      "frames": 624,
+      "badge": "SPATIAL REASONING // 25-DEGREE INSERTION",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 4.2 // The 25-Degree Spatial Insertion Angle",
+      "subclips": [
+        {
+          "video": "hq_cad_25deg_guide_rails.mp4",
+          "start_frame": 0,
+          "frames": 310
+        },
+        {
+          "video": "hq_official_voice_hub_turntable.mp4",
+          "start_frame": 310,
+          "frames": 314
+        }
+      ],
+      "start_frame": 4891,
+      "end_frame": 5515
+    },
+    {
+      "id": "sb_01",
+      "type": "video_soundbite",
+      "source_type": "sb",
+      "source_id": "sb_02_zero_rework_yield",
+      "video": "sb_02_zero_rework_yield.mp4",
+      "audio": "sb_02_zero_rework_yield.mp3",
+      "frames": 303,
+      "is_unmuted": true,
+      "badge": "AUTHENTIC RECORDING // UNMUTED SPEECH",
+      "speaker": "MATTHIAS // HARDWARE TEARDOWN LEAD",
+      "title": "Revision 1 Yield Proof",
+      "start_frame": 5515,
+      "end_frame": 5818
+    },
+    {
+      "id": "scene_08",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_08",
+      "audio": "scene_08.wav",
+      "frames": 356,
+      "badge": "REVISION 1 YIELD // ZERO PATCH WIRES",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 4.3 // Working on Revision 1",
+      "show_hardware_price": true,
+      "subclips": [
+        {
+          "video": "hq_cleanroom_silicon_fab.mp4",
+          "start_frame": 0,
+          "frames": 178
+        },
+        {
+          "video": "hq_official_voice_hub_turntable.mp4",
+          "start_frame": 178,
+          "frames": 178
+        }
+      ],
+      "start_frame": 5818,
+      "end_frame": 6174
+    },
+    {
+      "id": "scene_09",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_09",
+      "audio": "scene_09.wav",
+      "frames": 798,
+      "badge": "PRICING MATH // $20 SUB VS API",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 5.1 // The $20 Subscription vs The API",
+      "show_comparison_card": true,
+      "subclips": [
+        {
+          "video": "hq_api_pricing_dashboard.mp4",
+          "start_frame": 0,
+          "frames": 400
+        },
+        {
+          "video": "hq_fable_realtime_speed_terminal.mp4",
+          "start_frame": 400,
+          "frames": 398
+        }
+      ],
+      "start_frame": 6174,
+      "end_frame": 6972
+    },
+    {
+      "id": "sb_02",
+      "type": "video_soundbite",
+      "source_type": "sb",
+      "source_id": "sb_06_rabbany_price_cut",
+      "video": "sb_06_rabbany_price_cut.mp4",
+      "audio": "sb_06_rabbany_price_cut.mp3",
+      "frames": 450,
+      "is_unmuted": true,
+      "badge": "AUTHENTIC RECORDING // UNMUTED SPEECH",
+      "speaker": "RABBANY // AI RESEARCH ENGINEER",
+      "title": "The $8 Token Disruption",
+      "start_frame": 6972,
+      "end_frame": 7422
+    },
+    {
+      "id": "scene_10",
+      "type": "video_broll",
+      "source_type": "vo",
+      "source_id": "scene_10",
+      "audio": "scene_10.wav",
+      "frames": 629,
+      "badge": "FINAL VERDICT // RUNNING IN THE REAL WORLD",
+      "speaker": "ANDREW // DREAMS UNTOLD",
+      "title": "Act 5.2 // The Monthly Bill & Final Verdict",
+      "show_final_ledger": true,
+      "subclips": [
+        {
+          "video": "hq_fable_ai_os_desktop.mp4",
+          "start_frame": 0,
+          "frames": 315
+        },
+        {
+          "video": "hq_live_app_preview_coding.mp4",
+          "start_frame": 315,
+          "frames": 314
+        }
+      ],
+      "start_frame": 7422,
+      "end_frame": 8051
+    }
+  ]
+}

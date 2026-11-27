@@ -1,0 +1,6799 @@
+{
+  "title": "OpenAI GPT Image 2.6 (Sunburst & Flare) vs. Google Imagen 3 \u2014 The Uncomfortable Truth",
+  "project": "gpt_image_26",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_duration_sec": 291.37,
+  "total_duration_frames": 8741,
+  "total_duration_formatted": "4m 51s",
+  "segments": [
+    {
+      "id": "scene_0_1_sb01",
+      "type": "soundbite",
+      "chapter": 0,
+      "scene": "0.1",
+      "title": "OpenAI Launch Hook: GPT Image 2.6 Sunburst & Flare",
+      "audio_file": "gpt_image_26/assets/audio/soundbites/sb01_openai_launch.mp3",
+      "video_file": "gpt_image_26/assets/footage/sb01_openai_launch_unmuted.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": true,
+      "speaker": "OpenAI Engineer",
+      "spoken_text": "Today, we're introducing GPT Image 2.6 Sunburst and Flare, alongside several new features for using them in the API. First up is Speed. GPT Image 2.6 Flare can generate images faster than previous models.",
+      "duration_sec": 15.0,
+      "duration_frames": 450,
+      "start_frame": 0,
+      "end_frame": 450,
+      "telemetry_component": "KeynoteBroadcastBadge",
+      "words_timing_file": "scratch/gpt_image_26/soundbite_timings/sb01_openai_launch.json",
+      "words": {
+        "id": "sb01_openai_launch",
+        "speaker": "OpenAI Engineer",
+        "topic": "GPT Image 2.6 Sunburst & Flare",
+        "video_file": "sb01_openai_launch_unmuted.mp4",
+        "audio_file": "sb01_openai_launch.mp3",
+        "audio_wav_file": "sb01_openai_launch.wav",
+        "video_frames_available": 450,
+        "safe_remotion_frames": 450,
+        "duration_sec": 15.0,
+        "duration_frames": 450,
+        "verified_lufs": "-14.63",
+        "verified_tp_db": "-1.66",
+        "sample_rate": 48000,
+        "channels": 2,
+        "spoken_text": "Today, we're introducing GPT Image 2.6 Sunburst and Flare, alongside several new features for using them in the API. First up is Speed. GPT Image 2.6 Flare can generate images faster than previous models.",
+        "segments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 6.46,
+            "text": "Today, we're introducing GPT Image 2.6 Sunburst and Flare, alongside several new features",
+            "words": [
+              {
+                "word": "Today,",
+                "start": 0.0,
+                "end": 0.46,
+                "probability": 0.9537,
+                "start_frame_30fps": 0,
+                "end_frame_30fps": 14
+              },
+              {
+                "word": "we're",
+                "start": 0.54,
+                "end": 0.96,
+                "probability": 0.9542,
+                "start_frame_30fps": 16,
+                "end_frame_30fps": 29
+              },
+              {
+                "word": "introducing",
+                "start": 0.96,
+                "end": 1.42,
+                "probability": 0.9989,
+                "start_frame_30fps": 29,
+                "end_frame_30fps": 43
+              },
+              {
+                "word": "GPT",
+                "start": 1.42,
+                "end": 1.96,
+                "probability": 0.7312,
+                "start_frame_30fps": 43,
+                "end_frame_30fps": 59
+              },
+              {
+                "word": "Image",
+                "start": 1.96,
+                "end": 2.3,
+                "probability": 0.7205,
+                "start_frame_30fps": 59,
+                "end_frame_30fps": 69
+              },
+              {
+                "word": "2",
+                "start": 2.3,
+                "end": 2.64,
+                "probability": 0.9851,
+                "start_frame_30fps": 69,
+                "end_frame_30fps": 79
+              },
+              {
+                "word": ".6",
+                "start": 2.64,
+                "end": 3.14,
+                "probability": 0.9988,
+                "start_frame_30fps": 79,
+                "end_frame_30fps": 94
+              },
+              {
+                "word": "Sunburst",
+                "start": 3.14,
+                "end": 3.82,
+                "probability": 0.8618,
+                "start_frame_30fps": 94,
+                "end_frame_30fps": 115
+              },
+              {
+                "word": "and",
+                "start": 3.82,
+                "end": 4.16,
+                "probability": 0.9367,
+                "start_frame_30fps": 115,
+                "end_frame_30fps": 125
+              },
+              {
+                "word": "Flare,",
+                "start": 4.16,
+                "end": 4.4,
+                "probability": 0.7147,
+                "start_frame_30fps": 125,
+                "end_frame_30fps": 132
+              },
+              {
+                "word": "alongside",
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.9872,
+                "start_frame_30fps": 149,
+                "end_frame_30fps": 160
+              },
+              {
+                "word": "several",
+                "start": 5.34,
+                "end": 5.88,
+                "probability": 0.9844,
+                "start_frame_30fps": 160,
+                "end_frame_30fps": 176
+              },
+              {
+                "word": "new",
+                "start": 5.88,
+                "end": 6.12,
+                "probability": 0.9982,
+                "start_frame_30fps": 176,
+                "end_frame_30fps": 184
+              },
+              {
+                "word": "features",
+                "start": 6.12,
+                "end": 6.46,
+                "probability": 0.9986,
+                "start_frame_30fps": 184,
+                "end_frame_30fps": 194
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "start": 6.46,
+            "end": 7.68,
+            "text": "for using them in the API.",
+            "words": [
+              {
+                "word": "for",
+                "start": 6.46,
+                "end": 6.84,
+                "probability": 0.9634,
+                "start_frame_30fps": 194,
+                "end_frame_30fps": 205
+              },
+              {
+                "word": "using",
+                "start": 6.84,
+                "end": 7.02,
+                "probability": 0.998,
+                "start_frame_30fps": 205,
+                "end_frame_30fps": 211
+              },
+              {
+                "word": "them",
+                "start": 7.02,
+                "end": 7.22,
+                "probability": 0.9967,
+                "start_frame_30fps": 211,
+                "end_frame_30fps": 217
+              },
+              {
+                "word": "in",
+                "start": 7.22,
+                "end": 7.42,
+                "probability": 0.9967,
+                "start_frame_30fps": 217,
+                "end_frame_30fps": 223
+              },
+              {
+                "word": "the",
+                "start": 7.42,
+                "end": 7.54,
+                "probability": 0.995,
+                "start_frame_30fps": 223,
+                "end_frame_30fps": 226
+              },
+              {
+                "word": "API.",
+                "start": 7.54,
+                "end": 7.68,
+                "probability": 0.9934,
+                "start_frame_30fps": 226,
+                "end_frame_30fps": 230
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "start": 8.76,
+            "end": 9.32,
+            "text": "First up is Speed.",
+            "words": [
+              {
+                "word": "First",
+                "start": 8.76,
+                "end": 8.76,
+                "probability": 0.9904,
+                "start_frame_30fps": 263,
+                "end_frame_30fps": 263
+              },
+              {
+                "word": "up",
+                "start": 8.76,
+                "end": 8.94,
+                "probability": 0.9885,
+                "start_frame_30fps": 263,
+                "end_frame_30fps": 268
+              },
+              {
+                "word": "is",
+                "start": 8.94,
+                "end": 9.1,
+                "probability": 0.9832,
+                "start_frame_30fps": 268,
+                "end_frame_30fps": 273
+              },
+              {
+                "word": "Speed.",
+                "start": 9.1,
+                "end": 9.32,
+                "probability": 0.6947,
+                "start_frame_30fps": 273,
+                "end_frame_30fps": 280
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "start": 10.16,
+            "end": 14.54,
+            "text": "GPT Image 2.6 Flare can generate images faster than previous models.",
+            "words": [
+              {
+                "word": "GPT",
+                "start": 10.16,
+                "end": 10.44,
+                "probability": 0.971,
+                "start_frame_30fps": 305,
+                "end_frame_30fps": 313
+              },
+              {
+                "word": "Image",
+                "start": 10.44,
+                "end": 10.78,
+                "probability": 0.9699,
+                "start_frame_30fps": 313,
+                "end_frame_30fps": 323
+              },
+              {
+                "word": "2",
+                "start": 10.78,
+                "end": 11.1,
+                "probability": 0.9971,
+                "start_frame_30fps": 323,
+                "end_frame_30fps": 333
+              },
+              {
+                "word": ".6",
+                "start": 11.1,
+                "end": 11.5,
+                "probability": 0.9992,
+                "start_frame_30fps": 333,
+                "end_frame_30fps": 345
+              },
+              {
+                "word": "Flare",
+                "start": 11.5,
+                "end": 11.72,
+                "probability": 0.9644,
+                "start_frame_30fps": 345,
+                "end_frame_30fps": 352
+              },
+              {
+                "word": "can",
+                "start": 11.72,
+                "end": 12.16,
+                "probability": 0.991,
+                "start_frame_30fps": 352,
+                "end_frame_30fps": 365
+              },
+              {
+                "word": "generate",
+                "start": 12.16,
+                "end": 12.5,
+                "probability": 0.9988,
+                "start_frame_30fps": 365,
+                "end_frame_30fps": 375
+              },
+              {
+                "word": "images",
+                "start": 12.5,
+                "end": 12.86,
+                "probability": 0.9967,
+                "start_frame_30fps": 375,
+                "end_frame_30fps": 386
+              },
+              {
+                "word": "faster",
+                "start": 12.86,
+                "end": 13.34,
+                "probability": 0.9972,
+                "start_frame_30fps": 386,
+                "end_frame_30fps": 400
+              },
+              {
+                "word": "than",
+                "start": 13.34,
+                "end": 13.92,
+                "probability": 0.9962,
+                "start_frame_30fps": 400,
+                "end_frame_30fps": 418
+              },
+              {
+                "word": "previous",
+                "start": 13.92,
+                "end": 14.24,
+                "probability": 0.9924,
+                "start_frame_30fps": 418,
+                "end_frame_30fps": 427
+              },
+              {
+                "word": "models.",
+                "start": 14.24,
+                "end": 14.54,
+                "probability": 0.9966,
+                "start_frame_30fps": 427,
+                "end_frame_30fps": 436
+              }
+            ]
+          }
+        ],
+        "words": [
+          {
+            "word": "Today,",
+            "start": 0.0,
+            "end": 0.46,
+            "probability": 0.9537,
+            "start_frame_30fps": 0,
+            "end_frame_30fps": 14
+          },
+          {
+            "word": "we're",
+            "start": 0.54,
+            "end": 0.96,
+            "probability": 0.9542,
+            "start_frame_30fps": 16,
+            "end_frame_30fps": 29
+          },
+          {
+            "word": "introducing",
+            "start": 0.96,
+            "end": 1.42,
+            "probability": 0.9989,
+            "start_frame_30fps": 29,
+            "end_frame_30fps": 43
+          },
+          {
+            "word": "GPT",
+            "start": 1.42,
+            "end": 1.96,
+            "probability": 0.7312,
+            "start_frame_30fps": 43,
+            "end_frame_30fps": 59
+          },
+          {
+            "word": "Image",
+            "start": 1.96,
+            "end": 2.3,
+            "probability": 0.7205,
+            "start_frame_30fps": 59,
+            "end_frame_30fps": 69
+          },
+          {
+            "word": "2",
+            "start": 2.3,
+            "end": 2.64,
+            "probability": 0.9851,
+            "start_frame_30fps": 69,
+            "end_frame_30fps": 79
+          },
+          {
+            "word": ".6",
+            "start": 2.64,
+            "end": 3.14,
+            "probability": 0.9988,
+            "start_frame_30fps": 79,
+            "end_frame_30fps": 94
+          },
+          {
+            "word": "Sunburst",
+            "start": 3.14,
+            "end": 3.82,
+            "probability": 0.8618,
+            "start_frame_30fps": 94,
+            "end_frame_30fps": 115
+          },
+          {
+            "word": "and",
+            "start": 3.82,
+            "end": 4.16,
+            "probability": 0.9367,
+            "start_frame_30fps": 115,
+            "end_frame_30fps": 125
+          },
+          {
+            "word": "Flare,",
+            "start": 4.16,
+            "end": 4.4,
+            "probability": 0.7147,
+            "start_frame_30fps": 125,
+            "end_frame_30fps": 132
+          },
+          {
+            "word": "alongside",
+            "start": 4.98,
+            "end": 5.34,
+            "probability": 0.9872,
+            "start_frame_30fps": 149,
+            "end_frame_30fps": 160
+          },
+          {
+            "word": "several",
+            "start": 5.34,
+            "end": 5.88,
+            "probability": 0.9844,
+            "start_frame_30fps": 160,
+            "end_frame_30fps": 176
+          },
+          {
+            "word": "new",
+            "start": 5.88,
+            "end": 6.12,
+            "probability": 0.9982,
+            "start_frame_30fps": 176,
+            "end_frame_30fps": 184
+          },
+          {
+            "word": "features",
+            "start": 6.12,
+            "end": 6.46,
+            "probability": 0.9986,
+            "start_frame_30fps": 184,
+            "end_frame_30fps": 194
+          },
+          {
+            "word": "for",
+            "start": 6.46,
+            "end": 6.84,
+            "probability": 0.9634,
+            "start_frame_30fps": 194,
+            "end_frame_30fps": 205
+          },
+          {
+            "word": "using",
+            "start": 6.84,
+            "end": 7.02,
+            "probability": 0.998,
+            "start_frame_30fps": 205,
+            "end_frame_30fps": 211
+          },
+          {
+            "word": "them",
+            "start": 7.02,
+            "end": 7.22,
+            "probability": 0.9967,
+            "start_frame_30fps": 211,
+            "end_frame_30fps": 217
+          },
+          {
+            "word": "in",
+            "start": 7.22,
+            "end": 7.42,
+            "probability": 0.9967,
+            "start_frame_30fps": 217,
+            "end_frame_30fps": 223
+          },
+          {
+            "word": "the",
+            "start": 7.42,
+            "end": 7.54,
+            "probability": 0.995,
+            "start_frame_30fps": 223,
+            "end_frame_30fps": 226
+          },
+          {
+            "word": "API.",
+            "start": 7.54,
+            "end": 7.68,
+            "probability": 0.9934,
+            "start_frame_30fps": 226,
+            "end_frame_30fps": 230
+          },
+          {
+            "word": "First",
+            "start": 8.76,
+            "end": 8.76,
+            "probability": 0.9904,
+            "start_frame_30fps": 263,
+            "end_frame_30fps": 263
+          },
+          {
+            "word": "up",
+            "start": 8.76,
+            "end": 8.94,
+            "probability": 0.9885,
+            "start_frame_30fps": 263,
+            "end_frame_30fps": 268
+          },
+          {
+            "word": "is",
+            "start": 8.94,
+            "end": 9.1,
+            "probability": 0.9832,
+            "start_frame_30fps": 268,
+            "end_frame_30fps": 273
+          },
+          {
+            "word": "Speed.",
+            "start": 9.1,
+            "end": 9.32,
+            "probability": 0.6947,
+            "start_frame_30fps": 273,
+            "end_frame_30fps": 280
+          },
+          {
+            "word": "GPT",
+            "start": 10.16,
+            "end": 10.44,
+            "probability": 0.971,
+            "start_frame_30fps": 305,
+            "end_frame_30fps": 313
+          },
+          {
+            "word": "Image",
+            "start": 10.44,
+            "end": 10.78,
+            "probability": 0.9699,
+            "start_frame_30fps": 313,
+            "end_frame_30fps": 323
+          },
+          {
+            "word": "2",
+            "start": 10.78,
+            "end": 11.1,
+            "probability": 0.9971,
+            "start_frame_30fps": 323,
+            "end_frame_30fps": 333
+          },
+          {
+            "word": ".6",
+            "start": 11.1,
+            "end": 11.5,
+            "probability": 0.9992,
+            "start_frame_30fps": 333,
+            "end_frame_30fps": 345
+          },
+          {
+            "word": "Flare",
+            "start": 11.5,
+            "end": 11.72,
+            "probability": 0.9644,
+            "start_frame_30fps": 345,
+            "end_frame_30fps": 352
+          },
+          {
+            "word": "can",
+            "start": 11.72,
+            "end": 12.16,
+            "probability": 0.991,
+            "start_frame_30fps": 352,
+            "end_frame_30fps": 365
+          },
+          {
+            "word": "generate",
+            "start": 12.16,
+            "end": 12.5,
+            "probability": 0.9988,
+            "start_frame_30fps": 365,
+            "end_frame_30fps": 375
+          },
+          {
+            "word": "images",
+            "start": 12.5,
+            "end": 12.86,
+            "probability": 0.9967,
+            "start_frame_30fps": 375,
+            "end_frame_30fps": 386
+          },
+          {
+            "word": "faster",
+            "start": 12.86,
+            "end": 13.34,
+            "probability": 0.9972,
+            "start_frame_30fps": 386,
+            "end_frame_30fps": 400
+          },
+          {
+            "word": "than",
+            "start": 13.34,
+            "end": 13.92,
+            "probability": 0.9962,
+            "start_frame_30fps": 400,
+            "end_frame_30fps": 418
+          },
+          {
+            "word": "previous",
+            "start": 13.92,
+            "end": 14.24,
+            "probability": 0.9924,
+            "start_frame_30fps": 418,
+            "end_frame_30fps": 427
+          },
+          {
+            "word": "models.",
+            "start": 14.24,
+            "end": 14.54,
+            "probability": 0.9966,
+            "start_frame_30fps": 427,
+            "end_frame_30fps": 436
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_0_2_vo",
+      "type": "voiceover",
+      "chapter": 0,
+      "scene": "0.2",
+      "title": "The Six-Second Draft & Dual Split Architecture",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_0_2_flare_speed.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_openai_speed_6s.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Watch that timer in the corner. Six seconds flat. OpenAI didn't just release a single model update. They quietly split image generation into two completely separate engines. Flare is built for raw velocity. Fast mockups, rough concept art, and wireframe layouts before you commit real money. But right beside it is Sunburst. And that's where OpenAI is attempting something no other lab has tried.",
+      "duration_sec": 26.06,
+      "duration_frames": 782,
+      "start_frame": 450,
+      "end_frame": 1232,
+      "telemetry_component": "TelemetryHUD",
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_0_2_flare_speed_words.json",
+      "words": [
+        {
+          "word": "Watch",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.83
+        },
+        {
+          "word": "that",
+          "start": 0.28,
+          "end": 0.52,
+          "probability": 0.989
+        },
+        {
+          "word": "timer",
+          "start": 0.52,
+          "end": 0.82,
+          "probability": 0.959
+        },
+        {
+          "word": "in",
+          "start": 0.82,
+          "end": 0.94,
+          "probability": 0.993
+        },
+        {
+          "word": "the",
+          "start": 0.94,
+          "end": 1.0,
+          "probability": 0.996
+        },
+        {
+          "word": "corner.",
+          "start": 1.0,
+          "end": 1.24,
+          "probability": 0.997
+        },
+        {
+          "word": "Six",
+          "start": 1.84,
+          "end": 1.98,
+          "probability": 0.631
+        },
+        {
+          "word": "seconds",
+          "start": 1.98,
+          "end": 2.38,
+          "probability": 0.98
+        },
+        {
+          "word": "flat.",
+          "start": 2.38,
+          "end": 2.7,
+          "probability": 0.97
+        },
+        {
+          "word": "OpenAI",
+          "start": 3.22,
+          "end": 3.64,
+          "probability": 0.66
+        },
+        {
+          "word": "didn't",
+          "start": 3.64,
+          "end": 4.06,
+          "probability": 0.983
+        },
+        {
+          "word": "just",
+          "start": 4.06,
+          "end": 4.24,
+          "probability": 0.994
+        },
+        {
+          "word": "release",
+          "start": 4.24,
+          "end": 4.6,
+          "probability": 0.997
+        },
+        {
+          "word": "a",
+          "start": 4.6,
+          "end": 4.94,
+          "probability": 0.995
+        },
+        {
+          "word": "single",
+          "start": 4.94,
+          "end": 5.24,
+          "probability": 0.993
+        },
+        {
+          "word": "model",
+          "start": 5.24,
+          "end": 5.5,
+          "probability": 0.799
+        },
+        {
+          "word": "update.",
+          "start": 5.5,
+          "end": 5.94,
+          "probability": 0.995
+        },
+        {
+          "word": "They",
+          "start": 6.32,
+          "end": 6.56,
+          "probability": 0.993
+        },
+        {
+          "word": "quietly",
+          "start": 6.56,
+          "end": 7.02,
+          "probability": 0.986
+        },
+        {
+          "word": "split",
+          "start": 7.02,
+          "end": 7.48,
+          "probability": 0.994
+        },
+        {
+          "word": "image",
+          "start": 7.48,
+          "end": 7.94,
+          "probability": 0.975
+        },
+        {
+          "word": "generation",
+          "start": 7.94,
+          "end": 8.68,
+          "probability": 0.993
+        },
+        {
+          "word": "into",
+          "start": 8.68,
+          "end": 9.12,
+          "probability": 0.992
+        },
+        {
+          "word": "two",
+          "start": 9.12,
+          "end": 9.62,
+          "probability": 0.962
+        },
+        {
+          "word": "completely",
+          "start": 9.62,
+          "end": 10.22,
+          "probability": 0.997
+        },
+        {
+          "word": "separate",
+          "start": 10.22,
+          "end": 10.68,
+          "probability": 0.992
+        },
+        {
+          "word": "engines.",
+          "start": 10.68,
+          "end": 10.98,
+          "probability": 0.996
+        },
+        {
+          "word": "Flare",
+          "start": 11.62,
+          "end": 12.0,
+          "probability": 0.675
+        },
+        {
+          "word": "is",
+          "start": 12.0,
+          "end": 12.34,
+          "probability": 0.994
+        },
+        {
+          "word": "built",
+          "start": 12.34,
+          "end": 12.66,
+          "probability": 0.972
+        },
+        {
+          "word": "for",
+          "start": 12.66,
+          "end": 13.0,
+          "probability": 0.999
+        },
+        {
+          "word": "raw",
+          "start": 13.0,
+          "end": 13.3,
+          "probability": 0.774
+        },
+        {
+          "word": "velocity.",
+          "start": 13.3,
+          "end": 13.8,
+          "probability": 0.991
+        },
+        {
+          "word": "Fast",
+          "start": 14.44,
+          "end": 14.68,
+          "probability": 0.861
+        },
+        {
+          "word": "mockups,",
+          "start": 14.68,
+          "end": 15.18,
+          "probability": 0.576
+        },
+        {
+          "word": "rough",
+          "start": 15.66,
+          "end": 15.8,
+          "probability": 0.982
+        },
+        {
+          "word": "concept",
+          "start": 15.8,
+          "end": 16.26,
+          "probability": 0.992
+        },
+        {
+          "word": "art,",
+          "start": 16.26,
+          "end": 16.58,
+          "probability": 0.994
+        },
+        {
+          "word": "and",
+          "start": 16.9,
+          "end": 17.04,
+          "probability": 0.997
+        },
+        {
+          "word": "wireframe",
+          "start": 17.04,
+          "end": 17.56,
+          "probability": 0.963
+        },
+        {
+          "word": "layouts",
+          "start": 17.56,
+          "end": 17.98,
+          "probability": 0.984
+        },
+        {
+          "word": "before",
+          "start": 17.98,
+          "end": 18.44,
+          "probability": 0.986
+        },
+        {
+          "word": "you",
+          "start": 18.44,
+          "end": 18.68,
+          "probability": 0.999
+        },
+        {
+          "word": "commit",
+          "start": 18.68,
+          "end": 18.98,
+          "probability": 0.995
+        },
+        {
+          "word": "real",
+          "start": 18.98,
+          "end": 19.3,
+          "probability": 0.993
+        },
+        {
+          "word": "money.",
+          "start": 19.3,
+          "end": 19.68,
+          "probability": 0.997
+        },
+        {
+          "word": "But",
+          "start": 20.08,
+          "end": 20.26,
+          "probability": 0.985
+        },
+        {
+          "word": "right",
+          "start": 20.26,
+          "end": 20.42,
+          "probability": 0.969
+        },
+        {
+          "word": "beside",
+          "start": 20.42,
+          "end": 20.84,
+          "probability": 0.996
+        },
+        {
+          "word": "it",
+          "start": 20.84,
+          "end": 21.1,
+          "probability": 0.817
+        },
+        {
+          "word": "is",
+          "start": 21.1,
+          "end": 21.22,
+          "probability": 0.967
+        },
+        {
+          "word": "sunburst.",
+          "start": 21.22,
+          "end": 21.68,
+          "probability": 0.945
+        },
+        {
+          "word": "And",
+          "start": 22.34,
+          "end": 22.46,
+          "probability": 0.986
+        },
+        {
+          "word": "that's",
+          "start": 22.46,
+          "end": 22.68,
+          "probability": 0.993
+        },
+        {
+          "word": "where",
+          "start": 22.68,
+          "end": 22.76,
+          "probability": 0.989
+        },
+        {
+          "word": "OpenAI",
+          "start": 22.76,
+          "end": 23.36,
+          "probability": 0.918
+        },
+        {
+          "word": "is",
+          "start": 23.36,
+          "end": 23.96,
+          "probability": 0.994
+        },
+        {
+          "word": "attempting",
+          "start": 23.96,
+          "end": 24.34,
+          "probability": 0.999
+        },
+        {
+          "word": "something",
+          "start": 24.34,
+          "end": 24.76,
+          "probability": 0.993
+        },
+        {
+          "word": "no",
+          "start": 24.76,
+          "end": 25.04,
+          "probability": 0.99
+        },
+        {
+          "word": "other",
+          "start": 25.04,
+          "end": 25.32,
+          "probability": 0.999
+        },
+        {
+          "word": "lab",
+          "start": 25.32,
+          "end": 25.56,
+          "probability": 0.986
+        },
+        {
+          "word": "has",
+          "start": 25.56,
+          "end": 25.74,
+          "probability": 0.946
+        },
+        {
+          "word": "tried.",
+          "start": 25.74,
+          "end": 26.06,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": "scene_0_3_vo",
+      "type": "voiceover",
+      "chapter": 0,
+      "scene": "0.3",
+      "title": "The 26-Animal Alphabet Reasoning Test",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_0_3_glass_reasoning.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_openai_complexity_alphabet.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Look at this prompt: twenty-six glass animals, every letter from A to Z, carved in crystal. Previous image models failed this every single time. They hallucinated letters or merged shapes together. Sunburst introduces a literal reasoning budget for pixels. When you set complexity to high, the model pauses. It plans the 2D spatial coordinates before running the diffusion process. Every single letter renders in exact alphabetical order.",
+      "duration_sec": 30.12,
+      "duration_frames": 904,
+      "start_frame": 1232,
+      "end_frame": 2136,
+      "telemetry_component": "TelemetryHUD",
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_0_3_glass_reasoning_words.json",
+      "words": [
+        {
+          "word": "Look",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.859
+        },
+        {
+          "word": "at",
+          "start": 0.22,
+          "end": 0.36,
+          "probability": 0.996
+        },
+        {
+          "word": "this",
+          "start": 0.36,
+          "end": 0.54,
+          "probability": 0.994
+        },
+        {
+          "word": "prompt,",
+          "start": 0.54,
+          "end": 0.9,
+          "probability": 0.993
+        },
+        {
+          "word": "26",
+          "start": 1.44,
+          "end": 1.84,
+          "probability": 0.636
+        },
+        {
+          "word": "glass",
+          "start": 1.84,
+          "end": 2.32,
+          "probability": 0.785
+        },
+        {
+          "word": "animals,",
+          "start": 2.32,
+          "end": 2.88,
+          "probability": 0.985
+        },
+        {
+          "word": "every",
+          "start": 3.44,
+          "end": 3.74,
+          "probability": 0.935
+        },
+        {
+          "word": "letter",
+          "start": 3.74,
+          "end": 3.98,
+          "probability": 0.994
+        },
+        {
+          "word": "from",
+          "start": 3.98,
+          "end": 4.26,
+          "probability": 0.995
+        },
+        {
+          "word": "A",
+          "start": 4.26,
+          "end": 4.52,
+          "probability": 0.785
+        },
+        {
+          "word": "to",
+          "start": 4.52,
+          "end": 4.64,
+          "probability": 0.929
+        },
+        {
+          "word": "Z,",
+          "start": 4.64,
+          "end": 5.04,
+          "probability": 0.987
+        },
+        {
+          "word": "Carve",
+          "start": 5.46,
+          "end": 5.98,
+          "probability": 0.415
+        },
+        {
+          "word": "and",
+          "start": 5.98,
+          "end": 6.06,
+          "probability": 0.917
+        },
+        {
+          "word": "Crystal.",
+          "start": 6.06,
+          "end": 6.44,
+          "probability": 0.88
+        },
+        {
+          "word": "Previous",
+          "start": 7.0,
+          "end": 7.32,
+          "probability": 0.934
+        },
+        {
+          "word": "image",
+          "start": 7.32,
+          "end": 7.52,
+          "probability": 0.961
+        },
+        {
+          "word": "models",
+          "start": 7.52,
+          "end": 7.94,
+          "probability": 0.998
+        },
+        {
+          "word": "failed",
+          "start": 7.94,
+          "end": 8.4,
+          "probability": 0.645
+        },
+        {
+          "word": "this",
+          "start": 8.4,
+          "end": 8.7,
+          "probability": 0.997
+        },
+        {
+          "word": "every",
+          "start": 8.7,
+          "end": 9.24,
+          "probability": 0.971
+        },
+        {
+          "word": "single",
+          "start": 9.24,
+          "end": 9.56,
+          "probability": 0.997
+        },
+        {
+          "word": "time.",
+          "start": 9.56,
+          "end": 9.92,
+          "probability": 0.998
+        },
+        {
+          "word": "They",
+          "start": 10.36,
+          "end": 10.48,
+          "probability": 0.988
+        },
+        {
+          "word": "hallucinated",
+          "start": 10.48,
+          "end": 11.14,
+          "probability": 0.988
+        },
+        {
+          "word": "letters",
+          "start": 11.14,
+          "end": 11.54,
+          "probability": 0.997
+        },
+        {
+          "word": "or",
+          "start": 11.54,
+          "end": 12.06,
+          "probability": 0.799
+        },
+        {
+          "word": "merged",
+          "start": 12.06,
+          "end": 12.44,
+          "probability": 0.889
+        },
+        {
+          "word": "shapes",
+          "start": 12.44,
+          "end": 12.86,
+          "probability": 0.997
+        },
+        {
+          "word": "together.",
+          "start": 12.86,
+          "end": 13.42,
+          "probability": 0.995
+        },
+        {
+          "word": "Sunburst",
+          "start": 14.08,
+          "end": 14.4,
+          "probability": 0.894
+        },
+        {
+          "word": "introduces",
+          "start": 14.4,
+          "end": 15.28,
+          "probability": 0.989
+        },
+        {
+          "word": "a",
+          "start": 15.28,
+          "end": 15.64,
+          "probability": 0.984
+        },
+        {
+          "word": "literal",
+          "start": 15.64,
+          "end": 16.0,
+          "probability": 0.994
+        },
+        {
+          "word": "reasoning",
+          "start": 16.0,
+          "end": 16.6,
+          "probability": 0.933
+        },
+        {
+          "word": "budget",
+          "start": 16.6,
+          "end": 17.1,
+          "probability": 0.988
+        },
+        {
+          "word": "for",
+          "start": 17.1,
+          "end": 17.44,
+          "probability": 0.997
+        },
+        {
+          "word": "pixels.",
+          "start": 17.44,
+          "end": 17.82,
+          "probability": 0.954
+        },
+        {
+          "word": "When",
+          "start": 18.44,
+          "end": 18.62,
+          "probability": 0.996
+        },
+        {
+          "word": "you",
+          "start": 18.62,
+          "end": 18.7,
+          "probability": 0.999
+        },
+        {
+          "word": "set",
+          "start": 18.7,
+          "end": 18.86,
+          "probability": 0.997
+        },
+        {
+          "word": "complexity",
+          "start": 18.86,
+          "end": 19.34,
+          "probability": 0.994
+        },
+        {
+          "word": "to",
+          "start": 19.34,
+          "end": 19.68,
+          "probability": 0.997
+        },
+        {
+          "word": "high,",
+          "start": 19.68,
+          "end": 20.06,
+          "probability": 0.908
+        },
+        {
+          "word": "the",
+          "start": 20.4,
+          "end": 20.58,
+          "probability": 0.998
+        },
+        {
+          "word": "model",
+          "start": 20.58,
+          "end": 20.88,
+          "probability": 0.991
+        },
+        {
+          "word": "pauses.",
+          "start": 20.88,
+          "end": 21.34,
+          "probability": 0.968
+        },
+        {
+          "word": "It",
+          "start": 21.88,
+          "end": 22.06,
+          "probability": 0.992
+        },
+        {
+          "word": "plans",
+          "start": 22.06,
+          "end": 22.38,
+          "probability": 0.979
+        },
+        {
+          "word": "the",
+          "start": 22.38,
+          "end": 22.66,
+          "probability": 0.99
+        },
+        {
+          "word": "2D",
+          "start": 22.66,
+          "end": 23.24,
+          "probability": 0.878
+        },
+        {
+          "word": "spatial",
+          "start": 23.24,
+          "end": 23.74,
+          "probability": 0.982
+        },
+        {
+          "word": "coordinates",
+          "start": 23.74,
+          "end": 24.16,
+          "probability": 0.997
+        },
+        {
+          "word": "before",
+          "start": 24.16,
+          "end": 24.86,
+          "probability": 0.956
+        },
+        {
+          "word": "running",
+          "start": 24.86,
+          "end": 25.24,
+          "probability": 0.997
+        },
+        {
+          "word": "the",
+          "start": 25.24,
+          "end": 25.4,
+          "probability": 0.997
+        },
+        {
+          "word": "diffusion",
+          "start": 25.4,
+          "end": 25.74,
+          "probability": 0.997
+        },
+        {
+          "word": "process.",
+          "start": 25.74,
+          "end": 26.22,
+          "probability": 0.999
+        },
+        {
+          "word": "Every",
+          "start": 26.22,
+          "end": 27.16,
+          "probability": 0.097
+        },
+        {
+          "word": "single",
+          "start": 27.16,
+          "end": 27.52,
+          "probability": 0.997
+        },
+        {
+          "word": "letter",
+          "start": 27.52,
+          "end": 27.8,
+          "probability": 0.99
+        },
+        {
+          "word": "renders",
+          "start": 27.8,
+          "end": 28.28,
+          "probability": 0.988
+        },
+        {
+          "word": "in",
+          "start": 28.28,
+          "end": 28.46,
+          "probability": 0.603
+        },
+        {
+          "word": "exact",
+          "start": 28.46,
+          "end": 28.84,
+          "probability": 0.965
+        },
+        {
+          "word": "alphabetical",
+          "start": 28.84,
+          "end": 29.88,
+          "probability": 0.974
+        },
+        {
+          "word": "order.",
+          "start": 29.88,
+          "end": 30.12,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": "scene_0_4_sb05",
+      "type": "soundbite",
+      "chapter": 0,
+      "scene": "0.4",
+      "title": "Google Cloud: Imagen 3 Fast vs Standard",
+      "audio_file": "gpt_image_26/assets/audio/soundbites/sb05_google_fast_vs_standard.mp3",
+      "video_file": "gpt_image_26/assets/footage/sb05_google_fast_vs_standard_unmuted.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": true,
+      "speaker": "Google Cloud Advocate",
+      "spoken_text": "and some additional text. To accomplish this, we could use the following prompt. A minimalistic can of strawberry sparkling water with only the sparkle water logo and your summer flavor.",
+      "duration_sec": 13.53,
+      "duration_frames": 405,
+      "start_frame": 2136,
+      "end_frame": 2541,
+      "telemetry_component": "KeynoteBroadcastBadge",
+      "words_timing_file": "scratch/gpt_image_26/soundbite_timings/sb05_google_fast_vs_standard.json",
+      "words": {
+        "id": "sb05_google_fast_vs_standard",
+        "speaker": "Google Cloud Advocate",
+        "topic": "Imagen 3 Fast vs Standard Latency & Quality",
+        "video_file": "sb05_google_fast_vs_standard_unmuted.mp4",
+        "audio_file": "sb05_google_fast_vs_standard.mp3",
+        "audio_wav_file": "sb05_google_fast_vs_standard.wav",
+        "video_frames_available": 406,
+        "safe_remotion_frames": 405,
+        "duration_sec": 13.533,
+        "duration_frames": 405,
+        "verified_lufs": "-14.26",
+        "verified_tp_db": "-1.86",
+        "sample_rate": 48000,
+        "channels": 2,
+        "spoken_text": "and some additional text. To accomplish this, we could use the following prompt. A minimalistic can of strawberry sparkling water with only the sparkle water logo and your summer flavor.",
+        "segments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 1.58,
+            "text": "and some additional text.",
+            "words": [
+              {
+                "word": "and",
+                "start": 0.0,
+                "end": 0.18,
+                "probability": 0.7892,
+                "start_frame_30fps": 0,
+                "end_frame_30fps": 5
+              },
+              {
+                "word": "some",
+                "start": 0.18,
+                "end": 0.82,
+                "probability": 0.9003,
+                "start_frame_30fps": 5,
+                "end_frame_30fps": 25
+              },
+              {
+                "word": "additional",
+                "start": 0.82,
+                "end": 1.2,
+                "probability": 0.9989,
+                "start_frame_30fps": 25,
+                "end_frame_30fps": 36
+              },
+              {
+                "word": "text.",
+                "start": 1.2,
+                "end": 1.58,
+                "probability": 0.9697,
+                "start_frame_30fps": 36,
+                "end_frame_30fps": 47
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "start": 2.54,
+            "end": 5.44,
+            "text": "To accomplish this, we could use the following prompt.",
+            "words": [
+              {
+                "word": "To",
+                "start": 2.54,
+                "end": 2.64,
+                "probability": 0.995,
+                "start_frame_30fps": 76,
+                "end_frame_30fps": 79
+              },
+              {
+                "word": "accomplish",
+                "start": 2.64,
+                "end": 2.92,
+                "probability": 0.9994,
+                "start_frame_30fps": 79,
+                "end_frame_30fps": 88
+              },
+              {
+                "word": "this,",
+                "start": 2.92,
+                "end": 3.46,
+                "probability": 0.9986,
+                "start_frame_30fps": 88,
+                "end_frame_30fps": 104
+              },
+              {
+                "word": "we",
+                "start": 4.1,
+                "end": 4.18,
+                "probability": 0.9958,
+                "start_frame_30fps": 123,
+                "end_frame_30fps": 125
+              },
+              {
+                "word": "could",
+                "start": 4.18,
+                "end": 4.36,
+                "probability": 0.998,
+                "start_frame_30fps": 125,
+                "end_frame_30fps": 131
+              },
+              {
+                "word": "use",
+                "start": 4.36,
+                "end": 4.58,
+                "probability": 0.9988,
+                "start_frame_30fps": 131,
+                "end_frame_30fps": 137
+              },
+              {
+                "word": "the",
+                "start": 4.58,
+                "end": 4.78,
+                "probability": 0.998,
+                "start_frame_30fps": 137,
+                "end_frame_30fps": 143
+              },
+              {
+                "word": "following",
+                "start": 4.78,
+                "end": 5.08,
+                "probability": 0.9957,
+                "start_frame_30fps": 143,
+                "end_frame_30fps": 152
+              },
+              {
+                "word": "prompt.",
+                "start": 5.08,
+                "end": 5.44,
+                "probability": 0.9982,
+                "start_frame_30fps": 152,
+                "end_frame_30fps": 163
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "start": 6.52,
+            "end": 9.34,
+            "text": "A minimalistic can of strawberry sparkling water",
+            "words": [
+              {
+                "word": "A",
+                "start": 6.52,
+                "end": 6.58,
+                "probability": 0.9865,
+                "start_frame_30fps": 196,
+                "end_frame_30fps": 197
+              },
+              {
+                "word": "minimalistic",
+                "start": 6.58,
+                "end": 7.32,
+                "probability": 0.9772,
+                "start_frame_30fps": 197,
+                "end_frame_30fps": 220
+              },
+              {
+                "word": "can",
+                "start": 7.32,
+                "end": 7.64,
+                "probability": 0.9947,
+                "start_frame_30fps": 220,
+                "end_frame_30fps": 229
+              },
+              {
+                "word": "of",
+                "start": 7.64,
+                "end": 7.92,
+                "probability": 0.9989,
+                "start_frame_30fps": 229,
+                "end_frame_30fps": 238
+              },
+              {
+                "word": "strawberry",
+                "start": 7.92,
+                "end": 8.22,
+                "probability": 0.9421,
+                "start_frame_30fps": 238,
+                "end_frame_30fps": 247
+              },
+              {
+                "word": "sparkling",
+                "start": 8.22,
+                "end": 8.8,
+                "probability": 0.9836,
+                "start_frame_30fps": 247,
+                "end_frame_30fps": 264
+              },
+              {
+                "word": "water",
+                "start": 8.8,
+                "end": 9.34,
+                "probability": 0.9995,
+                "start_frame_30fps": 264,
+                "end_frame_30fps": 280
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "start": 9.96,
+            "end": 11.6,
+            "text": "with only the sparkle water logo",
+            "words": [
+              {
+                "word": "with",
+                "start": 9.69,
+                "end": 10.04,
+                "probability": 0.5586,
+                "start_frame_30fps": 291,
+                "end_frame_30fps": 301
+              },
+              {
+                "word": "only",
+                "start": 10.04,
+                "end": 10.38,
+                "probability": 0.9986,
+                "start_frame_30fps": 301,
+                "end_frame_30fps": 311
+              },
+              {
+                "word": "the",
+                "start": 10.38,
+                "end": 10.58,
+                "probability": 0.998,
+                "start_frame_30fps": 311,
+                "end_frame_30fps": 317
+              },
+              {
+                "word": "sparkle",
+                "start": 10.58,
+                "end": 11.06,
+                "probability": 0.7804,
+                "start_frame_30fps": 317,
+                "end_frame_30fps": 332
+              },
+              {
+                "word": "water",
+                "start": 11.06,
+                "end": 11.24,
+                "probability": 0.8872,
+                "start_frame_30fps": 332,
+                "end_frame_30fps": 337
+              },
+              {
+                "word": "logo",
+                "start": 11.24,
+                "end": 11.6,
+                "probability": 0.9864,
+                "start_frame_30fps": 337,
+                "end_frame_30fps": 348
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "start": 12.12,
+            "end": 13.28,
+            "text": "and your summer flavor.",
+            "words": [
+              {
+                "word": "and",
+                "start": 11.87,
+                "end": 12.22,
+                "probability": 0.9509,
+                "start_frame_30fps": 356,
+                "end_frame_30fps": 367
+              },
+              {
+                "word": "your",
+                "start": 12.22,
+                "end": 12.48,
+                "probability": 0.9845,
+                "start_frame_30fps": 367,
+                "end_frame_30fps": 374
+              },
+              {
+                "word": "summer",
+                "start": 12.48,
+                "end": 12.86,
+                "probability": 0.9907,
+                "start_frame_30fps": 374,
+                "end_frame_30fps": 386
+              },
+              {
+                "word": "flavor.",
+                "start": 12.86,
+                "end": 13.28,
+                "probability": 0.9812,
+                "start_frame_30fps": 386,
+                "end_frame_30fps": 398
+              }
+            ]
+          }
+        ],
+        "words": [
+          {
+            "word": "and",
+            "start": 0.0,
+            "end": 0.18,
+            "probability": 0.7892,
+            "start_frame_30fps": 0,
+            "end_frame_30fps": 5
+          },
+          {
+            "word": "some",
+            "start": 0.18,
+            "end": 0.82,
+            "probability": 0.9003,
+            "start_frame_30fps": 5,
+            "end_frame_30fps": 25
+          },
+          {
+            "word": "additional",
+            "start": 0.82,
+            "end": 1.2,
+            "probability": 0.9989,
+            "start_frame_30fps": 25,
+            "end_frame_30fps": 36
+          },
+          {
+            "word": "text.",
+            "start": 1.2,
+            "end": 1.58,
+            "probability": 0.9697,
+            "start_frame_30fps": 36,
+            "end_frame_30fps": 47
+          },
+          {
+            "word": "To",
+            "start": 2.54,
+            "end": 2.64,
+            "probability": 0.995,
+            "start_frame_30fps": 76,
+            "end_frame_30fps": 79
+          },
+          {
+            "word": "accomplish",
+            "start": 2.64,
+            "end": 2.92,
+            "probability": 0.9994,
+            "start_frame_30fps": 79,
+            "end_frame_30fps": 88
+          },
+          {
+            "word": "this,",
+            "start": 2.92,
+            "end": 3.46,
+            "probability": 0.9986,
+            "start_frame_30fps": 88,
+            "end_frame_30fps": 104
+          },
+          {
+            "word": "we",
+            "start": 4.1,
+            "end": 4.18,
+            "probability": 0.9958,
+            "start_frame_30fps": 123,
+            "end_frame_30fps": 125
+          },
+          {
+            "word": "could",
+            "start": 4.18,
+            "end": 4.36,
+            "probability": 0.998,
+            "start_frame_30fps": 125,
+            "end_frame_30fps": 131
+          },
+          {
+            "word": "use",
+            "start": 4.36,
+            "end": 4.58,
+            "probability": 0.9988,
+            "start_frame_30fps": 131,
+            "end_frame_30fps": 137
+          },
+          {
+            "word": "the",
+            "start": 4.58,
+            "end": 4.78,
+            "probability": 0.998,
+            "start_frame_30fps": 137,
+            "end_frame_30fps": 143
+          },
+          {
+            "word": "following",
+            "start": 4.78,
+            "end": 5.08,
+            "probability": 0.9957,
+            "start_frame_30fps": 143,
+            "end_frame_30fps": 152
+          },
+          {
+            "word": "prompt.",
+            "start": 5.08,
+            "end": 5.44,
+            "probability": 0.9982,
+            "start_frame_30fps": 152,
+            "end_frame_30fps": 163
+          },
+          {
+            "word": "A",
+            "start": 6.52,
+            "end": 6.58,
+            "probability": 0.9865,
+            "start_frame_30fps": 196,
+            "end_frame_30fps": 197
+          },
+          {
+            "word": "minimalistic",
+            "start": 6.58,
+            "end": 7.32,
+            "probability": 0.9772,
+            "start_frame_30fps": 197,
+            "end_frame_30fps": 220
+          },
+          {
+            "word": "can",
+            "start": 7.32,
+            "end": 7.64,
+            "probability": 0.9947,
+            "start_frame_30fps": 220,
+            "end_frame_30fps": 229
+          },
+          {
+            "word": "of",
+            "start": 7.64,
+            "end": 7.92,
+            "probability": 0.9989,
+            "start_frame_30fps": 229,
+            "end_frame_30fps": 238
+          },
+          {
+            "word": "strawberry",
+            "start": 7.92,
+            "end": 8.22,
+            "probability": 0.9421,
+            "start_frame_30fps": 238,
+            "end_frame_30fps": 247
+          },
+          {
+            "word": "sparkling",
+            "start": 8.22,
+            "end": 8.8,
+            "probability": 0.9836,
+            "start_frame_30fps": 247,
+            "end_frame_30fps": 264
+          },
+          {
+            "word": "water",
+            "start": 8.8,
+            "end": 9.34,
+            "probability": 0.9995,
+            "start_frame_30fps": 264,
+            "end_frame_30fps": 280
+          },
+          {
+            "word": "with",
+            "start": 9.69,
+            "end": 10.04,
+            "probability": 0.5586,
+            "start_frame_30fps": 291,
+            "end_frame_30fps": 301
+          },
+          {
+            "word": "only",
+            "start": 10.04,
+            "end": 10.38,
+            "probability": 0.9986,
+            "start_frame_30fps": 301,
+            "end_frame_30fps": 311
+          },
+          {
+            "word": "the",
+            "start": 10.38,
+            "end": 10.58,
+            "probability": 0.998,
+            "start_frame_30fps": 311,
+            "end_frame_30fps": 317
+          },
+          {
+            "word": "sparkle",
+            "start": 10.58,
+            "end": 11.06,
+            "probability": 0.7804,
+            "start_frame_30fps": 317,
+            "end_frame_30fps": 332
+          },
+          {
+            "word": "water",
+            "start": 11.06,
+            "end": 11.24,
+            "probability": 0.8872,
+            "start_frame_30fps": 332,
+            "end_frame_30fps": 337
+          },
+          {
+            "word": "logo",
+            "start": 11.24,
+            "end": 11.6,
+            "probability": 0.9864,
+            "start_frame_30fps": 337,
+            "end_frame_30fps": 348
+          },
+          {
+            "word": "and",
+            "start": 11.87,
+            "end": 12.22,
+            "probability": 0.9509,
+            "start_frame_30fps": 356,
+            "end_frame_30fps": 367
+          },
+          {
+            "word": "your",
+            "start": 12.22,
+            "end": 12.48,
+            "probability": 0.9845,
+            "start_frame_30fps": 367,
+            "end_frame_30fps": 374
+          },
+          {
+            "word": "summer",
+            "start": 12.48,
+            "end": 12.86,
+            "probability": 0.9907,
+            "start_frame_30fps": 374,
+            "end_frame_30fps": 386
+          },
+          {
+            "word": "flavor.",
+            "start": 12.86,
+            "end": 13.28,
+            "probability": 0.9812,
+            "start_frame_30fps": 386,
+            "end_frame_30fps": 398
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_1_1_sb02",
+      "type": "soundbite",
+      "chapter": 1,
+      "scene": "1.1",
+      "title": "OpenAI Circle Markup Inpainting",
+      "audio_file": "gpt_image_26/assets/audio/soundbites/sb02_openai_markup.mp3",
+      "video_file": "gpt_image_26/assets/footage/sb02_openai_markup_unmuted.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": true,
+      "speaker": "OpenAI Engineer",
+      "spoken_text": "When you're ready to refine an image, the new markup feature lets you show the model where you want to change. You can send a separate image of a circled area or with annotations and describe the change you want. The model is able to process the markup and make specific, detailed edits.",
+      "duration_sec": 15.5,
+      "duration_frames": 465,
+      "start_frame": 2541,
+      "end_frame": 3006,
+      "telemetry_component": "KeynoteBroadcastBadge",
+      "words_timing_file": "scratch/gpt_image_26/soundbite_timings/sb02_openai_markup.json",
+      "words": {
+        "id": "sb02_openai_markup",
+        "speaker": "OpenAI Engineer",
+        "topic": "Hand-drawn circle and annotation inpainting",
+        "video_file": "sb02_openai_markup_unmuted.mp4",
+        "audio_file": "sb02_openai_markup.mp3",
+        "audio_wav_file": "sb02_openai_markup.wav",
+        "video_frames_available": 465,
+        "safe_remotion_frames": 465,
+        "duration_sec": 15.5,
+        "duration_frames": 465,
+        "verified_lufs": "-14.73",
+        "verified_tp_db": "-1.74",
+        "sample_rate": 48000,
+        "channels": 2,
+        "spoken_text": "When you're ready to refine an image, the new markup feature lets you show the model where you want to change. You can send a separate image of a circled area or with annotations and describe the change you want. The model is able to process the markup and make specific, detailed edits.",
+        "segments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 3.72,
+            "text": "When you're ready to refine an image, the new markup feature lets you show the model",
+            "words": [
+              {
+                "word": "When",
+                "start": 0.0,
+                "end": 0.0,
+                "probability": 0.7899,
+                "start_frame_30fps": 0,
+                "end_frame_30fps": 0
+              },
+              {
+                "word": "you're",
+                "start": 0.0,
+                "end": 0.1,
+                "probability": 0.9749,
+                "start_frame_30fps": 0,
+                "end_frame_30fps": 3
+              },
+              {
+                "word": "ready",
+                "start": 0.1,
+                "end": 0.36,
+                "probability": 0.9993,
+                "start_frame_30fps": 3,
+                "end_frame_30fps": 11
+              },
+              {
+                "word": "to",
+                "start": 0.36,
+                "end": 0.52,
+                "probability": 0.9981,
+                "start_frame_30fps": 11,
+                "end_frame_30fps": 16
+              },
+              {
+                "word": "refine",
+                "start": 0.52,
+                "end": 0.88,
+                "probability": 0.9964,
+                "start_frame_30fps": 16,
+                "end_frame_30fps": 26
+              },
+              {
+                "word": "an",
+                "start": 0.88,
+                "end": 1.06,
+                "probability": 0.9951,
+                "start_frame_30fps": 26,
+                "end_frame_30fps": 32
+              },
+              {
+                "word": "image,",
+                "start": 1.06,
+                "end": 1.34,
+                "probability": 0.9984,
+                "start_frame_30fps": 32,
+                "end_frame_30fps": 40
+              },
+              {
+                "word": "the",
+                "start": 1.8,
+                "end": 1.84,
+                "probability": 0.9929,
+                "start_frame_30fps": 54,
+                "end_frame_30fps": 55
+              },
+              {
+                "word": "new",
+                "start": 1.84,
+                "end": 1.96,
+                "probability": 0.9877,
+                "start_frame_30fps": 55,
+                "end_frame_30fps": 59
+              },
+              {
+                "word": "markup",
+                "start": 1.96,
+                "end": 2.2,
+                "probability": 0.7384,
+                "start_frame_30fps": 59,
+                "end_frame_30fps": 66
+              },
+              {
+                "word": "feature",
+                "start": 2.2,
+                "end": 2.66,
+                "probability": 0.998,
+                "start_frame_30fps": 66,
+                "end_frame_30fps": 80
+              },
+              {
+                "word": "lets",
+                "start": 2.66,
+                "end": 3.0,
+                "probability": 0.9736,
+                "start_frame_30fps": 80,
+                "end_frame_30fps": 90
+              },
+              {
+                "word": "you",
+                "start": 3.0,
+                "end": 3.14,
+                "probability": 0.9988,
+                "start_frame_30fps": 90,
+                "end_frame_30fps": 94
+              },
+              {
+                "word": "show",
+                "start": 3.14,
+                "end": 3.4,
+                "probability": 0.9959,
+                "start_frame_30fps": 94,
+                "end_frame_30fps": 102
+              },
+              {
+                "word": "the",
+                "start": 3.4,
+                "end": 3.54,
+                "probability": 0.9948,
+                "start_frame_30fps": 102,
+                "end_frame_30fps": 106
+              },
+              {
+                "word": "model",
+                "start": 3.54,
+                "end": 3.72,
+                "probability": 0.9972,
+                "start_frame_30fps": 106,
+                "end_frame_30fps": 112
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "start": 3.72,
+            "end": 4.82,
+            "text": "where you want to change.",
+            "words": [
+              {
+                "word": "where",
+                "start": 3.72,
+                "end": 4.1,
+                "probability": 0.9971,
+                "start_frame_30fps": 112,
+                "end_frame_30fps": 123
+              },
+              {
+                "word": "you",
+                "start": 4.1,
+                "end": 4.34,
+                "probability": 0.9987,
+                "start_frame_30fps": 123,
+                "end_frame_30fps": 130
+              },
+              {
+                "word": "want",
+                "start": 4.34,
+                "end": 4.5,
+                "probability": 0.7206,
+                "start_frame_30fps": 130,
+                "end_frame_30fps": 135
+              },
+              {
+                "word": "to",
+                "start": 4.5,
+                "end": 4.6,
+                "probability": 0.9925,
+                "start_frame_30fps": 135,
+                "end_frame_30fps": 138
+              },
+              {
+                "word": "change.",
+                "start": 4.6,
+                "end": 4.82,
+                "probability": 0.9993,
+                "start_frame_30fps": 138,
+                "end_frame_30fps": 145
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "start": 5.6,
+            "end": 10.14,
+            "text": "You can send a separate image of a circled area or with annotations and describe the",
+            "words": [
+              {
+                "word": "You",
+                "start": 5.6,
+                "end": 5.78,
+                "probability": 0.996,
+                "start_frame_30fps": 168,
+                "end_frame_30fps": 173
+              },
+              {
+                "word": "can",
+                "start": 5.78,
+                "end": 5.88,
+                "probability": 0.9978,
+                "start_frame_30fps": 173,
+                "end_frame_30fps": 176
+              },
+              {
+                "word": "send",
+                "start": 5.88,
+                "end": 6.14,
+                "probability": 0.994,
+                "start_frame_30fps": 176,
+                "end_frame_30fps": 184
+              },
+              {
+                "word": "a",
+                "start": 6.14,
+                "end": 6.32,
+                "probability": 0.9961,
+                "start_frame_30fps": 184,
+                "end_frame_30fps": 190
+              },
+              {
+                "word": "separate",
+                "start": 6.32,
+                "end": 6.58,
+                "probability": 0.9959,
+                "start_frame_30fps": 190,
+                "end_frame_30fps": 197
+              },
+              {
+                "word": "image",
+                "start": 6.58,
+                "end": 6.86,
+                "probability": 0.9986,
+                "start_frame_30fps": 197,
+                "end_frame_30fps": 206
+              },
+              {
+                "word": "of",
+                "start": 6.86,
+                "end": 7.06,
+                "probability": 0.9941,
+                "start_frame_30fps": 206,
+                "end_frame_30fps": 212
+              },
+              {
+                "word": "a",
+                "start": 7.06,
+                "end": 7.12,
+                "probability": 0.9899,
+                "start_frame_30fps": 212,
+                "end_frame_30fps": 214
+              },
+              {
+                "word": "circled",
+                "start": 7.12,
+                "end": 7.38,
+                "probability": 0.9922,
+                "start_frame_30fps": 214,
+                "end_frame_30fps": 221
+              },
+              {
+                "word": "area",
+                "start": 7.38,
+                "end": 7.72,
+                "probability": 0.9947,
+                "start_frame_30fps": 221,
+                "end_frame_30fps": 232
+              },
+              {
+                "word": "or",
+                "start": 7.72,
+                "end": 8.26,
+                "probability": 0.7592,
+                "start_frame_30fps": 232,
+                "end_frame_30fps": 248
+              },
+              {
+                "word": "with",
+                "start": 8.26,
+                "end": 8.52,
+                "probability": 0.9823,
+                "start_frame_30fps": 248,
+                "end_frame_30fps": 256
+              },
+              {
+                "word": "annotations",
+                "start": 8.52,
+                "end": 8.86,
+                "probability": 0.9939,
+                "start_frame_30fps": 256,
+                "end_frame_30fps": 266
+              },
+              {
+                "word": "and",
+                "start": 8.86,
+                "end": 9.56,
+                "probability": 0.8672,
+                "start_frame_30fps": 266,
+                "end_frame_30fps": 287
+              },
+              {
+                "word": "describe",
+                "start": 9.56,
+                "end": 9.84,
+                "probability": 0.9942,
+                "start_frame_30fps": 287,
+                "end_frame_30fps": 295
+              },
+              {
+                "word": "the",
+                "start": 9.84,
+                "end": 10.14,
+                "probability": 0.9982,
+                "start_frame_30fps": 295,
+                "end_frame_30fps": 304
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "start": 10.14,
+            "end": 10.68,
+            "text": "change you want.",
+            "words": [
+              {
+                "word": "change",
+                "start": 10.14,
+                "end": 10.34,
+                "probability": 0.9881,
+                "start_frame_30fps": 304,
+                "end_frame_30fps": 310
+              },
+              {
+                "word": "you",
+                "start": 10.34,
+                "end": 10.52,
+                "probability": 0.9956,
+                "start_frame_30fps": 310,
+                "end_frame_30fps": 316
+              },
+              {
+                "word": "want.",
+                "start": 10.52,
+                "end": 10.68,
+                "probability": 0.997,
+                "start_frame_30fps": 316,
+                "end_frame_30fps": 320
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "start": 11.3,
+            "end": 15.04,
+            "text": "The model is able to process the markup and make specific, detailed edits.",
+            "words": [
+              {
+                "word": "The",
+                "start": 11.3,
+                "end": 11.52,
+                "probability": 0.9966,
+                "start_frame_30fps": 339,
+                "end_frame_30fps": 346
+              },
+              {
+                "word": "model",
+                "start": 11.52,
+                "end": 11.68,
+                "probability": 0.9918,
+                "start_frame_30fps": 346,
+                "end_frame_30fps": 350
+              },
+              {
+                "word": "is",
+                "start": 11.68,
+                "end": 11.94,
+                "probability": 0.999,
+                "start_frame_30fps": 350,
+                "end_frame_30fps": 358
+              },
+              {
+                "word": "able",
+                "start": 11.94,
+                "end": 12.1,
+                "probability": 0.9986,
+                "start_frame_30fps": 358,
+                "end_frame_30fps": 363
+              },
+              {
+                "word": "to",
+                "start": 12.1,
+                "end": 12.24,
+                "probability": 0.9992,
+                "start_frame_30fps": 363,
+                "end_frame_30fps": 367
+              },
+              {
+                "word": "process",
+                "start": 12.24,
+                "end": 12.62,
+                "probability": 0.9991,
+                "start_frame_30fps": 367,
+                "end_frame_30fps": 379
+              },
+              {
+                "word": "the",
+                "start": 12.62,
+                "end": 12.84,
+                "probability": 0.9972,
+                "start_frame_30fps": 379,
+                "end_frame_30fps": 385
+              },
+              {
+                "word": "markup",
+                "start": 12.84,
+                "end": 13.02,
+                "probability": 0.9501,
+                "start_frame_30fps": 385,
+                "end_frame_30fps": 391
+              },
+              {
+                "word": "and",
+                "start": 13.02,
+                "end": 13.46,
+                "probability": 0.9855,
+                "start_frame_30fps": 391,
+                "end_frame_30fps": 404
+              },
+              {
+                "word": "make",
+                "start": 13.46,
+                "end": 13.6,
+                "probability": 0.9846,
+                "start_frame_30fps": 404,
+                "end_frame_30fps": 408
+              },
+              {
+                "word": "specific,",
+                "start": 13.6,
+                "end": 14.18,
+                "probability": 0.9961,
+                "start_frame_30fps": 408,
+                "end_frame_30fps": 425
+              },
+              {
+                "word": "detailed",
+                "start": 14.44,
+                "end": 14.72,
+                "probability": 0.9952,
+                "start_frame_30fps": 433,
+                "end_frame_30fps": 442
+              },
+              {
+                "word": "edits.",
+                "start": 14.72,
+                "end": 15.04,
+                "probability": 0.999,
+                "start_frame_30fps": 442,
+                "end_frame_30fps": 451
+              }
+            ]
+          }
+        ],
+        "words": [
+          {
+            "word": "When",
+            "start": 0.0,
+            "end": 0.0,
+            "probability": 0.7899,
+            "start_frame_30fps": 0,
+            "end_frame_30fps": 0
+          },
+          {
+            "word": "you're",
+            "start": 0.0,
+            "end": 0.1,
+            "probability": 0.9749,
+            "start_frame_30fps": 0,
+            "end_frame_30fps": 3
+          },
+          {
+            "word": "ready",
+            "start": 0.1,
+            "end": 0.36,
+            "probability": 0.9993,
+            "start_frame_30fps": 3,
+            "end_frame_30fps": 11
+          },
+          {
+            "word": "to",
+            "start": 0.36,
+            "end": 0.52,
+            "probability": 0.9981,
+            "start_frame_30fps": 11,
+            "end_frame_30fps": 16
+          },
+          {
+            "word": "refine",
+            "start": 0.52,
+            "end": 0.88,
+            "probability": 0.9964,
+            "start_frame_30fps": 16,
+            "end_frame_30fps": 26
+          },
+          {
+            "word": "an",
+            "start": 0.88,
+            "end": 1.06,
+            "probability": 0.9951,
+            "start_frame_30fps": 26,
+            "end_frame_30fps": 32
+          },
+          {
+            "word": "image,",
+            "start": 1.06,
+            "end": 1.34,
+            "probability": 0.9984,
+            "start_frame_30fps": 32,
+            "end_frame_30fps": 40
+          },
+          {
+            "word": "the",
+            "start": 1.8,
+            "end": 1.84,
+            "probability": 0.9929,
+            "start_frame_30fps": 54,
+            "end_frame_30fps": 55
+          },
+          {
+            "word": "new",
+            "start": 1.84,
+            "end": 1.96,
+            "probability": 0.9877,
+            "start_frame_30fps": 55,
+            "end_frame_30fps": 59
+          },
+          {
+            "word": "markup",
+            "start": 1.96,
+            "end": 2.2,
+            "probability": 0.7384,
+            "start_frame_30fps": 59,
+            "end_frame_30fps": 66
+          },
+          {
+            "word": "feature",
+            "start": 2.2,
+            "end": 2.66,
+            "probability": 0.998,
+            "start_frame_30fps": 66,
+            "end_frame_30fps": 80
+          },
+          {
+            "word": "lets",
+            "start": 2.66,
+            "end": 3.0,
+            "probability": 0.9736,
+            "start_frame_30fps": 80,
+            "end_frame_30fps": 90
+          },
+          {
+            "word": "you",
+            "start": 3.0,
+            "end": 3.14,
+            "probability": 0.9988,
+            "start_frame_30fps": 90,
+            "end_frame_30fps": 94
+          },
+          {
+            "word": "show",
+            "start": 3.14,
+            "end": 3.4,
+            "probability": 0.9959,
+            "start_frame_30fps": 94,
+            "end_frame_30fps": 102
+          },
+          {
+            "word": "the",
+            "start": 3.4,
+            "end": 3.54,
+            "probability": 0.9948,
+            "start_frame_30fps": 102,
+            "end_frame_30fps": 106
+          },
+          {
+            "word": "model",
+            "start": 3.54,
+            "end": 3.72,
+            "probability": 0.9972,
+            "start_frame_30fps": 106,
+            "end_frame_30fps": 112
+          },
+          {
+            "word": "where",
+            "start": 3.72,
+            "end": 4.1,
+            "probability": 0.9971,
+            "start_frame_30fps": 112,
+            "end_frame_30fps": 123
+          },
+          {
+            "word": "you",
+            "start": 4.1,
+            "end": 4.34,
+            "probability": 0.9987,
+            "start_frame_30fps": 123,
+            "end_frame_30fps": 130
+          },
+          {
+            "word": "want",
+            "start": 4.34,
+            "end": 4.5,
+            "probability": 0.7206,
+            "start_frame_30fps": 130,
+            "end_frame_30fps": 135
+          },
+          {
+            "word": "to",
+            "start": 4.5,
+            "end": 4.6,
+            "probability": 0.9925,
+            "start_frame_30fps": 135,
+            "end_frame_30fps": 138
+          },
+          {
+            "word": "change.",
+            "start": 4.6,
+            "end": 4.82,
+            "probability": 0.9993,
+            "start_frame_30fps": 138,
+            "end_frame_30fps": 145
+          },
+          {
+            "word": "You",
+            "start": 5.6,
+            "end": 5.78,
+            "probability": 0.996,
+            "start_frame_30fps": 168,
+            "end_frame_30fps": 173
+          },
+          {
+            "word": "can",
+            "start": 5.78,
+            "end": 5.88,
+            "probability": 0.9978,
+            "start_frame_30fps": 173,
+            "end_frame_30fps": 176
+          },
+          {
+            "word": "send",
+            "start": 5.88,
+            "end": 6.14,
+            "probability": 0.994,
+            "start_frame_30fps": 176,
+            "end_frame_30fps": 184
+          },
+          {
+            "word": "a",
+            "start": 6.14,
+            "end": 6.32,
+            "probability": 0.9961,
+            "start_frame_30fps": 184,
+            "end_frame_30fps": 190
+          },
+          {
+            "word": "separate",
+            "start": 6.32,
+            "end": 6.58,
+            "probability": 0.9959,
+            "start_frame_30fps": 190,
+            "end_frame_30fps": 197
+          },
+          {
+            "word": "image",
+            "start": 6.58,
+            "end": 6.86,
+            "probability": 0.9986,
+            "start_frame_30fps": 197,
+            "end_frame_30fps": 206
+          },
+          {
+            "word": "of",
+            "start": 6.86,
+            "end": 7.06,
+            "probability": 0.9941,
+            "start_frame_30fps": 206,
+            "end_frame_30fps": 212
+          },
+          {
+            "word": "a",
+            "start": 7.06,
+            "end": 7.12,
+            "probability": 0.9899,
+            "start_frame_30fps": 212,
+            "end_frame_30fps": 214
+          },
+          {
+            "word": "circled",
+            "start": 7.12,
+            "end": 7.38,
+            "probability": 0.9922,
+            "start_frame_30fps": 214,
+            "end_frame_30fps": 221
+          },
+          {
+            "word": "area",
+            "start": 7.38,
+            "end": 7.72,
+            "probability": 0.9947,
+            "start_frame_30fps": 221,
+            "end_frame_30fps": 232
+          },
+          {
+            "word": "or",
+            "start": 7.72,
+            "end": 8.26,
+            "probability": 0.7592,
+            "start_frame_30fps": 232,
+            "end_frame_30fps": 248
+          },
+          {
+            "word": "with",
+            "start": 8.26,
+            "end": 8.52,
+            "probability": 0.9823,
+            "start_frame_30fps": 248,
+            "end_frame_30fps": 256
+          },
+          {
+            "word": "annotations",
+            "start": 8.52,
+            "end": 8.86,
+            "probability": 0.9939,
+            "start_frame_30fps": 256,
+            "end_frame_30fps": 266
+          },
+          {
+            "word": "and",
+            "start": 8.86,
+            "end": 9.56,
+            "probability": 0.8672,
+            "start_frame_30fps": 266,
+            "end_frame_30fps": 287
+          },
+          {
+            "word": "describe",
+            "start": 9.56,
+            "end": 9.84,
+            "probability": 0.9942,
+            "start_frame_30fps": 287,
+            "end_frame_30fps": 295
+          },
+          {
+            "word": "the",
+            "start": 9.84,
+            "end": 10.14,
+            "probability": 0.9982,
+            "start_frame_30fps": 295,
+            "end_frame_30fps": 304
+          },
+          {
+            "word": "change",
+            "start": 10.14,
+            "end": 10.34,
+            "probability": 0.9881,
+            "start_frame_30fps": 304,
+            "end_frame_30fps": 310
+          },
+          {
+            "word": "you",
+            "start": 10.34,
+            "end": 10.52,
+            "probability": 0.9956,
+            "start_frame_30fps": 310,
+            "end_frame_30fps": 316
+          },
+          {
+            "word": "want.",
+            "start": 10.52,
+            "end": 10.68,
+            "probability": 0.997,
+            "start_frame_30fps": 316,
+            "end_frame_30fps": 320
+          },
+          {
+            "word": "The",
+            "start": 11.3,
+            "end": 11.52,
+            "probability": 0.9966,
+            "start_frame_30fps": 339,
+            "end_frame_30fps": 346
+          },
+          {
+            "word": "model",
+            "start": 11.52,
+            "end": 11.68,
+            "probability": 0.9918,
+            "start_frame_30fps": 346,
+            "end_frame_30fps": 350
+          },
+          {
+            "word": "is",
+            "start": 11.68,
+            "end": 11.94,
+            "probability": 0.999,
+            "start_frame_30fps": 350,
+            "end_frame_30fps": 358
+          },
+          {
+            "word": "able",
+            "start": 11.94,
+            "end": 12.1,
+            "probability": 0.9986,
+            "start_frame_30fps": 358,
+            "end_frame_30fps": 363
+          },
+          {
+            "word": "to",
+            "start": 12.1,
+            "end": 12.24,
+            "probability": 0.9992,
+            "start_frame_30fps": 363,
+            "end_frame_30fps": 367
+          },
+          {
+            "word": "process",
+            "start": 12.24,
+            "end": 12.62,
+            "probability": 0.9991,
+            "start_frame_30fps": 367,
+            "end_frame_30fps": 379
+          },
+          {
+            "word": "the",
+            "start": 12.62,
+            "end": 12.84,
+            "probability": 0.9972,
+            "start_frame_30fps": 379,
+            "end_frame_30fps": 385
+          },
+          {
+            "word": "markup",
+            "start": 12.84,
+            "end": 13.02,
+            "probability": 0.9501,
+            "start_frame_30fps": 385,
+            "end_frame_30fps": 391
+          },
+          {
+            "word": "and",
+            "start": 13.02,
+            "end": 13.46,
+            "probability": 0.9855,
+            "start_frame_30fps": 391,
+            "end_frame_30fps": 404
+          },
+          {
+            "word": "make",
+            "start": 13.46,
+            "end": 13.6,
+            "probability": 0.9846,
+            "start_frame_30fps": 404,
+            "end_frame_30fps": 408
+          },
+          {
+            "word": "specific,",
+            "start": 13.6,
+            "end": 14.18,
+            "probability": 0.9961,
+            "start_frame_30fps": 408,
+            "end_frame_30fps": 425
+          },
+          {
+            "word": "detailed",
+            "start": 14.44,
+            "end": 14.72,
+            "probability": 0.9952,
+            "start_frame_30fps": 433,
+            "end_frame_30fps": 442
+          },
+          {
+            "word": "edits.",
+            "start": 14.72,
+            "end": 15.04,
+            "probability": 0.999,
+            "start_frame_30fps": 442,
+            "end_frame_30fps": 451
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_1_2_vo",
+      "type": "voiceover",
+      "chapter": 1,
+      "scene": "1.2",
+      "title": "Point and Shoot Inpainting vs Legacy Alpha Masks",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_1_2_point_and_shoot_markup.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_openai_caustic_lighting.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Think about how inpainting used to work. You had to export a PNG mask, paint over pixels in Photoshop, and pray the diffusion model blended the seam. Now? You literally circle an object with a red pen on your iPad, tell the model 'make this cobalt glass darker', and it edits only what's inside the stroke.",
+      "duration_sec": 19.94,
+      "duration_frames": 598,
+      "start_frame": 3006,
+      "end_frame": 3604,
+      "telemetry_component": null,
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_1_2_point_and_shoot_markup_words.json",
+      "words": [
+        {
+          "word": "Think",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.904
+        },
+        {
+          "word": "about",
+          "start": 0.26,
+          "end": 0.44,
+          "probability": 0.993
+        },
+        {
+          "word": "how",
+          "start": 0.44,
+          "end": 0.66,
+          "probability": 0.995
+        },
+        {
+          "word": "in",
+          "start": 0.66,
+          "end": 0.92,
+          "probability": 0.883
+        },
+        {
+          "word": "painting",
+          "start": 0.92,
+          "end": 1.42,
+          "probability": 0.884
+        },
+        {
+          "word": "used",
+          "start": 1.42,
+          "end": 1.78,
+          "probability": 0.853
+        },
+        {
+          "word": "to",
+          "start": 1.78,
+          "end": 1.9,
+          "probability": 0.964
+        },
+        {
+          "word": "work.",
+          "start": 1.9,
+          "end": 2.12,
+          "probability": 0.999
+        },
+        {
+          "word": "You",
+          "start": 2.58,
+          "end": 2.78,
+          "probability": 0.985
+        },
+        {
+          "word": "had",
+          "start": 2.78,
+          "end": 2.88,
+          "probability": 0.756
+        },
+        {
+          "word": "to",
+          "start": 2.88,
+          "end": 2.98,
+          "probability": 0.999
+        },
+        {
+          "word": "export",
+          "start": 2.98,
+          "end": 3.28,
+          "probability": 0.756
+        },
+        {
+          "word": "a",
+          "start": 3.28,
+          "end": 3.48,
+          "probability": 0.996
+        },
+        {
+          "word": "PNG",
+          "start": 3.48,
+          "end": 3.9,
+          "probability": 0.916
+        },
+        {
+          "word": "mask,",
+          "start": 3.9,
+          "end": 4.4,
+          "probability": 0.934
+        },
+        {
+          "word": "paint",
+          "start": 4.98,
+          "end": 5.1,
+          "probability": 0.973
+        },
+        {
+          "word": "over",
+          "start": 5.1,
+          "end": 5.36,
+          "probability": 0.995
+        },
+        {
+          "word": "pixels",
+          "start": 5.36,
+          "end": 5.68,
+          "probability": 0.97
+        },
+        {
+          "word": "and",
+          "start": 5.68,
+          "end": 5.92,
+          "probability": 0.484
+        },
+        {
+          "word": "Photoshop,",
+          "start": 5.92,
+          "end": 6.46,
+          "probability": 0.903
+        },
+        {
+          "word": "and",
+          "start": 7.08,
+          "end": 7.12,
+          "probability": 0.996
+        },
+        {
+          "word": "pray",
+          "start": 7.12,
+          "end": 7.38,
+          "probability": 0.743
+        },
+        {
+          "word": "the",
+          "start": 7.38,
+          "end": 7.58,
+          "probability": 0.962
+        },
+        {
+          "word": "diffusion",
+          "start": 7.58,
+          "end": 8.06,
+          "probability": 0.954
+        },
+        {
+          "word": "model",
+          "start": 8.06,
+          "end": 8.6,
+          "probability": 0.989
+        },
+        {
+          "word": "blended",
+          "start": 8.6,
+          "end": 9.36,
+          "probability": 0.977
+        },
+        {
+          "word": "the",
+          "start": 9.36,
+          "end": 9.56,
+          "probability": 0.976
+        },
+        {
+          "word": "seam.",
+          "start": 9.56,
+          "end": 9.82,
+          "probability": 0.906
+        },
+        {
+          "word": "Now,",
+          "start": 10.42,
+          "end": 10.58,
+          "probability": 0.985
+        },
+        {
+          "word": "you",
+          "start": 11.02,
+          "end": 11.18,
+          "probability": 0.993
+        },
+        {
+          "word": "literally",
+          "start": 11.18,
+          "end": 11.46,
+          "probability": 0.983
+        },
+        {
+          "word": "circle",
+          "start": 11.46,
+          "end": 11.94,
+          "probability": 0.991
+        },
+        {
+          "word": "an",
+          "start": 11.94,
+          "end": 12.12,
+          "probability": 0.973
+        },
+        {
+          "word": "object",
+          "start": 12.12,
+          "end": 12.5,
+          "probability": 0.999
+        },
+        {
+          "word": "with",
+          "start": 12.5,
+          "end": 12.78,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 12.78,
+          "end": 12.9,
+          "probability": 0.99
+        },
+        {
+          "word": "red",
+          "start": 12.9,
+          "end": 13.14,
+          "probability": 0.992
+        },
+        {
+          "word": "pan",
+          "start": 13.14,
+          "end": 13.42,
+          "probability": 0.504
+        },
+        {
+          "word": "on",
+          "start": 13.42,
+          "end": 13.58,
+          "probability": 0.998
+        },
+        {
+          "word": "your",
+          "start": 13.58,
+          "end": 13.74,
+          "probability": 0.997
+        },
+        {
+          "word": "iPad.",
+          "start": 13.74,
+          "end": 14.04,
+          "probability": 0.942
+        },
+        {
+          "word": "Tell",
+          "start": 14.68,
+          "end": 14.78,
+          "probability": 0.985
+        },
+        {
+          "word": "the",
+          "start": 14.78,
+          "end": 14.9,
+          "probability": 0.997
+        },
+        {
+          "word": "model,",
+          "start": 14.9,
+          "end": 15.2,
+          "probability": 0.996
+        },
+        {
+          "word": "make",
+          "start": 15.52,
+          "end": 15.7,
+          "probability": 0.295
+        },
+        {
+          "word": "this",
+          "start": 15.7,
+          "end": 15.94,
+          "probability": 0.992
+        },
+        {
+          "word": "cobalt",
+          "start": 15.94,
+          "end": 16.56,
+          "probability": 0.937
+        },
+        {
+          "word": "glass",
+          "start": 16.56,
+          "end": 16.78,
+          "probability": 0.979
+        },
+        {
+          "word": "darker,",
+          "start": 16.78,
+          "end": 17.28,
+          "probability": 0.963
+        },
+        {
+          "word": "and",
+          "start": 17.7,
+          "end": 17.82,
+          "probability": 0.995
+        },
+        {
+          "word": "it",
+          "start": 17.82,
+          "end": 17.92,
+          "probability": 0.982
+        },
+        {
+          "word": "edits",
+          "start": 17.92,
+          "end": 18.12,
+          "probability": 0.99
+        },
+        {
+          "word": "only",
+          "start": 18.12,
+          "end": 18.68,
+          "probability": 0.981
+        },
+        {
+          "word": "what's",
+          "start": 18.68,
+          "end": 19.02,
+          "probability": 0.978
+        },
+        {
+          "word": "inside",
+          "start": 19.02,
+          "end": 19.44,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 19.44,
+          "end": 19.64,
+          "probability": 0.984
+        },
+        {
+          "word": "stroke.",
+          "start": 19.64,
+          "end": 19.94,
+          "probability": 0.967
+        }
+      ]
+    },
+    {
+      "id": "scene_1_3_sb03",
+      "type": "soundbite",
+      "chapter": 1,
+      "scene": "1.3",
+      "title": "OpenAI Vector SVG & Looping GIF Announcement",
+      "audio_file": "gpt_image_26/assets/audio/soundbites/sb03_openai_svg_gif.mp3",
+      "video_file": "gpt_image_26/assets/footage/sb03_openai_svg_gif_unmuted.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": true,
+      "speaker": "OpenAI Engineer",
+      "spoken_text": "We're also adding SVG and GIF support to enable new workflows and generate more complex assets directly from the API. With SVG's you can scale illustrations without losing sharpness and edit shapes and colors as needed.",
+      "duration_sec": 14.8,
+      "duration_frames": 444,
+      "start_frame": 3604,
+      "end_frame": 4048,
+      "telemetry_component": "KeynoteBroadcastBadge",
+      "words_timing_file": "scratch/gpt_image_26/soundbite_timings/sb03_openai_svg_gif.json",
+      "words": {
+        "id": "sb03_openai_svg_gif",
+        "speaker": "OpenAI Engineer",
+        "topic": "Vector SVG code and looping GIFs",
+        "video_file": "sb03_openai_svg_gif_unmuted.mp4",
+        "audio_file": "sb03_openai_svg_gif.mp3",
+        "audio_wav_file": "sb03_openai_svg_gif.wav",
+        "video_frames_available": 444,
+        "safe_remotion_frames": 444,
+        "duration_sec": 14.8,
+        "duration_frames": 444,
+        "verified_lufs": "-14.67",
+        "verified_tp_db": "-1.70",
+        "sample_rate": 48000,
+        "channels": 2,
+        "spoken_text": "We're also adding SVG and GIF support to enable new workflows and generate more complex assets directly from the API. With SVG's you can scale illustrations without losing sharpness and edit shapes and colors as needed.",
+        "segments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 5.48,
+            "text": "We're also adding SVG and GIF support to enable new workflows and generate more",
+            "words": [
+              {
+                "word": "We're",
+                "start": 0.0,
+                "end": 1.06,
+                "probability": 0.943,
+                "start_frame_30fps": 0,
+                "end_frame_30fps": 32
+              },
+              {
+                "word": "also",
+                "start": 1.06,
+                "end": 1.18,
+                "probability": 0.9977,
+                "start_frame_30fps": 32,
+                "end_frame_30fps": 35
+              },
+              {
+                "word": "adding",
+                "start": 1.18,
+                "end": 1.6,
+                "probability": 0.9996,
+                "start_frame_30fps": 35,
+                "end_frame_30fps": 48
+              },
+              {
+                "word": "SVG",
+                "start": 1.6,
+                "end": 1.96,
+                "probability": 0.9744,
+                "start_frame_30fps": 48,
+                "end_frame_30fps": 59
+              },
+              {
+                "word": "and",
+                "start": 1.96,
+                "end": 2.58,
+                "probability": 0.9868,
+                "start_frame_30fps": 59,
+                "end_frame_30fps": 77
+              },
+              {
+                "word": "GIF",
+                "start": 2.58,
+                "end": 2.72,
+                "probability": 0.5514,
+                "start_frame_30fps": 77,
+                "end_frame_30fps": 82
+              },
+              {
+                "word": "support",
+                "start": 2.72,
+                "end": 3.1,
+                "probability": 0.9843,
+                "start_frame_30fps": 82,
+                "end_frame_30fps": 93
+              },
+              {
+                "word": "to",
+                "start": 3.1,
+                "end": 3.6,
+                "probability": 0.9788,
+                "start_frame_30fps": 93,
+                "end_frame_30fps": 108
+              },
+              {
+                "word": "enable",
+                "start": 3.6,
+                "end": 3.82,
+                "probability": 0.9993,
+                "start_frame_30fps": 108,
+                "end_frame_30fps": 115
+              },
+              {
+                "word": "new",
+                "start": 3.82,
+                "end": 4.08,
+                "probability": 0.9968,
+                "start_frame_30fps": 115,
+                "end_frame_30fps": 122
+              },
+              {
+                "word": "workflows",
+                "start": 4.08,
+                "end": 4.58,
+                "probability": 0.9455,
+                "start_frame_30fps": 122,
+                "end_frame_30fps": 137
+              },
+              {
+                "word": "and",
+                "start": 4.58,
+                "end": 4.9,
+                "probability": 0.9722,
+                "start_frame_30fps": 137,
+                "end_frame_30fps": 147
+              },
+              {
+                "word": "generate",
+                "start": 4.9,
+                "end": 5.16,
+                "probability": 0.9971,
+                "start_frame_30fps": 147,
+                "end_frame_30fps": 155
+              },
+              {
+                "word": "more",
+                "start": 5.16,
+                "end": 5.48,
+                "probability": 0.9991,
+                "start_frame_30fps": 155,
+                "end_frame_30fps": 164
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "start": 5.48,
+            "end": 10.74,
+            "text": "complex assets directly from the API. With SVG's you can scale illustrations",
+            "words": [
+              {
+                "word": "complex",
+                "start": 5.48,
+                "end": 5.9,
+                "probability": 0.9989,
+                "start_frame_30fps": 164,
+                "end_frame_30fps": 177
+              },
+              {
+                "word": "assets",
+                "start": 5.9,
+                "end": 6.36,
+                "probability": 0.9948,
+                "start_frame_30fps": 177,
+                "end_frame_30fps": 191
+              },
+              {
+                "word": "directly",
+                "start": 6.36,
+                "end": 6.76,
+                "probability": 0.993,
+                "start_frame_30fps": 191,
+                "end_frame_30fps": 203
+              },
+              {
+                "word": "from",
+                "start": 6.76,
+                "end": 7.18,
+                "probability": 0.9987,
+                "start_frame_30fps": 203,
+                "end_frame_30fps": 215
+              },
+              {
+                "word": "the",
+                "start": 7.18,
+                "end": 7.28,
+                "probability": 0.9963,
+                "start_frame_30fps": 215,
+                "end_frame_30fps": 218
+              },
+              {
+                "word": "API.",
+                "start": 7.28,
+                "end": 7.44,
+                "probability": 0.996,
+                "start_frame_30fps": 218,
+                "end_frame_30fps": 223
+              },
+              {
+                "word": "With",
+                "start": 8.26,
+                "end": 8.92,
+                "probability": 0.9955,
+                "start_frame_30fps": 248,
+                "end_frame_30fps": 268
+              },
+              {
+                "word": "SVG's",
+                "start": 8.92,
+                "end": 9.64,
+                "probability": 0.7246,
+                "start_frame_30fps": 268,
+                "end_frame_30fps": 289
+              },
+              {
+                "word": "you",
+                "start": 9.64,
+                "end": 9.94,
+                "probability": 0.2935,
+                "start_frame_30fps": 289,
+                "end_frame_30fps": 298
+              },
+              {
+                "word": "can",
+                "start": 9.94,
+                "end": 10.04,
+                "probability": 0.9988,
+                "start_frame_30fps": 298,
+                "end_frame_30fps": 301
+              },
+              {
+                "word": "scale",
+                "start": 10.04,
+                "end": 10.32,
+                "probability": 0.9967,
+                "start_frame_30fps": 301,
+                "end_frame_30fps": 310
+              },
+              {
+                "word": "illustrations",
+                "start": 10.32,
+                "end": 10.74,
+                "probability": 0.9911,
+                "start_frame_30fps": 310,
+                "end_frame_30fps": 322
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "start": 10.74,
+            "end": 14.02,
+            "text": "without losing sharpness and edit shapes and colors as needed.",
+            "words": [
+              {
+                "word": "without",
+                "start": 10.74,
+                "end": 11.32,
+                "probability": 0.9977,
+                "start_frame_30fps": 322,
+                "end_frame_30fps": 340
+              },
+              {
+                "word": "losing",
+                "start": 11.32,
+                "end": 11.7,
+                "probability": 0.9873,
+                "start_frame_30fps": 340,
+                "end_frame_30fps": 351
+              },
+              {
+                "word": "sharpness",
+                "start": 11.7,
+                "end": 12.14,
+                "probability": 0.9912,
+                "start_frame_30fps": 351,
+                "end_frame_30fps": 364
+              },
+              {
+                "word": "and",
+                "start": 12.14,
+                "end": 12.54,
+                "probability": 0.8584,
+                "start_frame_30fps": 364,
+                "end_frame_30fps": 376
+              },
+              {
+                "word": "edit",
+                "start": 12.54,
+                "end": 12.86,
+                "probability": 0.9894,
+                "start_frame_30fps": 376,
+                "end_frame_30fps": 386
+              },
+              {
+                "word": "shapes",
+                "start": 12.86,
+                "end": 13.12,
+                "probability": 0.9987,
+                "start_frame_30fps": 386,
+                "end_frame_30fps": 394
+              },
+              {
+                "word": "and",
+                "start": 13.12,
+                "end": 13.34,
+                "probability": 0.9909,
+                "start_frame_30fps": 394,
+                "end_frame_30fps": 400
+              },
+              {
+                "word": "colors",
+                "start": 13.34,
+                "end": 13.62,
+                "probability": 0.9689,
+                "start_frame_30fps": 400,
+                "end_frame_30fps": 409
+              },
+              {
+                "word": "as",
+                "start": 13.62,
+                "end": 13.8,
+                "probability": 0.7928,
+                "start_frame_30fps": 409,
+                "end_frame_30fps": 414
+              },
+              {
+                "word": "needed.",
+                "start": 13.8,
+                "end": 14.02,
+                "probability": 0.9991,
+                "start_frame_30fps": 414,
+                "end_frame_30fps": 421
+              }
+            ]
+          }
+        ],
+        "words": [
+          {
+            "word": "We're",
+            "start": 0.0,
+            "end": 1.06,
+            "probability": 0.943,
+            "start_frame_30fps": 0,
+            "end_frame_30fps": 32
+          },
+          {
+            "word": "also",
+            "start": 1.06,
+            "end": 1.18,
+            "probability": 0.9977,
+            "start_frame_30fps": 32,
+            "end_frame_30fps": 35
+          },
+          {
+            "word": "adding",
+            "start": 1.18,
+            "end": 1.6,
+            "probability": 0.9996,
+            "start_frame_30fps": 35,
+            "end_frame_30fps": 48
+          },
+          {
+            "word": "SVG",
+            "start": 1.6,
+            "end": 1.96,
+            "probability": 0.9744,
+            "start_frame_30fps": 48,
+            "end_frame_30fps": 59
+          },
+          {
+            "word": "and",
+            "start": 1.96,
+            "end": 2.58,
+            "probability": 0.9868,
+            "start_frame_30fps": 59,
+            "end_frame_30fps": 77
+          },
+          {
+            "word": "GIF",
+            "start": 2.58,
+            "end": 2.72,
+            "probability": 0.5514,
+            "start_frame_30fps": 77,
+            "end_frame_30fps": 82
+          },
+          {
+            "word": "support",
+            "start": 2.72,
+            "end": 3.1,
+            "probability": 0.9843,
+            "start_frame_30fps": 82,
+            "end_frame_30fps": 93
+          },
+          {
+            "word": "to",
+            "start": 3.1,
+            "end": 3.6,
+            "probability": 0.9788,
+            "start_frame_30fps": 93,
+            "end_frame_30fps": 108
+          },
+          {
+            "word": "enable",
+            "start": 3.6,
+            "end": 3.82,
+            "probability": 0.9993,
+            "start_frame_30fps": 108,
+            "end_frame_30fps": 115
+          },
+          {
+            "word": "new",
+            "start": 3.82,
+            "end": 4.08,
+            "probability": 0.9968,
+            "start_frame_30fps": 115,
+            "end_frame_30fps": 122
+          },
+          {
+            "word": "workflows",
+            "start": 4.08,
+            "end": 4.58,
+            "probability": 0.9455,
+            "start_frame_30fps": 122,
+            "end_frame_30fps": 137
+          },
+          {
+            "word": "and",
+            "start": 4.58,
+            "end": 4.9,
+            "probability": 0.9722,
+            "start_frame_30fps": 137,
+            "end_frame_30fps": 147
+          },
+          {
+            "word": "generate",
+            "start": 4.9,
+            "end": 5.16,
+            "probability": 0.9971,
+            "start_frame_30fps": 147,
+            "end_frame_30fps": 155
+          },
+          {
+            "word": "more",
+            "start": 5.16,
+            "end": 5.48,
+            "probability": 0.9991,
+            "start_frame_30fps": 155,
+            "end_frame_30fps": 164
+          },
+          {
+            "word": "complex",
+            "start": 5.48,
+            "end": 5.9,
+            "probability": 0.9989,
+            "start_frame_30fps": 164,
+            "end_frame_30fps": 177
+          },
+          {
+            "word": "assets",
+            "start": 5.9,
+            "end": 6.36,
+            "probability": 0.9948,
+            "start_frame_30fps": 177,
+            "end_frame_30fps": 191
+          },
+          {
+            "word": "directly",
+            "start": 6.36,
+            "end": 6.76,
+            "probability": 0.993,
+            "start_frame_30fps": 191,
+            "end_frame_30fps": 203
+          },
+          {
+            "word": "from",
+            "start": 6.76,
+            "end": 7.18,
+            "probability": 0.9987,
+            "start_frame_30fps": 203,
+            "end_frame_30fps": 215
+          },
+          {
+            "word": "the",
+            "start": 7.18,
+            "end": 7.28,
+            "probability": 0.9963,
+            "start_frame_30fps": 215,
+            "end_frame_30fps": 218
+          },
+          {
+            "word": "API.",
+            "start": 7.28,
+            "end": 7.44,
+            "probability": 0.996,
+            "start_frame_30fps": 218,
+            "end_frame_30fps": 223
+          },
+          {
+            "word": "With",
+            "start": 8.26,
+            "end": 8.92,
+            "probability": 0.9955,
+            "start_frame_30fps": 248,
+            "end_frame_30fps": 268
+          },
+          {
+            "word": "SVG's",
+            "start": 8.92,
+            "end": 9.64,
+            "probability": 0.7246,
+            "start_frame_30fps": 268,
+            "end_frame_30fps": 289
+          },
+          {
+            "word": "you",
+            "start": 9.64,
+            "end": 9.94,
+            "probability": 0.2935,
+            "start_frame_30fps": 289,
+            "end_frame_30fps": 298
+          },
+          {
+            "word": "can",
+            "start": 9.94,
+            "end": 10.04,
+            "probability": 0.9988,
+            "start_frame_30fps": 298,
+            "end_frame_30fps": 301
+          },
+          {
+            "word": "scale",
+            "start": 10.04,
+            "end": 10.32,
+            "probability": 0.9967,
+            "start_frame_30fps": 301,
+            "end_frame_30fps": 310
+          },
+          {
+            "word": "illustrations",
+            "start": 10.32,
+            "end": 10.74,
+            "probability": 0.9911,
+            "start_frame_30fps": 310,
+            "end_frame_30fps": 322
+          },
+          {
+            "word": "without",
+            "start": 10.74,
+            "end": 11.32,
+            "probability": 0.9977,
+            "start_frame_30fps": 322,
+            "end_frame_30fps": 340
+          },
+          {
+            "word": "losing",
+            "start": 11.32,
+            "end": 11.7,
+            "probability": 0.9873,
+            "start_frame_30fps": 340,
+            "end_frame_30fps": 351
+          },
+          {
+            "word": "sharpness",
+            "start": 11.7,
+            "end": 12.14,
+            "probability": 0.9912,
+            "start_frame_30fps": 351,
+            "end_frame_30fps": 364
+          },
+          {
+            "word": "and",
+            "start": 12.14,
+            "end": 12.54,
+            "probability": 0.8584,
+            "start_frame_30fps": 364,
+            "end_frame_30fps": 376
+          },
+          {
+            "word": "edit",
+            "start": 12.54,
+            "end": 12.86,
+            "probability": 0.9894,
+            "start_frame_30fps": 376,
+            "end_frame_30fps": 386
+          },
+          {
+            "word": "shapes",
+            "start": 12.86,
+            "end": 13.12,
+            "probability": 0.9987,
+            "start_frame_30fps": 386,
+            "end_frame_30fps": 394
+          },
+          {
+            "word": "and",
+            "start": 13.12,
+            "end": 13.34,
+            "probability": 0.9909,
+            "start_frame_30fps": 394,
+            "end_frame_30fps": 400
+          },
+          {
+            "word": "colors",
+            "start": 13.34,
+            "end": 13.62,
+            "probability": 0.9689,
+            "start_frame_30fps": 400,
+            "end_frame_30fps": 409
+          },
+          {
+            "word": "as",
+            "start": 13.62,
+            "end": 13.8,
+            "probability": 0.7928,
+            "start_frame_30fps": 409,
+            "end_frame_30fps": 414
+          },
+          {
+            "word": "needed.",
+            "start": 13.8,
+            "end": 14.02,
+            "probability": 0.9991,
+            "start_frame_30fps": 414,
+            "end_frame_30fps": 421
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_1_4_vo",
+      "type": "voiceover",
+      "chapter": 1,
+      "scene": "1.4",
+      "title": "Resolution-Independent XML Vector SVGs",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_1_4_bezier_svgs.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_openai_svg_vector.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "This isn't a raster image converted into vector traces. GPT Image 2.6 actually generates native XML vector code. You can blow these icons up to four-thousand pixels on a billboard, inspect every B\u00e9zier curve in Figma, and swap brand hex codes directly in the code.",
+      "duration_sec": 18.66,
+      "duration_frames": 560,
+      "start_frame": 4048,
+      "end_frame": 4608,
+      "telemetry_component": "TelemetryHUD",
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_1_4_bezier_svgs_words.json",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.919
+        },
+        {
+          "word": "is",
+          "start": 0.26,
+          "end": 0.34,
+          "probability": 0.984
+        },
+        {
+          "word": "an",
+          "start": 0.34,
+          "end": 0.48,
+          "probability": 0.954
+        },
+        {
+          "word": "araster",
+          "start": 0.48,
+          "end": 1.0,
+          "probability": 0.402
+        },
+        {
+          "word": "image",
+          "start": 1.0,
+          "end": 1.32,
+          "probability": 0.988
+        },
+        {
+          "word": "converted",
+          "start": 1.32,
+          "end": 1.86,
+          "probability": 0.99
+        },
+        {
+          "word": "into",
+          "start": 1.86,
+          "end": 2.3,
+          "probability": 0.991
+        },
+        {
+          "word": "vector",
+          "start": 2.3,
+          "end": 2.62,
+          "probability": 0.849
+        },
+        {
+          "word": "traces.",
+          "start": 2.62,
+          "end": 3.18,
+          "probability": 0.99
+        },
+        {
+          "word": "GPT",
+          "start": 3.84,
+          "end": 4.4,
+          "probability": 0.865
+        },
+        {
+          "word": "image",
+          "start": 4.4,
+          "end": 4.72,
+          "probability": 0.719
+        },
+        {
+          "word": "2",
+          "start": 4.72,
+          "end": 5.24,
+          "probability": 0.922
+        },
+        {
+          "word": ".6",
+          "start": 5.24,
+          "end": 5.86,
+          "probability": 0.996
+        },
+        {
+          "word": "actually",
+          "start": 5.86,
+          "end": 6.5,
+          "probability": 0.983
+        },
+        {
+          "word": "generates",
+          "start": 6.5,
+          "end": 7.02,
+          "probability": 0.991
+        },
+        {
+          "word": "native",
+          "start": 7.02,
+          "end": 7.52,
+          "probability": 0.926
+        },
+        {
+          "word": "XML",
+          "start": 7.52,
+          "end": 8.04,
+          "probability": 0.895
+        },
+        {
+          "word": "vector",
+          "start": 8.04,
+          "end": 8.52,
+          "probability": 0.933
+        },
+        {
+          "word": "code.",
+          "start": 8.52,
+          "end": 8.84,
+          "probability": 0.995
+        },
+        {
+          "word": "You",
+          "start": 9.28,
+          "end": 9.4,
+          "probability": 0.99
+        },
+        {
+          "word": "can",
+          "start": 9.4,
+          "end": 9.52,
+          "probability": 0.999
+        },
+        {
+          "word": "blow",
+          "start": 9.52,
+          "end": 9.78,
+          "probability": 0.978
+        },
+        {
+          "word": "these",
+          "start": 9.78,
+          "end": 10.08,
+          "probability": 0.993
+        },
+        {
+          "word": "icons",
+          "start": 10.08,
+          "end": 10.46,
+          "probability": 0.995
+        },
+        {
+          "word": "up",
+          "start": 10.46,
+          "end": 10.76,
+          "probability": 0.996
+        },
+        {
+          "word": "to",
+          "start": 10.76,
+          "end": 10.9,
+          "probability": 0.997
+        },
+        {
+          "word": "4",
+          "start": 10.9,
+          "end": 11.32,
+          "probability": 0.635
+        },
+        {
+          "word": ",000",
+          "start": 11.32,
+          "end": 11.72,
+          "probability": 0.929
+        },
+        {
+          "word": "pixels",
+          "start": 11.72,
+          "end": 12.0,
+          "probability": 0.989
+        },
+        {
+          "word": "on",
+          "start": 12.0,
+          "end": 12.22,
+          "probability": 0.997
+        },
+        {
+          "word": "a",
+          "start": 12.22,
+          "end": 12.32,
+          "probability": 0.991
+        },
+        {
+          "word": "billboard,",
+          "start": 12.32,
+          "end": 12.78,
+          "probability": 0.976
+        },
+        {
+          "word": "inspect",
+          "start": 13.16,
+          "end": 13.5,
+          "probability": 0.993
+        },
+        {
+          "word": "every",
+          "start": 13.5,
+          "end": 14.16,
+          "probability": 0.995
+        },
+        {
+          "word": "Bezier",
+          "start": 14.16,
+          "end": 14.66,
+          "probability": 0.509
+        },
+        {
+          "word": "curve",
+          "start": 14.66,
+          "end": 15.04,
+          "probability": 0.966
+        },
+        {
+          "word": "in",
+          "start": 15.04,
+          "end": 15.26,
+          "probability": 0.719
+        },
+        {
+          "word": "Figma,",
+          "start": 15.26,
+          "end": 15.66,
+          "probability": 0.931
+        },
+        {
+          "word": "and",
+          "start": 16.26,
+          "end": 16.34,
+          "probability": 0.994
+        },
+        {
+          "word": "swap",
+          "start": 16.34,
+          "end": 16.62,
+          "probability": 0.951
+        },
+        {
+          "word": "brand",
+          "start": 16.62,
+          "end": 16.96,
+          "probability": 0.961
+        },
+        {
+          "word": "hex",
+          "start": 16.96,
+          "end": 17.24,
+          "probability": 0.898
+        },
+        {
+          "word": "codes",
+          "start": 17.24,
+          "end": 17.58,
+          "probability": 0.954
+        },
+        {
+          "word": "directly",
+          "start": 17.58,
+          "end": 17.98,
+          "probability": 0.997
+        },
+        {
+          "word": "in",
+          "start": 17.98,
+          "end": 18.3,
+          "probability": 0.992
+        },
+        {
+          "word": "the",
+          "start": 18.3,
+          "end": 18.38,
+          "probability": 0.998
+        },
+        {
+          "word": "code.",
+          "start": 18.38,
+          "end": 18.66,
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "id": "scene_1_5_vo",
+      "type": "voiceover",
+      "chapter": 1,
+      "scene": "1.5",
+      "title": "The Sprite-Sheet Looping GIF Engine",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_1_5_sprite_looping_gifs.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_chatgpt_looping_animals.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "And then there's looping motion. Instead of running a heavy video diffusion model like Sora or Veo, 2.6 generates a multi-pose sprite sheet in one shot. It calculates seamless loop endpoints and stitches them into a native GIF. For discord stickers, UI loading spinners, and marketing banners, it's instant.",
+      "duration_sec": 22.1,
+      "duration_frames": 663,
+      "start_frame": 4608,
+      "end_frame": 5271,
+      "telemetry_component": null,
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_1_5_sprite_looping_gifs_words.json",
+      "words": [
+        {
+          "word": "and",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.458
+        },
+        {
+          "word": "then",
+          "start": 0.26,
+          "end": 0.4,
+          "probability": 0.944
+        },
+        {
+          "word": "there's",
+          "start": 0.4,
+          "end": 0.86,
+          "probability": 0.925
+        },
+        {
+          "word": "looping",
+          "start": 0.86,
+          "end": 1.18,
+          "probability": 0.976
+        },
+        {
+          "word": "motion.",
+          "start": 1.18,
+          "end": 1.58,
+          "probability": 0.995
+        },
+        {
+          "word": "Instead",
+          "start": 2.08,
+          "end": 2.32,
+          "probability": 0.948
+        },
+        {
+          "word": "of",
+          "start": 2.32,
+          "end": 2.48,
+          "probability": 0.997
+        },
+        {
+          "word": "running",
+          "start": 2.48,
+          "end": 2.72,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 2.72,
+          "end": 3.04,
+          "probability": 0.994
+        },
+        {
+          "word": "heavy",
+          "start": 3.04,
+          "end": 3.34,
+          "probability": 0.991
+        },
+        {
+          "word": "video",
+          "start": 3.34,
+          "end": 3.78,
+          "probability": 0.933
+        },
+        {
+          "word": "diffusion",
+          "start": 3.78,
+          "end": 4.18,
+          "probability": 0.984
+        },
+        {
+          "word": "model",
+          "start": 4.18,
+          "end": 4.58,
+          "probability": 0.994
+        },
+        {
+          "word": "like",
+          "start": 4.58,
+          "end": 4.98,
+          "probability": 0.801
+        },
+        {
+          "word": "Sora",
+          "start": 4.98,
+          "end": 5.42,
+          "probability": 0.859
+        },
+        {
+          "word": "or",
+          "start": 5.42,
+          "end": 5.96,
+          "probability": 0.911
+        },
+        {
+          "word": "Vio,",
+          "start": 5.96,
+          "end": 6.44,
+          "probability": 0.606
+        },
+        {
+          "word": "2",
+          "start": 6.9,
+          "end": 7.02,
+          "probability": 0.98
+        },
+        {
+          "word": ".6",
+          "start": 7.02,
+          "end": 7.48,
+          "probability": 0.997
+        },
+        {
+          "word": "generates",
+          "start": 7.48,
+          "end": 7.96,
+          "probability": 0.993
+        },
+        {
+          "word": "a",
+          "start": 7.96,
+          "end": 8.36,
+          "probability": 0.996
+        },
+        {
+          "word": "multi",
+          "start": 8.36,
+          "end": 8.82,
+          "probability": 0.472
+        },
+        {
+          "word": "-pose",
+          "start": 8.82,
+          "end": 9.24,
+          "probability": 0.606
+        },
+        {
+          "word": "sprite",
+          "start": 9.24,
+          "end": 9.7,
+          "probability": 0.959
+        },
+        {
+          "word": "sheet",
+          "start": 9.7,
+          "end": 10.06,
+          "probability": 0.994
+        },
+        {
+          "word": "in",
+          "start": 10.06,
+          "end": 10.44,
+          "probability": 0.992
+        },
+        {
+          "word": "one",
+          "start": 10.44,
+          "end": 10.66,
+          "probability": 0.982
+        },
+        {
+          "word": "shot.",
+          "start": 10.66,
+          "end": 11.02,
+          "probability": 0.998
+        },
+        {
+          "word": "It",
+          "start": 11.56,
+          "end": 11.66,
+          "probability": 0.99
+        },
+        {
+          "word": "calculates",
+          "start": 11.66,
+          "end": 12.34,
+          "probability": 0.993
+        },
+        {
+          "word": "seamless",
+          "start": 12.34,
+          "end": 12.9,
+          "probability": 0.982
+        },
+        {
+          "word": "loop",
+          "start": 12.9,
+          "end": 13.28,
+          "probability": 0.995
+        },
+        {
+          "word": "endpoints",
+          "start": 13.28,
+          "end": 13.98,
+          "probability": 0.883
+        },
+        {
+          "word": "and",
+          "start": 13.98,
+          "end": 14.6,
+          "probability": 0.883
+        },
+        {
+          "word": "stitches",
+          "start": 14.6,
+          "end": 15.04,
+          "probability": 0.94
+        },
+        {
+          "word": "them",
+          "start": 15.04,
+          "end": 15.38,
+          "probability": 0.997
+        },
+        {
+          "word": "into",
+          "start": 15.38,
+          "end": 15.84,
+          "probability": 0.983
+        },
+        {
+          "word": "a",
+          "start": 15.84,
+          "end": 15.96,
+          "probability": 0.996
+        },
+        {
+          "word": "native",
+          "start": 15.96,
+          "end": 16.14,
+          "probability": 0.976
+        },
+        {
+          "word": "GIF.",
+          "start": 16.14,
+          "end": 16.54,
+          "probability": 0.677
+        },
+        {
+          "word": "For",
+          "start": 17.04,
+          "end": 17.26,
+          "probability": 0.958
+        },
+        {
+          "word": "discord",
+          "start": 17.26,
+          "end": 17.68,
+          "probability": 0.567
+        },
+        {
+          "word": "stickers,",
+          "start": 17.68,
+          "end": 18.24,
+          "probability": 0.986
+        },
+        {
+          "word": "UI",
+          "start": 18.84,
+          "end": 19.1,
+          "probability": 0.935
+        },
+        {
+          "word": "loading",
+          "start": 19.1,
+          "end": 19.5,
+          "probability": 0.976
+        },
+        {
+          "word": "spinners",
+          "start": 19.5,
+          "end": 19.98,
+          "probability": 0.976
+        },
+        {
+          "word": "and",
+          "start": 19.98,
+          "end": 20.5,
+          "probability": 0.743
+        },
+        {
+          "word": "marketing",
+          "start": 20.5,
+          "end": 20.82,
+          "probability": 0.993
+        },
+        {
+          "word": "banners,",
+          "start": 20.82,
+          "end": 21.22,
+          "probability": 0.891
+        },
+        {
+          "word": "it's",
+          "start": 21.62,
+          "end": 21.82,
+          "probability": 0.978
+        },
+        {
+          "word": "instant.",
+          "start": 21.82,
+          "end": 22.1,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "id": "scene_2_1_sb04",
+      "type": "soundbite",
+      "chapter": 2,
+      "scene": "2.1",
+      "title": "Google Imagen 3 Highest Quality Launch",
+      "audio_file": "gpt_image_26/assets/audio/soundbites/sb04_google_launch.mp3",
+      "video_file": "gpt_image_26/assets/footage/sb04_google_launch_unmuted.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": true,
+      "speaker": "Google Cloud Advocate",
+      "spoken_text": "With the introduction of Imagine 3 on vertex AI, we are launching our highest quality text-to-image model. In this video...",
+      "duration_sec": 9.03,
+      "duration_frames": 270,
+      "start_frame": 5271,
+      "end_frame": 5541,
+      "telemetry_component": "KeynoteBroadcastBadge",
+      "words_timing_file": "scratch/gpt_image_26/soundbite_timings/sb04_google_launch.json",
+      "words": {
+        "id": "sb04_google_launch",
+        "speaker": "Google Cloud Advocate",
+        "topic": "Imagen 3 General Availability on Vertex AI",
+        "video_file": "sb04_google_launch_unmuted.mp4",
+        "audio_file": "sb04_google_launch.mp3",
+        "audio_wav_file": "sb04_google_launch.wav",
+        "video_frames_available": 271,
+        "safe_remotion_frames": 270,
+        "duration_sec": 9.033,
+        "duration_frames": 270,
+        "verified_lufs": "-14.66",
+        "verified_tp_db": "-1.69",
+        "sample_rate": 48000,
+        "channels": 2,
+        "spoken_text": "With the introduction of Imagine 3 on vertex AI, we are launching our highest quality text-to-image model. In this video...",
+        "segments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 7.14,
+            "text": "With the introduction of Imagine 3 on vertex AI, we are launching our highest quality text-to-image model.",
+            "words": [
+              {
+                "word": "With",
+                "start": 0.0,
+                "end": 0.2,
+                "probability": 0.931,
+                "start_frame_30fps": 0,
+                "end_frame_30fps": 6
+              },
+              {
+                "word": "the",
+                "start": 0.2,
+                "end": 0.34,
+                "probability": 0.9945,
+                "start_frame_30fps": 6,
+                "end_frame_30fps": 10
+              },
+              {
+                "word": "introduction",
+                "start": 0.34,
+                "end": 0.78,
+                "probability": 0.9894,
+                "start_frame_30fps": 10,
+                "end_frame_30fps": 23
+              },
+              {
+                "word": "of",
+                "start": 0.78,
+                "end": 1.36,
+                "probability": 0.9979,
+                "start_frame_30fps": 23,
+                "end_frame_30fps": 41
+              },
+              {
+                "word": "Imagine",
+                "start": 1.36,
+                "end": 1.62,
+                "probability": 0.9135,
+                "start_frame_30fps": 41,
+                "end_frame_30fps": 49
+              },
+              {
+                "word": "3",
+                "start": 1.62,
+                "end": 2.16,
+                "probability": 0.7578,
+                "start_frame_30fps": 49,
+                "end_frame_30fps": 65
+              },
+              {
+                "word": "on",
+                "start": 2.16,
+                "end": 2.62,
+                "probability": 0.9718,
+                "start_frame_30fps": 65,
+                "end_frame_30fps": 79
+              },
+              {
+                "word": "vertex",
+                "start": 2.62,
+                "end": 2.9,
+                "probability": 0.4573,
+                "start_frame_30fps": 79,
+                "end_frame_30fps": 87
+              },
+              {
+                "word": "AI,",
+                "start": 2.9,
+                "end": 3.32,
+                "probability": 0.7994,
+                "start_frame_30fps": 87,
+                "end_frame_30fps": 100
+              },
+              {
+                "word": "we",
+                "start": 4.0,
+                "end": 4.2,
+                "probability": 0.9764,
+                "start_frame_30fps": 120,
+                "end_frame_30fps": 126
+              },
+              {
+                "word": "are",
+                "start": 4.2,
+                "end": 4.3,
+                "probability": 0.9451,
+                "start_frame_30fps": 126,
+                "end_frame_30fps": 129
+              },
+              {
+                "word": "launching",
+                "start": 4.3,
+                "end": 4.66,
+                "probability": 0.9999,
+                "start_frame_30fps": 129,
+                "end_frame_30fps": 140
+              },
+              {
+                "word": "our",
+                "start": 4.66,
+                "end": 4.94,
+                "probability": 0.9976,
+                "start_frame_30fps": 140,
+                "end_frame_30fps": 148
+              },
+              {
+                "word": "highest",
+                "start": 4.94,
+                "end": 5.4,
+                "probability": 0.9908,
+                "start_frame_30fps": 148,
+                "end_frame_30fps": 162
+              },
+              {
+                "word": "quality",
+                "start": 5.4,
+                "end": 5.88,
+                "probability": 0.9085,
+                "start_frame_30fps": 162,
+                "end_frame_30fps": 176
+              },
+              {
+                "word": "text",
+                "start": 5.88,
+                "end": 6.36,
+                "probability": 0.8173,
+                "start_frame_30fps": 176,
+                "end_frame_30fps": 191
+              },
+              {
+                "word": "-to",
+                "start": 6.36,
+                "end": 6.6,
+                "probability": 0.7904,
+                "start_frame_30fps": 191,
+                "end_frame_30fps": 198
+              },
+              {
+                "word": "-image",
+                "start": 6.6,
+                "end": 6.8,
+                "probability": 0.9976,
+                "start_frame_30fps": 198,
+                "end_frame_30fps": 204
+              },
+              {
+                "word": "model.",
+                "start": 6.8,
+                "end": 7.14,
+                "probability": 0.9947,
+                "start_frame_30fps": 204,
+                "end_frame_30fps": 214
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "start": 8.14,
+            "end": 8.9,
+            "text": "In this video...",
+            "words": [
+              {
+                "word": "In",
+                "start": 8.14,
+                "end": 8.18,
+                "probability": 0.9789,
+                "start_frame_30fps": 244,
+                "end_frame_30fps": 245
+              },
+              {
+                "word": "this",
+                "start": 8.18,
+                "end": 8.38,
+                "probability": 0.9992,
+                "start_frame_30fps": 245,
+                "end_frame_30fps": 251
+              },
+              {
+                "word": "video...",
+                "start": 8.38,
+                "end": 8.9,
+                "probability": 0.711,
+                "start_frame_30fps": 251,
+                "end_frame_30fps": 267
+              }
+            ]
+          }
+        ],
+        "words": [
+          {
+            "word": "With",
+            "start": 0.0,
+            "end": 0.2,
+            "probability": 0.931,
+            "start_frame_30fps": 0,
+            "end_frame_30fps": 6
+          },
+          {
+            "word": "the",
+            "start": 0.2,
+            "end": 0.34,
+            "probability": 0.9945,
+            "start_frame_30fps": 6,
+            "end_frame_30fps": 10
+          },
+          {
+            "word": "introduction",
+            "start": 0.34,
+            "end": 0.78,
+            "probability": 0.9894,
+            "start_frame_30fps": 10,
+            "end_frame_30fps": 23
+          },
+          {
+            "word": "of",
+            "start": 0.78,
+            "end": 1.36,
+            "probability": 0.9979,
+            "start_frame_30fps": 23,
+            "end_frame_30fps": 41
+          },
+          {
+            "word": "Imagine",
+            "start": 1.36,
+            "end": 1.62,
+            "probability": 0.9135,
+            "start_frame_30fps": 41,
+            "end_frame_30fps": 49
+          },
+          {
+            "word": "3",
+            "start": 1.62,
+            "end": 2.16,
+            "probability": 0.7578,
+            "start_frame_30fps": 49,
+            "end_frame_30fps": 65
+          },
+          {
+            "word": "on",
+            "start": 2.16,
+            "end": 2.62,
+            "probability": 0.9718,
+            "start_frame_30fps": 65,
+            "end_frame_30fps": 79
+          },
+          {
+            "word": "vertex",
+            "start": 2.62,
+            "end": 2.9,
+            "probability": 0.4573,
+            "start_frame_30fps": 79,
+            "end_frame_30fps": 87
+          },
+          {
+            "word": "AI,",
+            "start": 2.9,
+            "end": 3.32,
+            "probability": 0.7994,
+            "start_frame_30fps": 87,
+            "end_frame_30fps": 100
+          },
+          {
+            "word": "we",
+            "start": 4.0,
+            "end": 4.2,
+            "probability": 0.9764,
+            "start_frame_30fps": 120,
+            "end_frame_30fps": 126
+          },
+          {
+            "word": "are",
+            "start": 4.2,
+            "end": 4.3,
+            "probability": 0.9451,
+            "start_frame_30fps": 126,
+            "end_frame_30fps": 129
+          },
+          {
+            "word": "launching",
+            "start": 4.3,
+            "end": 4.66,
+            "probability": 0.9999,
+            "start_frame_30fps": 129,
+            "end_frame_30fps": 140
+          },
+          {
+            "word": "our",
+            "start": 4.66,
+            "end": 4.94,
+            "probability": 0.9976,
+            "start_frame_30fps": 140,
+            "end_frame_30fps": 148
+          },
+          {
+            "word": "highest",
+            "start": 4.94,
+            "end": 5.4,
+            "probability": 0.9908,
+            "start_frame_30fps": 148,
+            "end_frame_30fps": 162
+          },
+          {
+            "word": "quality",
+            "start": 5.4,
+            "end": 5.88,
+            "probability": 0.9085,
+            "start_frame_30fps": 162,
+            "end_frame_30fps": 176
+          },
+          {
+            "word": "text",
+            "start": 5.88,
+            "end": 6.36,
+            "probability": 0.8173,
+            "start_frame_30fps": 176,
+            "end_frame_30fps": 191
+          },
+          {
+            "word": "-to",
+            "start": 6.36,
+            "end": 6.6,
+            "probability": 0.7904,
+            "start_frame_30fps": 191,
+            "end_frame_30fps": 198
+          },
+          {
+            "word": "-image",
+            "start": 6.6,
+            "end": 6.8,
+            "probability": 0.9976,
+            "start_frame_30fps": 198,
+            "end_frame_30fps": 204
+          },
+          {
+            "word": "model.",
+            "start": 6.8,
+            "end": 7.14,
+            "probability": 0.9947,
+            "start_frame_30fps": 204,
+            "end_frame_30fps": 214
+          },
+          {
+            "word": "In",
+            "start": 8.14,
+            "end": 8.18,
+            "probability": 0.9789,
+            "start_frame_30fps": 244,
+            "end_frame_30fps": 245
+          },
+          {
+            "word": "this",
+            "start": 8.18,
+            "end": 8.38,
+            "probability": 0.9992,
+            "start_frame_30fps": 245,
+            "end_frame_30fps": 251
+          },
+          {
+            "word": "video...",
+            "start": 8.38,
+            "end": 8.9,
+            "probability": 0.711,
+            "start_frame_30fps": 251,
+            "end_frame_30fps": 267
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_2_2_vo",
+      "type": "voiceover",
+      "chapter": 2,
+      "scene": "2.2",
+      "title": "The Synthetic Gloss Sheen vs Campfire Photorealism",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_2_2_synthetic_sheen_vs_campfire.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_google_rv_photorealism.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Now let's talk about the uncomfortable truth. OpenAI's images are impressive, but they still look like AI. There's that recognizable hyper-saturated digital sheen across faces and lighting. Now look at what Google DeepMind is doing with Imagen 3. Look at this family by the campfire. Notice the warm ambient falloff. The micro-wrinkles in the jacket fabric. The subtle lens flare that looks like a real 35mm optical prime.",
+      "duration_sec": 28.8,
+      "duration_frames": 864,
+      "start_frame": 5541,
+      "end_frame": 6405,
+      "telemetry_component": "RivalrySplitScreenFaceoff",
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_2_2_synthetic_sheen_vs_campfire_words.json",
+      "words": [
+        {
+          "word": "Now",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.924
+        },
+        {
+          "word": "let's",
+          "start": 0.28,
+          "end": 0.48,
+          "probability": 0.832
+        },
+        {
+          "word": "talk",
+          "start": 0.48,
+          "end": 0.62,
+          "probability": 0.997
+        },
+        {
+          "word": "about",
+          "start": 0.62,
+          "end": 0.88,
+          "probability": 0.997
+        },
+        {
+          "word": "the",
+          "start": 0.88,
+          "end": 1.06,
+          "probability": 0.981
+        },
+        {
+          "word": "uncomfortable",
+          "start": 1.06,
+          "end": 1.66,
+          "probability": 0.889
+        },
+        {
+          "word": "truth.",
+          "start": 1.66,
+          "end": 2.14,
+          "probability": 0.985
+        },
+        {
+          "word": "OpenAI's",
+          "start": 2.78,
+          "end": 3.36,
+          "probability": 0.818
+        },
+        {
+          "word": "images",
+          "start": 3.36,
+          "end": 3.54,
+          "probability": 0.995
+        },
+        {
+          "word": "are",
+          "start": 3.54,
+          "end": 3.74,
+          "probability": 0.999
+        },
+        {
+          "word": "impressive,",
+          "start": 3.74,
+          "end": 4.22,
+          "probability": 0.997
+        },
+        {
+          "word": "but",
+          "start": 4.6,
+          "end": 4.76,
+          "probability": 0.995
+        },
+        {
+          "word": "they",
+          "start": 4.76,
+          "end": 4.9,
+          "probability": 0.989
+        },
+        {
+          "word": "still",
+          "start": 4.9,
+          "end": 5.12,
+          "probability": 0.995
+        },
+        {
+          "word": "look",
+          "start": 5.12,
+          "end": 5.34,
+          "probability": 0.997
+        },
+        {
+          "word": "like",
+          "start": 5.34,
+          "end": 5.6,
+          "probability": 0.998
+        },
+        {
+          "word": "AI.",
+          "start": 5.6,
+          "end": 6.04,
+          "probability": 0.963
+        },
+        {
+          "word": "There's",
+          "start": 6.72,
+          "end": 6.9,
+          "probability": 0.961
+        },
+        {
+          "word": "that",
+          "start": 6.9,
+          "end": 7.02,
+          "probability": 0.996
+        },
+        {
+          "word": "recognizable,",
+          "start": 7.02,
+          "end": 7.78,
+          "probability": 0.986
+        },
+        {
+          "word": "hyper",
+          "start": 8.04,
+          "end": 8.32,
+          "probability": 0.619
+        },
+        {
+          "word": "-saturated",
+          "start": 8.32,
+          "end": 8.98,
+          "probability": 0.864
+        },
+        {
+          "word": "digital",
+          "start": 8.98,
+          "end": 9.44,
+          "probability": 0.857
+        },
+        {
+          "word": "sheen",
+          "start": 9.44,
+          "end": 10.06,
+          "probability": 0.749
+        },
+        {
+          "word": "across",
+          "start": 10.06,
+          "end": 10.56,
+          "probability": 0.975
+        },
+        {
+          "word": "faces",
+          "start": 10.56,
+          "end": 11.24,
+          "probability": 0.991
+        },
+        {
+          "word": "and",
+          "start": 11.24,
+          "end": 11.64,
+          "probability": 0.988
+        },
+        {
+          "word": "lighting.",
+          "start": 11.64,
+          "end": 11.94,
+          "probability": 0.99
+        },
+        {
+          "word": "Now",
+          "start": 12.52,
+          "end": 12.62,
+          "probability": 0.987
+        },
+        {
+          "word": "look",
+          "start": 12.62,
+          "end": 12.76,
+          "probability": 0.769
+        },
+        {
+          "word": "at",
+          "start": 12.76,
+          "end": 12.82,
+          "probability": 0.933
+        },
+        {
+          "word": "what",
+          "start": 12.82,
+          "end": 12.96,
+          "probability": 0.994
+        },
+        {
+          "word": "Google",
+          "start": 12.96,
+          "end": 13.24,
+          "probability": 0.97
+        },
+        {
+          "word": "DeepMind",
+          "start": 13.24,
+          "end": 13.86,
+          "probability": 0.728
+        },
+        {
+          "word": "is",
+          "start": 13.86,
+          "end": 14.38,
+          "probability": 0.984
+        },
+        {
+          "word": "doing",
+          "start": 14.38,
+          "end": 14.6,
+          "probability": 0.999
+        },
+        {
+          "word": "with",
+          "start": 14.6,
+          "end": 14.84,
+          "probability": 0.996
+        },
+        {
+          "word": "I'maghan3.",
+          "start": 14.84,
+          "end": 15.44,
+          "probability": 0.567
+        },
+        {
+          "word": "Look",
+          "start": 16.04,
+          "end": 16.14,
+          "probability": 0.991
+        },
+        {
+          "word": "at",
+          "start": 16.14,
+          "end": 16.24,
+          "probability": 0.998
+        },
+        {
+          "word": "this",
+          "start": 16.24,
+          "end": 16.38,
+          "probability": 0.995
+        },
+        {
+          "word": "family",
+          "start": 16.38,
+          "end": 16.78,
+          "probability": 0.991
+        },
+        {
+          "word": "by",
+          "start": 16.78,
+          "end": 16.98,
+          "probability": 0.993
+        },
+        {
+          "word": "the",
+          "start": 16.98,
+          "end": 17.08,
+          "probability": 0.971
+        },
+        {
+          "word": "campfire.",
+          "start": 17.08,
+          "end": 17.62,
+          "probability": 0.866
+        },
+        {
+          "word": "Notice",
+          "start": 18.2,
+          "end": 18.36,
+          "probability": 0.995
+        },
+        {
+          "word": "the",
+          "start": 18.36,
+          "end": 18.58,
+          "probability": 0.994
+        },
+        {
+          "word": "warm",
+          "start": 18.58,
+          "end": 19.0,
+          "probability": 0.984
+        },
+        {
+          "word": "ambient",
+          "start": 19.0,
+          "end": 19.56,
+          "probability": 0.833
+        },
+        {
+          "word": "falloff.",
+          "start": 19.56,
+          "end": 20.16,
+          "probability": 0.72
+        },
+        {
+          "word": "The",
+          "start": 20.68,
+          "end": 20.8,
+          "probability": 0.992
+        },
+        {
+          "word": "micro",
+          "start": 20.8,
+          "end": 21.16,
+          "probability": 0.985
+        },
+        {
+          "word": "wrinkles",
+          "start": 21.16,
+          "end": 21.46,
+          "probability": 0.453
+        },
+        {
+          "word": "in",
+          "start": 21.46,
+          "end": 21.94,
+          "probability": 0.903
+        },
+        {
+          "word": "the",
+          "start": 21.94,
+          "end": 22.04,
+          "probability": 0.996
+        },
+        {
+          "word": "jacket",
+          "start": 22.04,
+          "end": 22.32,
+          "probability": 0.978
+        },
+        {
+          "word": "fabric.",
+          "start": 22.32,
+          "end": 22.78,
+          "probability": 0.999
+        },
+        {
+          "word": "The",
+          "start": 23.28,
+          "end": 23.46,
+          "probability": 0.987
+        },
+        {
+          "word": "subtle",
+          "start": 23.46,
+          "end": 23.72,
+          "probability": 0.964
+        },
+        {
+          "word": "lens",
+          "start": 23.72,
+          "end": 24.0,
+          "probability": 0.984
+        },
+        {
+          "word": "flare",
+          "start": 24.0,
+          "end": 24.34,
+          "probability": 0.939
+        },
+        {
+          "word": "that",
+          "start": 24.34,
+          "end": 24.8,
+          "probability": 0.928
+        },
+        {
+          "word": "looks",
+          "start": 24.8,
+          "end": 25.02,
+          "probability": 0.996
+        },
+        {
+          "word": "like",
+          "start": 25.02,
+          "end": 25.18,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 25.18,
+          "end": 25.3,
+          "probability": 0.996
+        },
+        {
+          "word": "real",
+          "start": 25.3,
+          "end": 25.74,
+          "probability": 0.973
+        },
+        {
+          "word": "35",
+          "start": 25.74,
+          "end": 26.96,
+          "probability": 0.852
+        },
+        {
+          "word": "millimeters",
+          "start": 26.96,
+          "end": 27.72,
+          "probability": 0.159
+        },
+        {
+          "word": "optical",
+          "start": 27.72,
+          "end": 28.32,
+          "probability": 0.992
+        },
+        {
+          "word": "prime.",
+          "start": 28.32,
+          "end": 28.8,
+          "probability": 0.97
+        }
+      ]
+    },
+    {
+      "id": "scene_2_3_vo",
+      "type": "voiceover",
+      "chapter": 2,
+      "scene": "2.3",
+      "title": "Physical Optical Bokeh vs Post-Process Filters",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_2_3_optical_bokeh_textures.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_google_car_side_by_side.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Look at the red sports car on the cliff. On Imagen 3 Standard, the depth-of-field falloff isn't a post-process blur filter. It models true physical optics. Look at the wool fibers on this knitted elephant toy and the hair follicles on this wolf. If your job requires a photo that a human art director can't clock as generative, Google is still miles ahead.",
+      "duration_sec": 22.52,
+      "duration_frames": 676,
+      "start_frame": 6405,
+      "end_frame": 7081,
+      "telemetry_component": "SubscribePill",
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_2_3_optical_bokeh_textures_words.json",
+      "words": [
+        {
+          "word": "Look",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.872
+        },
+        {
+          "word": "at",
+          "start": 0.22,
+          "end": 0.32,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 0.32,
+          "end": 0.42,
+          "probability": 0.973
+        },
+        {
+          "word": "red",
+          "start": 0.42,
+          "end": 0.54,
+          "probability": 0.57
+        },
+        {
+          "word": "sports",
+          "start": 0.54,
+          "end": 0.8,
+          "probability": 0.914
+        },
+        {
+          "word": "car",
+          "start": 0.8,
+          "end": 1.08,
+          "probability": 0.992
+        },
+        {
+          "word": "on",
+          "start": 1.08,
+          "end": 1.26,
+          "probability": 0.992
+        },
+        {
+          "word": "the",
+          "start": 1.26,
+          "end": 1.36,
+          "probability": 0.993
+        },
+        {
+          "word": "cliff.",
+          "start": 1.36,
+          "end": 1.56,
+          "probability": 0.829
+        },
+        {
+          "word": "On",
+          "start": 2.2,
+          "end": 2.28,
+          "probability": 0.973
+        },
+        {
+          "word": "I'm",
+          "start": 2.28,
+          "end": 2.54,
+          "probability": 0.66
+        },
+        {
+          "word": "again,",
+          "start": 2.54,
+          "end": 2.76,
+          "probability": 0.618
+        },
+        {
+          "word": "three",
+          "start": 3.02,
+          "end": 3.38,
+          "probability": 0.794
+        },
+        {
+          "word": "standard,",
+          "start": 3.38,
+          "end": 3.94,
+          "probability": 0.843
+        },
+        {
+          "word": "the",
+          "start": 4.32,
+          "end": 4.44,
+          "probability": 0.957
+        },
+        {
+          "word": "depth",
+          "start": 4.44,
+          "end": 4.82,
+          "probability": 0.997
+        },
+        {
+          "word": "of",
+          "start": 4.82,
+          "end": 4.96,
+          "probability": 0.996
+        },
+        {
+          "word": "feel",
+          "start": 4.96,
+          "end": 5.18,
+          "probability": 0.473
+        },
+        {
+          "word": "fall",
+          "start": 5.18,
+          "end": 5.56,
+          "probability": 0.937
+        },
+        {
+          "word": "off",
+          "start": 5.56,
+          "end": 5.8,
+          "probability": 0.717
+        },
+        {
+          "word": "is",
+          "start": 5.8,
+          "end": 6.08,
+          "probability": 0.408
+        },
+        {
+          "word": "an",
+          "start": 6.08,
+          "end": 6.22,
+          "probability": 0.277
+        },
+        {
+          "word": "opposed",
+          "start": 6.22,
+          "end": 6.52,
+          "probability": 0.736
+        },
+        {
+          "word": "process",
+          "start": 6.52,
+          "end": 7.08,
+          "probability": 0.906
+        },
+        {
+          "word": "blur",
+          "start": 7.08,
+          "end": 7.44,
+          "probability": 0.807
+        },
+        {
+          "word": "filter.",
+          "start": 7.44,
+          "end": 7.92,
+          "probability": 0.992
+        },
+        {
+          "word": "It",
+          "start": 8.4,
+          "end": 8.58,
+          "probability": 0.982
+        },
+        {
+          "word": "models",
+          "start": 8.58,
+          "end": 8.9,
+          "probability": 0.923
+        },
+        {
+          "word": "true",
+          "start": 8.9,
+          "end": 9.38,
+          "probability": 0.985
+        },
+        {
+          "word": "physical",
+          "start": 9.38,
+          "end": 9.84,
+          "probability": 0.974
+        },
+        {
+          "word": "optics.",
+          "start": 9.84,
+          "end": 10.34,
+          "probability": 0.993
+        },
+        {
+          "word": "Look",
+          "start": 10.98,
+          "end": 11.08,
+          "probability": 0.995
+        },
+        {
+          "word": "at",
+          "start": 11.08,
+          "end": 11.2,
+          "probability": 0.995
+        },
+        {
+          "word": "the",
+          "start": 11.2,
+          "end": 11.34,
+          "probability": 0.998
+        },
+        {
+          "word": "wool",
+          "start": 11.34,
+          "end": 11.54,
+          "probability": 0.822
+        },
+        {
+          "word": "fibers",
+          "start": 11.54,
+          "end": 11.94,
+          "probability": 0.949
+        },
+        {
+          "word": "on",
+          "start": 11.94,
+          "end": 12.3,
+          "probability": 0.994
+        },
+        {
+          "word": "this",
+          "start": 12.3,
+          "end": 12.48,
+          "probability": 0.997
+        },
+        {
+          "word": "knitted",
+          "start": 12.48,
+          "end": 12.8,
+          "probability": 0.989
+        },
+        {
+          "word": "elephant",
+          "start": 12.8,
+          "end": 13.24,
+          "probability": 0.988
+        },
+        {
+          "word": "toy",
+          "start": 13.24,
+          "end": 13.7,
+          "probability": 0.987
+        },
+        {
+          "word": "and",
+          "start": 13.7,
+          "end": 14.16,
+          "probability": 0.867
+        },
+        {
+          "word": "the",
+          "start": 14.16,
+          "end": 14.3,
+          "probability": 0.987
+        },
+        {
+          "word": "hair",
+          "start": 14.3,
+          "end": 14.48,
+          "probability": 0.97
+        },
+        {
+          "word": "follicles",
+          "start": 14.48,
+          "end": 15.0,
+          "probability": 0.992
+        },
+        {
+          "word": "on",
+          "start": 15.0,
+          "end": 15.32,
+          "probability": 0.993
+        },
+        {
+          "word": "this",
+          "start": 15.32,
+          "end": 15.5,
+          "probability": 0.994
+        },
+        {
+          "word": "wolf.",
+          "start": 15.5,
+          "end": 15.74,
+          "probability": 0.95
+        },
+        {
+          "word": "If",
+          "start": 16.32,
+          "end": 16.48,
+          "probability": 0.992
+        },
+        {
+          "word": "your",
+          "start": 16.48,
+          "end": 16.58,
+          "probability": 0.994
+        },
+        {
+          "word": "job",
+          "start": 16.58,
+          "end": 16.84,
+          "probability": 0.999
+        },
+        {
+          "word": "requires",
+          "start": 16.84,
+          "end": 17.16,
+          "probability": 0.997
+        },
+        {
+          "word": "a",
+          "start": 17.16,
+          "end": 17.4,
+          "probability": 0.998
+        },
+        {
+          "word": "photo",
+          "start": 17.4,
+          "end": 17.68,
+          "probability": 0.996
+        },
+        {
+          "word": "that",
+          "start": 17.68,
+          "end": 17.88,
+          "probability": 0.929
+        },
+        {
+          "word": "a",
+          "start": 17.88,
+          "end": 17.96,
+          "probability": 0.981
+        },
+        {
+          "word": "human",
+          "start": 17.96,
+          "end": 18.18,
+          "probability": 0.972
+        },
+        {
+          "word": "art",
+          "start": 18.18,
+          "end": 18.36,
+          "probability": 0.986
+        },
+        {
+          "word": "director",
+          "start": 18.36,
+          "end": 18.88,
+          "probability": 0.988
+        },
+        {
+          "word": "can't",
+          "start": 18.88,
+          "end": 19.42,
+          "probability": 0.976
+        },
+        {
+          "word": "clock",
+          "start": 19.42,
+          "end": 19.62,
+          "probability": 0.979
+        },
+        {
+          "word": "as",
+          "start": 19.62,
+          "end": 19.96,
+          "probability": 0.944
+        },
+        {
+          "word": "generative,",
+          "start": 19.96,
+          "end": 20.52,
+          "probability": 0.982
+        },
+        {
+          "word": "Google",
+          "start": 20.9,
+          "end": 21.18,
+          "probability": 0.938
+        },
+        {
+          "word": "is",
+          "start": 21.18,
+          "end": 21.62,
+          "probability": 0.989
+        },
+        {
+          "word": "still",
+          "start": 21.62,
+          "end": 21.9,
+          "probability": 0.999
+        },
+        {
+          "word": "miles",
+          "start": 21.9,
+          "end": 22.18,
+          "probability": 0.993
+        },
+        {
+          "word": "ahead.",
+          "start": 22.18,
+          "end": 22.52,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": "scene_3_1_vo",
+      "type": "voiceover",
+      "chapter": 3,
+      "scene": "3.1",
+      "title": "The Token Trap vs Predictable Flat-Rate Pricing",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_3_1_token_trap_vs_flat_rate.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_google_strawberry_can_text.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Here's the math you need to know before you wire your API keys. Google charges a flat four cents per standard image, and two cents on Fast. Predictable. OpenAI charges thirty dollars per million output tokens. On basic high-tier prompts, that lands around five cents. But when you crank Sunburst's complexity slider to high on complex scenes, token consumption explodes. That same image can spike to eight to ten cents.",
+      "duration_sec": 27.1,
+      "duration_frames": 813,
+      "start_frame": 7081,
+      "end_frame": 7894,
+      "telemetry_component": "Dave2DSpecsTable",
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_3_1_token_trap_vs_flat_rate_words.json",
+      "words": [
+        {
+          "word": "Here's",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.936
+        },
+        {
+          "word": "the",
+          "start": 0.32,
+          "end": 0.4,
+          "probability": 0.984
+        },
+        {
+          "word": "math",
+          "start": 0.4,
+          "end": 0.6,
+          "probability": 0.97
+        },
+        {
+          "word": "you",
+          "start": 0.6,
+          "end": 0.78,
+          "probability": 0.977
+        },
+        {
+          "word": "need",
+          "start": 0.78,
+          "end": 0.94,
+          "probability": 0.997
+        },
+        {
+          "word": "to",
+          "start": 0.94,
+          "end": 1.04,
+          "probability": 0.997
+        },
+        {
+          "word": "know",
+          "start": 1.04,
+          "end": 1.26,
+          "probability": 0.999
+        },
+        {
+          "word": "before",
+          "start": 1.26,
+          "end": 1.64,
+          "probability": 0.956
+        },
+        {
+          "word": "you",
+          "start": 1.64,
+          "end": 1.88,
+          "probability": 0.993
+        },
+        {
+          "word": "wire",
+          "start": 1.88,
+          "end": 2.18,
+          "probability": 0.995
+        },
+        {
+          "word": "your",
+          "start": 2.18,
+          "end": 2.4,
+          "probability": 0.992
+        },
+        {
+          "word": "API",
+          "start": 2.4,
+          "end": 2.78,
+          "probability": 0.955
+        },
+        {
+          "word": "keys.",
+          "start": 2.78,
+          "end": 3.32,
+          "probability": 0.987
+        },
+        {
+          "word": "Google",
+          "start": 3.86,
+          "end": 4.06,
+          "probability": 0.986
+        },
+        {
+          "word": "charges",
+          "start": 4.06,
+          "end": 4.54,
+          "probability": 0.98
+        },
+        {
+          "word": "a",
+          "start": 4.54,
+          "end": 4.7,
+          "probability": 0.975
+        },
+        {
+          "word": "flat",
+          "start": 4.7,
+          "end": 4.98,
+          "probability": 0.994
+        },
+        {
+          "word": "4",
+          "start": 4.98,
+          "end": 5.36,
+          "probability": 0.288
+        },
+        {
+          "word": "cents",
+          "start": 5.36,
+          "end": 5.74,
+          "probability": 0.927
+        },
+        {
+          "word": "per",
+          "start": 5.74,
+          "end": 6.02,
+          "probability": 0.995
+        },
+        {
+          "word": "standard",
+          "start": 6.02,
+          "end": 6.38,
+          "probability": 0.986
+        },
+        {
+          "word": "image",
+          "start": 6.38,
+          "end": 6.72,
+          "probability": 0.995
+        },
+        {
+          "word": "and",
+          "start": 6.72,
+          "end": 7.16,
+          "probability": 0.584
+        },
+        {
+          "word": "2",
+          "start": 7.16,
+          "end": 7.44,
+          "probability": 0.884
+        },
+        {
+          "word": "cents",
+          "start": 7.44,
+          "end": 7.7,
+          "probability": 0.996
+        },
+        {
+          "word": "on",
+          "start": 7.7,
+          "end": 7.88,
+          "probability": 0.9
+        },
+        {
+          "word": "fast.",
+          "start": 7.88,
+          "end": 8.18,
+          "probability": 0.952
+        },
+        {
+          "word": "Predictable.",
+          "start": 8.88,
+          "end": 9.4,
+          "probability": 0.819
+        },
+        {
+          "word": "Open",
+          "start": 9.74,
+          "end": 10.1,
+          "probability": 0.992
+        },
+        {
+          "word": "AI",
+          "start": 10.1,
+          "end": 10.34,
+          "probability": 0.857
+        },
+        {
+          "word": "charges",
+          "start": 10.34,
+          "end": 10.98,
+          "probability": 0.995
+        },
+        {
+          "word": "$30",
+          "start": 10.98,
+          "end": 11.46,
+          "probability": 0.823
+        },
+        {
+          "word": "per",
+          "start": 11.46,
+          "end": 11.92,
+          "probability": 0.953
+        },
+        {
+          "word": "million",
+          "start": 11.92,
+          "end": 12.34,
+          "probability": 0.977
+        },
+        {
+          "word": "output",
+          "start": 12.34,
+          "end": 12.76,
+          "probability": 0.991
+        },
+        {
+          "word": "tokens.",
+          "start": 12.76,
+          "end": 13.24,
+          "probability": 0.991
+        },
+        {
+          "word": "On",
+          "start": 13.82,
+          "end": 13.98,
+          "probability": 0.979
+        },
+        {
+          "word": "basic",
+          "start": 13.98,
+          "end": 14.44,
+          "probability": 0.972
+        },
+        {
+          "word": "high",
+          "start": 14.44,
+          "end": 14.74,
+          "probability": 0.801
+        },
+        {
+          "word": "-tier",
+          "start": 14.74,
+          "end": 14.9,
+          "probability": 0.679
+        },
+        {
+          "word": "prompts,",
+          "start": 14.9,
+          "end": 15.36,
+          "probability": 0.992
+        },
+        {
+          "word": "that",
+          "start": 15.78,
+          "end": 15.94,
+          "probability": 0.996
+        },
+        {
+          "word": "land",
+          "start": 15.94,
+          "end": 16.2,
+          "probability": 0.992
+        },
+        {
+          "word": "around",
+          "start": 16.2,
+          "end": 16.4,
+          "probability": 0.996
+        },
+        {
+          "word": "5",
+          "start": 16.4,
+          "end": 16.74,
+          "probability": 0.874
+        },
+        {
+          "word": "cents.",
+          "start": 16.74,
+          "end": 17.22,
+          "probability": 0.998
+        },
+        {
+          "word": "But",
+          "start": 17.7,
+          "end": 17.88,
+          "probability": 0.996
+        },
+        {
+          "word": "when",
+          "start": 17.88,
+          "end": 18.02,
+          "probability": 0.986
+        },
+        {
+          "word": "you",
+          "start": 18.02,
+          "end": 18.12,
+          "probability": 0.998
+        },
+        {
+          "word": "crank",
+          "start": 18.12,
+          "end": 18.36,
+          "probability": 0.983
+        },
+        {
+          "word": "sunburst",
+          "start": 18.36,
+          "end": 18.86,
+          "probability": 0.681
+        },
+        {
+          "word": "complexity",
+          "start": 18.86,
+          "end": 19.64,
+          "probability": 0.672
+        },
+        {
+          "word": "slider",
+          "start": 19.64,
+          "end": 20.08,
+          "probability": 0.981
+        },
+        {
+          "word": "to",
+          "start": 20.08,
+          "end": 20.52,
+          "probability": 0.92
+        },
+        {
+          "word": "high",
+          "start": 20.52,
+          "end": 20.86,
+          "probability": 0.946
+        },
+        {
+          "word": "on",
+          "start": 20.86,
+          "end": 21.28,
+          "probability": 0.854
+        },
+        {
+          "word": "complex",
+          "start": 21.28,
+          "end": 21.84,
+          "probability": 0.99
+        },
+        {
+          "word": "scenes,",
+          "start": 21.84,
+          "end": 22.5,
+          "probability": 0.986
+        },
+        {
+          "word": "token",
+          "start": 22.96,
+          "end": 23.18,
+          "probability": 0.99
+        },
+        {
+          "word": "consumption",
+          "start": 23.18,
+          "end": 23.78,
+          "probability": 0.996
+        },
+        {
+          "word": "explodes.",
+          "start": 23.78,
+          "end": 24.38,
+          "probability": 0.995
+        },
+        {
+          "word": "That",
+          "start": 24.92,
+          "end": 25.14,
+          "probability": 0.996
+        },
+        {
+          "word": "same",
+          "start": 25.14,
+          "end": 25.36,
+          "probability": 0.995
+        },
+        {
+          "word": "image",
+          "start": 25.36,
+          "end": 25.66,
+          "probability": 0.996
+        },
+        {
+          "word": "can",
+          "start": 25.66,
+          "end": 25.8,
+          "probability": 0.968
+        },
+        {
+          "word": "spike",
+          "start": 25.8,
+          "end": 26.06,
+          "probability": 0.984
+        },
+        {
+          "word": "to",
+          "start": 26.06,
+          "end": 26.26,
+          "probability": 0.988
+        },
+        {
+          "word": "8",
+          "start": 26.26,
+          "end": 26.38,
+          "probability": 0.973
+        },
+        {
+          "word": "to",
+          "start": 26.38,
+          "end": 26.48,
+          "probability": 0.827
+        },
+        {
+          "word": "10",
+          "start": 26.48,
+          "end": 26.66,
+          "probability": 0.996
+        },
+        {
+          "word": "cents.",
+          "start": 26.66,
+          "end": 27.1,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": "scene_3_2_vo",
+      "type": "voiceover",
+      "chapter": 3,
+      "scene": "3.2",
+      "title": "The Dave2D Final Verdict: Right Tool for the Job",
+      "audio_file": "gpt_image_26/assets/audio/voiceover/vo_scene_3_2_final_verdict.mp3",
+      "video_file": "gpt_image_26/assets/footage/broll_google_synthid_watermark.mp4",
+      "mute_video": true,
+      "is_unmuted_primary": false,
+      "speaker": "Dreams Untold Host",
+      "spoken_text": "Here's the verdict. If you need developer workflow assets\u2014vector SVGs for your UI, animated stickers, and precision hand-drawn edits\u2014OpenAI GPT Image 2.6 is the most capable creative toolkit in the world right now. But if you need pure, unadulterated photographic reality, Google Imagen 3 still holds the crown. Choose the right tool for the job. Drop your thoughts in the comments, and I'll catch you in the next one.",
+      "duration_sec": 28.24,
+      "duration_frames": 847,
+      "start_frame": 7894,
+      "end_frame": 8741,
+      "telemetry_component": null,
+      "words_timing_file": "scratch/gpt_image_26/vo_timings/vo_scene_3_2_final_verdict_words.json",
+      "words": [
+        {
+          "word": "Here's",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.912
+        },
+        {
+          "word": "the",
+          "start": 0.42,
+          "end": 0.52,
+          "probability": 0.986
+        },
+        {
+          "word": "verdict.",
+          "start": 0.52,
+          "end": 0.78,
+          "probability": 0.973
+        },
+        {
+          "word": "If",
+          "start": 1.38,
+          "end": 1.48,
+          "probability": 0.973
+        },
+        {
+          "word": "you",
+          "start": 1.48,
+          "end": 1.58,
+          "probability": 0.998
+        },
+        {
+          "word": "need",
+          "start": 1.58,
+          "end": 1.78,
+          "probability": 0.996
+        },
+        {
+          "word": "developer",
+          "start": 1.78,
+          "end": 2.26,
+          "probability": 0.92
+        },
+        {
+          "word": "workflow",
+          "start": 2.26,
+          "end": 2.84,
+          "probability": 0.982
+        },
+        {
+          "word": "assets,",
+          "start": 2.84,
+          "end": 3.56,
+          "probability": 0.974
+        },
+        {
+          "word": "vector",
+          "start": 4.02,
+          "end": 4.32,
+          "probability": 0.725
+        },
+        {
+          "word": "SVGs",
+          "start": 4.32,
+          "end": 5.0,
+          "probability": 0.931
+        },
+        {
+          "word": "for",
+          "start": 5.0,
+          "end": 5.28,
+          "probability": 0.991
+        },
+        {
+          "word": "your",
+          "start": 5.28,
+          "end": 5.42,
+          "probability": 0.964
+        },
+        {
+          "word": "UI,",
+          "start": 5.42,
+          "end": 5.82,
+          "probability": 0.971
+        },
+        {
+          "word": "animated",
+          "start": 6.42,
+          "end": 6.7,
+          "probability": 0.993
+        },
+        {
+          "word": "stickers,",
+          "start": 6.7,
+          "end": 7.1,
+          "probability": 0.991
+        },
+        {
+          "word": "and",
+          "start": 7.42,
+          "end": 7.72,
+          "probability": 0.996
+        },
+        {
+          "word": "precision",
+          "start": 7.72,
+          "end": 8.16,
+          "probability": 0.974
+        },
+        {
+          "word": "hand",
+          "start": 8.16,
+          "end": 8.52,
+          "probability": 0.947
+        },
+        {
+          "word": "-drawn",
+          "start": 8.52,
+          "end": 8.66,
+          "probability": 0.791
+        },
+        {
+          "word": "edits,",
+          "start": 8.66,
+          "end": 9.12,
+          "probability": 0.997
+        },
+        {
+          "word": "OpenAI",
+          "start": 9.72,
+          "end": 10.36,
+          "probability": 0.735
+        },
+        {
+          "word": "GPT",
+          "start": 10.36,
+          "end": 11.16,
+          "probability": 0.814
+        },
+        {
+          "word": "image",
+          "start": 11.16,
+          "end": 11.4,
+          "probability": 0.483
+        },
+        {
+          "word": "2",
+          "start": 11.4,
+          "end": 11.9,
+          "probability": 0.937
+        },
+        {
+          "word": ".6",
+          "start": 11.9,
+          "end": 12.48,
+          "probability": 0.997
+        },
+        {
+          "word": "is",
+          "start": 12.48,
+          "end": 13.0,
+          "probability": 0.983
+        },
+        {
+          "word": "the",
+          "start": 13.0,
+          "end": 13.06,
+          "probability": 0.998
+        },
+        {
+          "word": "most",
+          "start": 13.06,
+          "end": 13.26,
+          "probability": 0.999
+        },
+        {
+          "word": "capable",
+          "start": 13.26,
+          "end": 13.6,
+          "probability": 0.995
+        },
+        {
+          "word": "creative",
+          "start": 13.6,
+          "end": 14.18,
+          "probability": 0.87
+        },
+        {
+          "word": "toolkit",
+          "start": 14.18,
+          "end": 14.64,
+          "probability": 0.667
+        },
+        {
+          "word": "in",
+          "start": 14.64,
+          "end": 15.0,
+          "probability": 0.995
+        },
+        {
+          "word": "the",
+          "start": 15.0,
+          "end": 15.08,
+          "probability": 0.999
+        },
+        {
+          "word": "world",
+          "start": 15.08,
+          "end": 15.34,
+          "probability": 0.999
+        },
+        {
+          "word": "right",
+          "start": 15.34,
+          "end": 15.6,
+          "probability": 0.979
+        },
+        {
+          "word": "now.",
+          "start": 15.6,
+          "end": 15.88,
+          "probability": 0.999
+        },
+        {
+          "word": "But",
+          "start": 16.34,
+          "end": 16.46,
+          "probability": 0.99
+        },
+        {
+          "word": "if",
+          "start": 16.46,
+          "end": 16.56,
+          "probability": 0.966
+        },
+        {
+          "word": "you",
+          "start": 16.56,
+          "end": 16.66,
+          "probability": 0.999
+        },
+        {
+          "word": "need",
+          "start": 16.66,
+          "end": 16.86,
+          "probability": 0.998
+        },
+        {
+          "word": "pure,",
+          "start": 16.86,
+          "end": 17.36,
+          "probability": 0.983
+        },
+        {
+          "word": "unadulterated",
+          "start": 17.58,
+          "end": 18.32,
+          "probability": 0.966
+        },
+        {
+          "word": "photographic",
+          "start": 18.32,
+          "end": 19.1,
+          "probability": 0.828
+        },
+        {
+          "word": "reality,",
+          "start": 19.1,
+          "end": 19.56,
+          "probability": 0.997
+        },
+        {
+          "word": "Google",
+          "start": 20.04,
+          "end": 20.22,
+          "probability": 0.949
+        },
+        {
+          "word": "I'm",
+          "start": 20.22,
+          "end": 20.56,
+          "probability": 0.717
+        },
+        {
+          "word": "again",
+          "start": 20.56,
+          "end": 20.7,
+          "probability": 0.311
+        },
+        {
+          "word": "three",
+          "start": 20.7,
+          "end": 21.12,
+          "probability": 0.483
+        },
+        {
+          "word": "still",
+          "start": 21.12,
+          "end": 21.82,
+          "probability": 0.667
+        },
+        {
+          "word": "holds",
+          "start": 21.82,
+          "end": 22.14,
+          "probability": 0.992
+        },
+        {
+          "word": "the",
+          "start": 22.14,
+          "end": 22.26,
+          "probability": 0.996
+        },
+        {
+          "word": "crown.",
+          "start": 22.26,
+          "end": 22.54,
+          "probability": 0.964
+        },
+        {
+          "word": "Choose",
+          "start": 23.1,
+          "end": 23.26,
+          "probability": 0.989
+        },
+        {
+          "word": "the",
+          "start": 23.26,
+          "end": 23.46,
+          "probability": 0.996
+        },
+        {
+          "word": "right",
+          "start": 23.46,
+          "end": 23.66,
+          "probability": 0.929
+        },
+        {
+          "word": "tool",
+          "start": 23.66,
+          "end": 24.0,
+          "probability": 0.995
+        },
+        {
+          "word": "for",
+          "start": 24.0,
+          "end": 24.22,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 24.22,
+          "end": 24.32,
+          "probability": 0.998
+        },
+        {
+          "word": "job.",
+          "start": 24.32,
+          "end": 24.56,
+          "probability": 0.999
+        },
+        {
+          "word": "Drop",
+          "start": 25.12,
+          "end": 25.22,
+          "probability": 0.986
+        },
+        {
+          "word": "your",
+          "start": 25.22,
+          "end": 25.36,
+          "probability": 0.997
+        },
+        {
+          "word": "thoughts",
+          "start": 25.36,
+          "end": 25.58,
+          "probability": 1.0
+        },
+        {
+          "word": "in",
+          "start": 25.58,
+          "end": 25.76,
+          "probability": 0.521
+        },
+        {
+          "word": "the",
+          "start": 25.76,
+          "end": 25.82,
+          "probability": 0.993
+        },
+        {
+          "word": "comments",
+          "start": 25.82,
+          "end": 26.16,
+          "probability": 0.995
+        },
+        {
+          "word": "and",
+          "start": 26.16,
+          "end": 26.86,
+          "probability": 0.548
+        },
+        {
+          "word": "I'll",
+          "start": 26.86,
+          "end": 27.22,
+          "probability": 0.947
+        },
+        {
+          "word": "catch",
+          "start": 27.22,
+          "end": 27.44,
+          "probability": 0.995
+        },
+        {
+          "word": "you",
+          "start": 27.44,
+          "end": 27.7,
+          "probability": 0.997
+        },
+        {
+          "word": "in",
+          "start": 27.7,
+          "end": 27.8,
+          "probability": 0.992
+        },
+        {
+          "word": "the",
+          "start": 27.8,
+          "end": 27.86,
+          "probability": 0.998
+        },
+        {
+          "word": "next",
+          "start": 27.86,
+          "end": 28.04,
+          "probability": 0.998
+        },
+        {
+          "word": "one.",
+          "start": 28.04,
+          "end": 28.24,
+          "probability": 0.995
+        }
+      ]
+    }
+  ]
+}

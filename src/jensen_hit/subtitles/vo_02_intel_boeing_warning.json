@@ -1,0 +1,312 @@
+[
+  {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.22
+  },
+  {
+    "word": "corporate",
+    "start": 0.22,
+    "end": 0.48
+  },
+  {
+    "word": "playbook",
+    "start": 0.48,
+    "end": 0.96
+  },
+  {
+    "word": "is",
+    "start": 0.96,
+    "end": 1.4
+  },
+  {
+    "word": "always",
+    "start": 1.4,
+    "end": 1.8
+  },
+  {
+    "word": "the",
+    "start": 1.8,
+    "end": 2.02
+  },
+  {
+    "word": "same.",
+    "start": 2.02,
+    "end": 2.34
+  },
+  {
+    "word": "When",
+    "start": 2.8,
+    "end": 2.94
+  },
+  {
+    "word": "a",
+    "start": 2.94,
+    "end": 3.02
+  },
+  {
+    "word": "company",
+    "start": 3.02,
+    "end": 3.3
+  },
+  {
+    "word": "gets",
+    "start": 3.3,
+    "end": 3.52
+  },
+  {
+    "word": "too",
+    "start": 3.52,
+    "end": 3.86
+  },
+  {
+    "word": "big,",
+    "start": 3.86,
+    "end": 4.38
+  },
+  {
+    "word": "wall",
+    "start": 4.86,
+    "end": 4.96
+  },
+  {
+    "word": "street",
+    "start": 4.96,
+    "end": 5.38
+  },
+  {
+    "word": "and",
+    "start": 5.38,
+    "end": 5.76
+  },
+  {
+    "word": "political",
+    "start": 5.76,
+    "end": 6.18
+  },
+  {
+    "word": "hawks",
+    "start": 6.18,
+    "end": 6.7
+  },
+  {
+    "word": "want",
+    "start": 6.7,
+    "end": 6.86
+  },
+  {
+    "word": "to",
+    "start": 6.86,
+    "end": 6.94
+  },
+  {
+    "word": "replace",
+    "start": 6.94,
+    "end": 7.28
+  },
+  {
+    "word": "the",
+    "start": 7.28,
+    "end": 7.54
+  },
+  {
+    "word": "visionary",
+    "start": 7.54,
+    "end": 7.98
+  },
+  {
+    "word": "founder",
+    "start": 7.98,
+    "end": 8.48
+  },
+  {
+    "word": "with",
+    "start": 8.48,
+    "end": 8.76
+  },
+  {
+    "word": "a",
+    "start": 8.76,
+    "end": 8.86
+  },
+  {
+    "word": "safe,",
+    "start": 8.86,
+    "end": 9.38
+  },
+  {
+    "word": "compliant",
+    "start": 9.68,
+    "end": 10.12
+  },
+  {
+    "word": "MBA.",
+    "start": 10.12,
+    "end": 10.46
+  },
+  {
+    "word": "We've",
+    "start": 11.04,
+    "end": 11.26
+  },
+  {
+    "word": "watched",
+    "start": 11.26,
+    "end": 11.5
+  },
+  {
+    "word": "this",
+    "start": 11.5,
+    "end": 11.74
+  },
+  {
+    "word": "exact",
+    "start": 11.74,
+    "end": 12.26
+  },
+  {
+    "word": "disaster",
+    "start": 12.26,
+    "end": 12.82
+  },
+  {
+    "word": "unfold",
+    "start": 12.82,
+    "end": 13.42
+  },
+  {
+    "word": "before.",
+    "start": 13.42,
+    "end": 13.9
+  },
+  {
+    "word": "When",
+    "start": 14.34,
+    "end": 14.54
+  },
+  {
+    "word": "Intel",
+    "start": 14.54,
+    "end": 14.84
+  },
+  {
+    "word": "pushed",
+    "start": 14.84,
+    "end": 15.36
+  },
+  {
+    "word": "out",
+    "start": 15.36,
+    "end": 15.56
+  },
+  {
+    "word": "their",
+    "start": 15.56,
+    "end": 15.76
+  },
+  {
+    "word": "visionary",
+    "start": 15.76,
+    "end": 16.22
+  },
+  {
+    "word": "engineering",
+    "start": 16.22,
+    "end": 16.9
+  },
+  {
+    "word": "culture",
+    "start": 16.9,
+    "end": 17.4
+  },
+  {
+    "word": "and",
+    "start": 17.4,
+    "end": 17.86
+  },
+  {
+    "word": "hired",
+    "start": 17.86,
+    "end": 18.2
+  },
+  {
+    "word": "financial",
+    "start": 18.2,
+    "end": 18.68
+  },
+  {
+    "word": "accountants",
+    "start": 18.68,
+    "end": 19.28
+  },
+  {
+    "word": "to",
+    "start": 19.28,
+    "end": 19.58
+  },
+  {
+    "word": "maximize",
+    "start": 19.58,
+    "end": 20.12
+  },
+  {
+    "word": "quarterly",
+    "start": 20.12,
+    "end": 20.94
+  },
+  {
+    "word": "dividends,",
+    "start": 20.94,
+    "end": 21.48
+  },
+  {
+    "word": "they",
+    "start": 22.0,
+    "end": 22.2
+  },
+  {
+    "word": "missed",
+    "start": 22.2,
+    "end": 22.52
+  },
+  {
+    "word": "mobile",
+    "start": 22.52,
+    "end": 22.86
+  },
+  {
+    "word": "chips",
+    "start": 22.86,
+    "end": 23.26
+  },
+  {
+    "word": "completely.",
+    "start": 23.26,
+    "end": 23.8
+  },
+  {
+    "word": "They",
+    "start": 24.42,
+    "end": 24.58
+  },
+  {
+    "word": "lost",
+    "start": 24.58,
+    "end": 24.82
+  },
+  {
+    "word": "their",
+    "start": 24.82,
+    "end": 25.08
+  },
+  {
+    "word": "manufacturing",
+    "start": 25.08,
+    "end": 25.6
+  },
+  {
+    "word": "crown.",
+    "start": 25.6,
+    "end": 26.22
+  }
+]

@@ -1,0 +1,303 @@
+{
+  "project": "grok_bot_limits_vs_meta_muse",
+  "style": "Option 2: MKBHD Live Demo Blitz",
+  "acts": [
+    {
+      "act": 0,
+      "title": "COLD OPEN: THE 48-HOUR BLITZ",
+      "shots": [
+        {
+          "id": "shot_01",
+          "billboard_number": "00",
+          "billboard_title": "THE 48-HOUR AI BLITZ",
+          "billboard_subtitle": "4 CRITICAL DEMOS IN 30 SECONDS",
+          "spoken_text": "Over the last forty-eight hours, four massive AI updates dropped simultaneously, while one catastrophic rate limit broke thousands of developer workflows. Here is the unfiltered live demo blitz.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_01_chatgpt_gif_speed.mp4",
+          "key_points": [
+            "4 Major Lab Upgrades In 48 Hours",
+            "1 Catastrophic Quota Lockout",
+            "The Live Unfiltered Demo Blitz"
+          ],
+          "type": "video_broll"
+        },
+        {
+          "id": "shot_02",
+          "billboard_number": "00",
+          "billboard_title": "INSTANT VISUAL PROOF",
+          "billboard_subtitle": "ZERO BACKSTORY · PURE CAPABILITY",
+          "spoken_text": "From native animated GIFs and fifteen-second video models, to autonomous telephone calls and fifty percent usage cuts, the frontier is shifting faster than the compute clusters can handle.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_03_gemini_omni_video_compare.mp4",
+          "key_points": [
+            "Native In-Prompt Animated GIFs",
+            "15-Second Continuous Video Diffusion",
+            "Autonomous Real-World Telephone Dialing"
+          ],
+          "type": "video_broll"
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "title": "CHATGPT IMAGES 2.6 · GIFS & PERSISTENT FACES",
+      "shots": [
+        {
+          "id": "shot_03",
+          "billboard_number": "01",
+          "billboard_title": "CHATGPT IMAGES 2.6",
+          "billboard_subtitle": "ANIMATED GIFS & PERSISTENT FACE LOCKS",
+          "spoken_text": "Feature one: ChatGPT Images two point six. OpenAI just eliminated two of the biggest complaints with diffusion models in a single quiet patch.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_01_chatgpt_gif_speed.mp4",
+          "key_points": [
+            "Native In-Prompt Animated GIFs",
+            "Persistent Character Face References",
+            "In-Place Canvas Inpainting"
+          ],
+          "type": "title_billboard"
+        },
+        {
+          "id": "shot_04",
+          "billboard_number": "01",
+          "billboard_title": "NATIVE ANIMATED GIF ENGINE",
+          "billboard_subtitle": "LIVE SPEED SCRUBBING & CANVAS EDITS",
+          "spoken_text": "First, native animated GIFs. When you ask ChatGPT to create an animated marshmallow, it no longer renders a static frame. It outputs a true looping animation with an interactive speed slider directly inside the chat.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_01_chatgpt_gif_speed.mp4",
+          "key_points": [
+            "True Looping Frame Generation",
+            "Variable Playback Speed Slider",
+            "In-Place Background Prompt Modification"
+          ],
+          "type": "video_broll"
+        },
+        {
+          "id": "shot_05",
+          "billboard_number": "01",
+          "billboard_title": "PERSISTENT FACE REFERENCE IDS",
+          "billboard_subtitle": "UPLOAD ONCE · PRESERVE IDENTITY FOREVER",
+          "spoken_text": "Second, persistent face references. Instead of re-uploading photos with every single prompt, you upload an image once, tag the face with a name, and ChatGPT locks that exact facial identity across infinite new scenes.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_02_chatgpt_face_reference.mp4",
+          "key_points": [
+            "Permanent Facial Geometry Memory",
+            "Single-Token Character Invocations",
+            "Zero Identity Drift Across Generations"
+          ],
+          "type": "video_broll"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "title": "GEMINI OMNI 1.2 FLASH · 15-SECOND NATIVE VIDEO",
+      "shots": [
+        {
+          "id": "shot_06",
+          "billboard_number": "02",
+          "billboard_title": "GEMINI OMNI 1.2 FLASH",
+          "billboard_subtitle": "15-SECOND CONTINUOUS VIDEO DIFFUSION",
+          "spoken_text": "Feature two: Gemini Omni one point two. Google just doubled native AI video generation length to fifteen continuous seconds.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_03_gemini_omni_video_compare.mp4",
+          "key_points": [
+            "15-Second Continuous Frame Output",
+            "Multi-Subject Temporal Physics",
+            "Sub-Second Flash Infrastructure"
+          ],
+          "type": "title_billboard"
+        },
+        {
+          "id": "shot_07",
+          "billboard_number": "02",
+          "billboard_title": "TEMPORAL CONSISTENCY BREAKTHROUGH",
+          "billboard_subtitle": "450 FRAMES WITHOUT MELTING NOISE",
+          "spoken_text": "Previous video models started falling apart after six or seven seconds as temporal noise accumulated. Omni one point two maintains rigid lighting physics and character consistency across four hundred and fifty frames.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_03_gemini_omni_video_compare.mp4",
+          "key_points": [
+            "450 Frames At 30 FPS",
+            "Elimination Of Object Dissolving",
+            "High-Throughput Flash Pricing"
+          ],
+          "type": "video_broll"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "title": "THE CRISIS · GROK BOT USAGE SLASHED 50%",
+      "shots": [
+        {
+          "id": "shot_08",
+          "billboard_number": "03",
+          "billboard_title": "CRISIS: GROK LIMITS SLASHED 50%",
+          "billboard_subtitle": "THE XAI COMPUTE CRUNCH HITS SUBSCRIBERS",
+          "spoken_text": "Now for the crisis of the week: xAI quietly cut Grok Bot usage allowances in half. Thousands of power users woke up to one hundred percent quota lockouts after running just two deep research queries.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_04_grok_limits_dashboard.mp4",
+          "key_points": [
+            "50 Percent Usage Allowance Cut",
+            "Lockout After Just 2 Complex Tasks",
+            "The Hidden Compute Wall Crisis"
+          ],
+          "type": "title_billboard"
+        },
+        {
+          "id": "shot_09",
+          "billboard_number": "03",
+          "billboard_title": "ELON MUSK CONFIRMS COMPUTE CRISIS",
+          "billboard_subtitle": "INFERENCE COSTS WERE UNSUSTAINABLY HIGH",
+          "spoken_text": "Elon Musk publicly acknowledged why: running unconstrained multi-step agent reasoning was costing xAI far more compute than twenty-dollar subscriptions could support. But if your quota vanished, there is an immediate fix.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_04_grok_limits_dashboard.mp4",
+          "key_points": [
+            "Multi-Step Agent Reasoning Costs Explode",
+            "Subscription Subsidies Hitting Limits",
+            "Immediate Developer Countermeasures"
+          ],
+          "type": "video_broll"
+        },
+        {
+          "id": "shot_10",
+          "billboard_number": "03",
+          "billboard_title": "THE 3-STEP ROUTINE AUDIT FIX",
+          "billboard_subtitle": "STOP BACKGROUND 85X/WEEK QUOTA BLEEDING",
+          "spoken_text": "Audit your background routines right now. Most subscribers do not realize their bots execute up to eighty-five automated sweeps every week in the background. Reduce polling from fifteen minutes to four hours, and kill dormant scrapers.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_05_grok_routines_audit.mp4",
+          "key_points": [
+            "Audit Automated 85x/Week Routines",
+            "Extend Polling From 15m To 4h",
+            "Disable Redundant Background Scrapers"
+          ],
+          "type": "video_broll"
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "title": "GROK BOT · AUTONOMOUS REAL-WORLD PHONE CALLS",
+      "shots": [
+        {
+          "id": "shot_11",
+          "billboard_number": "04",
+          "billboard_title": "GROK AUTONOMOUS PHONE CALLS",
+          "billboard_subtitle": "DIALING REAL CELLULAR PSTN NUMBERS",
+          "spoken_text": "Feature four: Grok officially broke out of the chat window and entered the public telephone network. It can now make real telephone calls to actual businesses for you.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_08_grok_phone_call_setup.mp4",
+          "key_points": [
+            "Real Cellular PSTN Network Dialing",
+            "Automated Call Confirmation Cards",
+            "Autonomous Phone Menu Navigation"
+          ],
+          "type": "title_billboard"
+        },
+        {
+          "id": "shot_12",
+          "billboard_number": "04",
+          "billboard_title": "PRE-CALL VERIFICATION CARDS",
+          "billboard_subtitle": "TARGET · GOAL · CONTEXT · PERMISSIONS",
+          "spoken_text": "Before dialing, Grok pops up a confirmation card detailing the recipient, objective, and context. Once approved, it dials the cellular number directly through its cloud infrastructure.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_08_grok_phone_call_setup.mp4",
+          "key_points": [
+            "Auditable Target Recipient Card",
+            "Objective And Context Verification",
+            "In-Chat Escalation Permissions"
+          ],
+          "type": "video_broll"
+        },
+        {
+          "id": "shot_13",
+          "billboard_number": "04",
+          "billboard_title": "AUTHENTIC CALL RECORDING",
+          "billboard_subtitle": "UNMUTED SYNTHETIC AUDIO ON LIVE LINE",
+          "spoken_text": "",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_09_grok_phone_call_live_unmuted.mp4",
+          "audio_file": "grok_bot_limits_vs_meta_muse/assets/audio/soundbite_01_grok_phone_call.wav",
+          "is_unmuted_soundbite": true,
+          "speaker": "Grok Bot Live Phone Agent",
+          "key_points": [
+            "Live Cellular PSTN Audio Connection",
+            "Synthetic Natural Spoken Cadence",
+            "Automated Recorded Line Compliance"
+          ],
+          "type": "unmuted_soundbite"
+        },
+        {
+          "id": "shot_14",
+          "billboard_number": "04",
+          "billboard_title": "REAL-TIME CALL TRANSCRIPT",
+          "billboard_subtitle": "LIVE STREAMING CHAT SYNCHRONIZATION",
+          "spoken_text": "Notice how Grok immediately states it is an artificial intelligence calling on a recorded line, answers questions, and streams the entire live transcript back into your chat in real time.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_10_grok_phone_call_transcript.mp4",
+          "key_points": [
+            "Mandatory AI Identity Disclosure",
+            "Sub-Second Conversational Response",
+            "Live Streaming Bidirectional Transcript"
+          ],
+          "type": "video_broll"
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "title": "META MUSE · DIRECT AUDIO-TO-AUDIO",
+      "shots": [
+        {
+          "id": "shot_15",
+          "billboard_number": "05",
+          "billboard_title": "META MUSE VOICE MODE",
+          "billboard_subtitle": "SUB-180MS DIRECT AUDIO TRANSFORMERS",
+          "spoken_text": "Feature five: Meta Muse voice mode. Instead of the clumsy speech-to-text to language model cascade that takes nearly a second, Muse processes audio end-to-end.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_06_meta_muse_announcement.mp4",
+          "key_points": [
+            "Direct Speech Transformer Weights",
+            "Under 180ms End-To-End Latency",
+            "Elimination Of Triple-Hop Cascade"
+          ],
+          "type": "title_billboard"
+        },
+        {
+          "id": "shot_16",
+          "billboard_number": "05",
+          "billboard_title": "NATURAL CONVERSATIONAL INTERRUPT",
+          "billboard_subtitle": "ZERO-DELAY MID-SYLLABLE BRAKING",
+          "spoken_text": "With latency under one hundred and eighty milliseconds, it feels like an authentic conversation. You can interrupt it mid-sentence, speak with varied emotional inflections, and Meta is rolling it out into Ray-Ban glasses for free.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_07_meta_muse_voice_demo.mp4",
+          "key_points": [
+            "Instant Conversational Interruption",
+            "Tone And Inflection Responsiveness",
+            "Zero Compute Surcharge In Smart Glasses"
+          ],
+          "type": "video_broll"
+        }
+      ]
+    },
+    {
+      "act": 6,
+      "title": "THE VERDICT · DEVELOPER SURVIVAL STACK",
+      "shots": [
+        {
+          "id": "shot_17",
+          "billboard_number": "06",
+          "billboard_title": "THE 2026 SURVIVAL PLAYBOOK",
+          "billboard_subtitle": "NAVIGATING THE FRONTIER COMPUTE CRUNCH",
+          "spoken_text": "Here is the bottom line: frontier labs can no longer afford unlimited consumer inference. When models get more capable, running them twenty-four-seven bankrupts flat-rate subscriptions.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_04_grok_limits_dashboard.mp4",
+          "key_points": [
+            "Flat-Rate Inference Subsidies Ending",
+            "Exploding Multi-Step Reasoning Costs",
+            "The Need For Multi-Agent Diversity"
+          ],
+          "type": "title_billboard"
+        },
+        {
+          "id": "shot_18",
+          "billboard_number": "06",
+          "billboard_title": "THE THREE GOLDEN RULES",
+          "billboard_subtitle": "NEVER DEPEND ON A SINGLE CHATBOT",
+          "spoken_text": "Never tie your core business to a single closed chatbot. Run routine polling on local open-weight models, maintain API fallbacks across providers, and audit your background triggers. Subscribe for the real engineering truth.",
+          "video_file": "grok_bot_limits_vs_meta_muse/assets/footage/clip_05_grok_routines_audit.mp4",
+          "key_points": [
+            "Never Rely On A Single Closed Bot",
+            "Shift Background Cron Jobs To Local Models",
+            "Maintain Multi-Provider API Failovers"
+          ],
+          "type": "decision_matrix"
+        }
+      ]
+    }
+  ]
+}

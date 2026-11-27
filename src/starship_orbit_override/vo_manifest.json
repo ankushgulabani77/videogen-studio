@@ -1,0 +1,164 @@
+[
+  {
+    "id": "vo_block_01_scene_101",
+    "scene_id": "SCENE 101",
+    "text": "Seventeen minutes. That's all SpaceX had. Seventeen minutes before Starship plunged straight into the southern Indian Ocean. No second chances. No telemetry resets. If the ship didn't relight its engines before that seventeen-minute timer hit zero, orbital mechanics would take over. And gravity would drag a multi-billion-dollar rocket into an unrecoverable watery grave.",
+    "audio_file": "vo_block_01_scene_101.mp3",
+    "duration_sec": 24.24,
+    "frames_30fps": 727,
+    "frames_24fps": 582
+  },
+  {
+    "id": "vo_block_02_scene_102",
+    "scene_id": "SCENE 102",
+    "text": "This wasn't supposed to be another high-altitude splashdown test. Flight 14 was the big one. SpaceX\u2019s very first operational orbital flight. The rocket was carrying twenty-six next-generation Starlink V3 satellites. These weren't mass simulators. They were live, functional commercial payloads destined to double the bandwidth of the entire Starlink constellation.",
+    "audio_file": "vo_block_02_scene_102.mp3",
+    "duration_sec": 23.688,
+    "frames_30fps": 711,
+    "frames_24fps": 569
+  },
+  {
+    "id": "vo_block_03_scene_103",
+    "scene_id": "SCENE 103",
+    "text": "Two minutes and forty-two seconds after liftoff, right after hot staging, Engine Six abruptly went dark. It didn't explode. It didn't tear through the thrust puck. Under the violent vibration of stage separation, the engine\u2019s onboard flight computer\u2014 the Raptor System Controller\u2014 experienced a transient power reset. And by hard-coded safety rules, a rebooting controller triggers an immediate cutoff.",
+    "audio_file": "vo_block_03_scene_103.mp3",
+    "duration_sec": 26.52,
+    "frames_30fps": 796,
+    "frames_24fps": 636
+  },
+  {
+    "id": "vo_block_04_scene_104",
+    "scene_id": "SCENE 104",
+    "text": "Before launch, SpaceX had agreed on a rock-solid conservative rule. If anything goes wrong with an engine, you do not go to orbit. Period. You pull the plug. Because an unhealthy ship in orbit is a disaster waiting to happen.",
+    "audio_file": "vo_block_04_scene_104.mp3",
+    "duration_sec": 13.944,
+    "frames_30fps": 418,
+    "frames_24fps": 335
+  },
+  {
+    "id": "vo_block_05_scene_105",
+    "scene_id": "SCENE 105",
+    "text": "Think about what's at stake here. Starship isn't like a traditional Falcon 9 upper stage. Falcon 9 is thin aluminum. It burns to ash on reentry. Starship weighs over one hundred and twenty tons empty. It is wrapped in eighteen thousand ceramic tiles engineered specifically to survive re-entry. If you push an unhealthy Starship into orbit, and its remaining engines fail to deorbit, it doesn't burn up. It becomes a massive, uncontrollable stainless-steel meteor circling the planet for months.",
+    "audio_file": "vo_block_05_scene_105.mp3",
+    "duration_sec": 32.76,
+    "frames_30fps": 983,
+    "frames_24fps": 786
+  },
+  {
+    "id": "vo_block_06_scene_106",
+    "scene_id": "SCENE 106",
+    "text": "So the conservative play was obvious. Follow the written procedure. Keep the ship on its suborbital arc. Let it fall into the water. Ditch twenty-six brand-new satellites, call it a day, and fly again next year. Every traditional aerospace checklist said the mission was over. Except inside Mission Control, one person refused to look at the checklist.",
+    "audio_file": "vo_block_06_scene_106.mp3",
+    "duration_sec": 22.392,
+    "frames_30fps": 672,
+    "frames_24fps": 537
+  },
+  {
+    "id": "vo_block_07_scene_202",
+    "scene_id": "SCENE 202",
+    "text": "Notice how Musk framed that question. He didn't ask: What does the rulebook say? He asked: What is physically stopping us? That is first-principles engineering in real time. Did Engine Six damage its neighbor engines? No. Were the fuel feedlines leaking? No. Were the remaining five Raptors healthy? Absolutely. The rule was designed to prevent a catastrophe. It wasn't a law of physics.",
+    "audio_file": "vo_block_07_scene_202.mp3",
+    "duration_sec": 25.272,
+    "frames_30fps": 758,
+    "frames_24fps": 607
+  },
+  {
+    "id": "vo_block_08_scene_206",
+    "scene_id": "SCENE 206",
+    "text": "Right there, in ten seconds, the entire mission flipped. SpaceX threw out the pre-flight abort rule because the telemetry proved the vehicle was sound. Five Raptor engines had more than enough thrust to push Starship across the orbital threshold. All they needed was to relight the engines in the cold vacuum of space.",
+    "audio_file": "vo_block_08_scene_206.mp3",
+    "duration_sec": 21.0,
+    "frames_30fps": 630,
+    "frames_24fps": 504
+  },
+  {
+    "id": "vo_block_09_scene_301",
+    "scene_id": "SCENE 301",
+    "text": "Igniting a rocket engine on the ground is hard. Lighting one in zero gravity, in the absolute vacuum of space, is a thermodynamic nightmare. Without gravity, propellants float in bubbles away from the turbopump inlets. SpaceX had to fire cold gas reaction thrusters to provide a gentle forward push\u2014 settling thousands of gallons of liquid methane against the tank bottoms milliseconds before the turbines spun up.",
+    "audio_file": "vo_block_09_scene_301.mp3",
+    "duration_sec": 27.24,
+    "frames_30fps": 817,
+    "frames_24fps": 654
+  },
+  {
+    "id": "vo_block_10_scene_302",
+    "scene_id": "SCENE 302",
+    "text": "Raptor is the holy grail of rocket propulsion: the only full-flow staged combustion engine ever flown in human history. Traditional engines, like the Space Shuttle's main engine, use a fuel-rich pre-burner and dump unburned gas out a side pipe. Raptor burns 100% of its propellant twice. Every drop of liquid methane and every drop of liquid oxygen first powers high-pressure turbines before being injected into the main chamber. It squeezes three hundred and fifty bar of chamber pressure\u2014 the highest pressure of any rocket engine on Earth.",
+    "audio_file": "vo_block_10_scene_302.mp3",
+    "duration_sec": 35.736,
+    "frames_30fps": 1072,
+    "frames_24fps": 858
+  },
+  {
+    "id": "vo_block_11_scene_303",
+    "scene_id": "SCENE 303",
+    "text": "Down at McGregor, on Stand Bravo, engineers proved how this engine survives. The gas inside the chamber burns at over three thousand degrees Celsius\u2014 hot enough to vaporize solid steel. Yet on the outside, the chamber jacket is covered in thick white frost. Subcooled liquid methane at minus one hundred and sixty degrees flows through microscopic milled channels in the copper wall before combustion. The propellant acts as a super-chilled thermal shield, freezing the chamber from the outside while a miniature star burns on the inside.",
+    "audio_file": "vo_block_11_scene_303.mp3",
+    "duration_sec": 34.44,
+    "frames_30fps": 1033,
+    "frames_24fps": 827
+  },
+  {
+    "id": "vo_block_12_scene_305",
+    "scene_id": "SCENE 305",
+    "text": "For the first time since the program began, Starship was officially in orbit. The override had worked. The Indian Ocean trap was defeated. Velocity crossed twenty-seven thousand five hundred kilometers per hour. SpaceX had just proven that Starship could reach orbit even with an in-flight engine failure. But in spaceflight, solving one crisis only buys you the ticket to face the next one. Because now, Starship\u2019s clock was ticking against the sun.",
+    "audio_file": "vo_block_12_scene_305.mp3",
+    "duration_sec": 28.368,
+    "frames_30fps": 851,
+    "frames_24fps": 681
+  },
+  {
+    "id": "vo_block_13_scene_401",
+    "scene_id": "SCENE 401",
+    "text": "Nine minutes after insertion, Starship got down to business. The narrow deployment slot opened, and twenty-six Starlink V3 satellites slid out into low Earth orbit. These aren't ordinary satellites. Each V3 panel has ten times the bandwidth of the satellites SpaceX flies on Falcon 9. They carry direct-to-cell phased arrays that connect directly to standard smartphones on the ground.",
+    "audio_file": "vo_block_13_scene_401.mp3",
+    "duration_sec": 25.752,
+    "frames_30fps": 773,
+    "frames_24fps": 618
+  },
+  {
+    "id": "vo_block_14_scene_403",
+    "scene_id": "SCENE 403",
+    "text": "Just twelve Starship launches a year matches SpaceX\u2019s absolute best historical year of satellite deployment. It turns Starship from an experimental rocket into an industrial freight train. Every flight from here on out generates real revenue. Except as the satellites drifted into formation, a deadly thermodynamic problem was brewing inside Starship's fuel tanks.",
+    "audio_file": "vo_block_14_scene_403.mp3",
+    "duration_sec": 23.208,
+    "frames_30fps": 696,
+    "frames_24fps": 557
+  },
+  {
+    "id": "vo_block_15_scene_405",
+    "scene_id": "SCENE 405",
+    "text": "SpaceX had originally planned a nine-hour, multi-orbit mission targeting a splashdown off the coast of Chile. They wanted to test long-duration orbital coasting. But in space, thermal physics is brutal. One side of Starship was baking in unfiltered sunlight at plus one hundred degrees. The other side was radiating heat into deep space at minus one hundred and fifty. Inside the stainless-steel tanks, the liquid methane and liquid oxygen were warming up. As they warm, they boil into gas. And rocket turbopumps cannot drink gas. If bubbles enter the turbopumps during relight, the turbines overspeed and tear themselves to pieces.",
+    "audio_file": "vo_block_15_scene_405.mp3",
+    "duration_sec": 42.0,
+    "frames_30fps": 1260,
+    "frames_24fps": 1008
+  },
+  {
+    "id": "vo_block_16_scene_503",
+    "scene_id": "SCENE 503",
+    "text": "As Starship hit the upper atmosphere at Mach twenty-five, the plasma torch reached eighteen hundred degrees. Remember those two tiles SpaceX flew to Australia on Flight 40, ripped off, and glued onto Flight 41? They survived. The belly held. The forward flaps sliced through peak dynamic pressure without burning through the hinge seals. For the first time, an orbital Starship survived entry in fully controllable flying condition.",
+    "audio_file": "vo_block_16_scene_503.mp3",
+    "duration_sec": 28.44,
+    "frames_30fps": 853,
+    "frames_24fps": 683
+  },
+  {
+    "id": "vo_block_17_scene_601",
+    "scene_id": "SCENE 601",
+    "text": "Every major aerospace milestone comes down to a handful of unique decision points. When an engine died at T-plus two minutes, the standard, conservative thing to do was drop Starship in the Indian Ocean. Write a post-flight failure report. And spend twelve months in safety reviews. Instead, SpaceX looked at the raw physics. They trusted their telemetry. And in seventeen minutes, they turned an imminent mission abort into humanity\u2019s first fully operational Starship flight.",
+    "audio_file": "vo_block_17_scene_601.mp3",
+    "duration_sec": 30.528,
+    "frames_30fps": 916,
+    "frames_24fps": 733
+  },
+  {
+    "id": "vo_block_18_scene_602",
+    "scene_id": "SCENE 602",
+    "text": "The satellites are in orbit. The heat shield proved it can survive. And on Flight 15, SpaceX isn\u2019t aiming for the ocean anymore. They\u2019re bringing the ship straight back to the launch tower arms. That\u2019s the Dreams Untold verdict. Hit subscribe to follow the next orbital test. I\u2019ll see you at the launchpad.",
+    "audio_file": "vo_block_18_scene_602.mp3",
+    "duration_sec": 18.264,
+    "frames_30fps": 548,
+    "frames_24fps": 438
+  }
+]

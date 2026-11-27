@@ -1,0 +1,297 @@
+[
+  {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.3
+  },
+  {
+    "word": "as",
+    "start": 0.3,
+    "end": 0.62
+  },
+  {
+    "word": "for",
+    "start": 0.62,
+    "end": 0.8
+  },
+  {
+    "word": "the",
+    "start": 0.8,
+    "end": 0.92
+  },
+  {
+    "word": "allegations",
+    "start": 0.92,
+    "end": 1.46
+  },
+  {
+    "word": "of",
+    "start": 1.46,
+    "end": 1.72
+  },
+  {
+    "word": "chips",
+    "start": 1.72,
+    "end": 2.0
+  },
+  {
+    "word": "smuggling,",
+    "start": 2.0,
+    "end": 2.52
+  },
+  {
+    "word": "Nvidia",
+    "start": 3.12,
+    "end": 3.3
+  },
+  {
+    "word": "chips",
+    "start": 3.3,
+    "end": 3.8
+  },
+  {
+    "word": "aren't",
+    "start": 3.8,
+    "end": 4.32
+  },
+  {
+    "word": "high",
+    "start": 4.32,
+    "end": 4.48
+  },
+  {
+    "word": "phones",
+    "start": 4.48,
+    "end": 4.82
+  },
+  {
+    "word": "you",
+    "start": 4.82,
+    "end": 4.98
+  },
+  {
+    "word": "can",
+    "start": 4.98,
+    "end": 5.06
+  },
+  {
+    "word": "smuggle",
+    "start": 5.06,
+    "end": 5.48
+  },
+  {
+    "word": "in",
+    "start": 5.48,
+    "end": 5.62
+  },
+  {
+    "word": "a",
+    "start": 5.62,
+    "end": 5.66
+  },
+  {
+    "word": "backpack.",
+    "start": 5.66,
+    "end": 6.06
+  },
+  {
+    "word": "A",
+    "start": 6.7,
+    "end": 6.78
+  },
+  {
+    "word": "modern",
+    "start": 6.78,
+    "end": 7.02
+  },
+  {
+    "word": "blackwell",
+    "start": 7.02,
+    "end": 7.58
+  },
+  {
+    "word": "rack",
+    "start": 7.58,
+    "end": 7.84
+  },
+  {
+    "word": "weighs",
+    "start": 7.84,
+    "end": 8.22
+  },
+  {
+    "word": "3",
+    "start": 8.22,
+    "end": 8.94
+  },
+  {
+    "word": ",000",
+    "start": 8.94,
+    "end": 9.4
+  },
+  {
+    "word": "pounds,",
+    "start": 9.4,
+    "end": 9.72
+  },
+  {
+    "word": "burns",
+    "start": 10.36,
+    "end": 10.52
+  },
+  {
+    "word": "120",
+    "start": 10.52,
+    "end": 11.2
+  },
+  {
+    "word": "kilowatts",
+    "start": 11.2,
+    "end": 12.02
+  },
+  {
+    "word": "of",
+    "start": 12.02,
+    "end": 12.12
+  },
+  {
+    "word": "power,",
+    "start": 12.12,
+    "end": 12.5
+  },
+  {
+    "word": "and",
+    "start": 12.88,
+    "end": 13.08
+  },
+  {
+    "word": "requires",
+    "start": 13.08,
+    "end": 13.4
+  },
+  {
+    "word": "custom",
+    "start": 13.4,
+    "end": 13.9
+  },
+  {
+    "word": "liquid",
+    "start": 13.9,
+    "end": 14.26
+  },
+  {
+    "word": "cooling",
+    "start": 14.26,
+    "end": 14.76
+  },
+  {
+    "word": "infrastructure.",
+    "start": 14.76,
+    "end": 15.32
+  },
+  {
+    "word": "The",
+    "start": 15.92,
+    "end": 16.12
+  },
+  {
+    "word": "entire",
+    "start": 16.12,
+    "end": 16.6
+  },
+  {
+    "word": "spy",
+    "start": 16.6,
+    "end": 16.88
+  },
+  {
+    "word": "story",
+    "start": 16.88,
+    "end": 17.4
+  },
+  {
+    "word": "was",
+    "start": 17.4,
+    "end": 17.84
+  },
+  {
+    "word": "a",
+    "start": 17.84,
+    "end": 17.94
+  },
+  {
+    "word": "calculated",
+    "start": 17.94,
+    "end": 18.5
+  },
+  {
+    "word": "smear",
+    "start": 18.5,
+    "end": 18.98
+  },
+  {
+    "word": "design",
+    "start": 18.98,
+    "end": 19.38
+  },
+  {
+    "word": "to",
+    "start": 19.38,
+    "end": 19.72
+  },
+  {
+    "word": "weaken",
+    "start": 19.72,
+    "end": 20.0
+  },
+  {
+    "word": "Jensen's",
+    "start": 20.0,
+    "end": 20.62
+  },
+  {
+    "word": "moral",
+    "start": 20.62,
+    "end": 20.84
+  },
+  {
+    "word": "authority",
+    "start": 20.84,
+    "end": 21.38
+  },
+  {
+    "word": "because",
+    "start": 21.38,
+    "end": 22.06
+  },
+  {
+    "word": "they",
+    "start": 22.06,
+    "end": 22.24
+  },
+  {
+    "word": "couldn't",
+    "start": 22.24,
+    "end": 22.6
+  },
+  {
+    "word": "beat",
+    "start": 22.6,
+    "end": 22.76
+  },
+  {
+    "word": "him",
+    "start": 22.76,
+    "end": 23.06
+  },
+  {
+    "word": "on",
+    "start": 23.06,
+    "end": 23.42
+  },
+  {
+    "word": "engineering.",
+    "start": 23.42,
+    "end": 23.88
+  }
+]

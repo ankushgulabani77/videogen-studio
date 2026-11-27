@@ -1,0 +1,48 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "types": ["@react-three/fiber"]
+  },
+  "include": [
+    "src/openai_agent_breach/**/*",
+    "src/robotics_war/**/*",
+    "src/ai_tax/**/*",
+    "src/ai_bubble/**/*",
+    "src/meta_ai/**/*",
+    "src/blackrock_ai/**/*",
+    "src/starship_orbit_override/**/*",
+    "src/nvidia_rise/**/*",
+    "src/Root.tsx",
+    "src/index.ts"
+  ],
+  "exclude": [
+    "src/animations",
+    "src/animations/**/*",
+    "src/scenes",
+    "src/scenes/**/*",
+    "src/project.ts",
+    "src/ShowcaseStudioMaster.tsx"
+  ]
+}

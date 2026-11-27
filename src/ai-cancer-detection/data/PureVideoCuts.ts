@@ -1,0 +1,70 @@
+// PureVideoCuts.ts — AUDIO-SYNCED
+// startFrame and durationInFrames are derived from actual voiceover timing
+// so video cuts change exactly when the narrator transitions to the next line
+
+export interface VideoCutItem {
+  id: number;
+  startFrame: number;
+  durationInFrames: number;
+  filename: string;
+  startFrom: number;
+  scriptSection: string;
+}
+
+export const VIDEO_CUTS: VideoCutItem[] = [
+  { id: 1, startFrame: 0, durationInFrames: 72, filename: "footage_vault/repo_nasa_apollo_11.mp4", startFrom: 0, scriptSection: "We put a man on the moon in 1969." },
+  { id: 2, startFrame: 79, durationInFrames: 49, filename: "footage_vault/dir_atomic_energy.mp4", startFrom: 0, scriptSection: "We split the atom in 1945." },
+  { id: 3, startFrame: 134, durationInFrames: 187, filename: "footage_vault/dir_microchip_macro.mp4", startFrom: 0, scriptSection: "Right now, the phone in your pocket has more computing power than the entire NASA space program that sent astronauts to the moon." },
+  { id: 4, startFrame: 327, durationInFrames: 211, filename: "footage_vault/dir_cells_multiplying.mp4", startFrom: 0, scriptSection: "And yet — for over a hundred years — a disease made of your own cells, multiplying out of control, has beaten us. Every. Single. Time." },
+  { id: 5, startFrame: 544, durationInFrames: 30, filename: "footage_vault/real_002_nci_mri.mp4", startFrom: 0, scriptSection: "Until maybe now." },
+  { id: 6, startFrame: 575, durationInFrames: 178, filename: "footage_vault/repo_alphafold_protein.mp4", startFrom: 0, scriptSection: "Because in 2024, a Nobel Prize was handed out for a discovery that might be the biggest medical breakthrough of our lifetime." },
+  { id: 7, startFrame: 760, durationInFrames: 105, filename: "footage_vault/real_023_research_lab.mp4", startFrom: 0, scriptSection: "And most people outside of science have no idea what it actually means." },
+  { id: 8, startFrame: 872, durationInFrames: 170, filename: "footage_vault/dir_chemical_reaction.mp4", startFrom: 0, scriptSection: "Here's the problem nobody tells you about cancer drugs. Bleach kills tumors too. The challenge is killing cancer without killing you." },
+  { id: 9, startFrame: 1049, durationInFrames: 210, filename: "footage_vault/dir_protein_3d_mesh.mp4", startFrom: 0, scriptSection: "To design a targeted drug, you need the exact 3D shape of the target protein. In biology, shape is everything — like a lock and key." },
+  { id: 10, startFrame: 1266, durationInFrames: 211, filename: "footage_vault/proof_screens/proof_drug_cost_lancet_1785587303610.jpg", startFrom: 0, scriptSection: "Attack the wrong target and it is a 2.3 billion dollar mistake. Every cancer drug took 12.5 years and 2.31 billion dollars to reach a hospital." },
+  { id: 11, startFrame: 1483, durationInFrames: 195, filename: "footage_vault/real_021_dna.mp4", startFrom: 0, scriptSection: "Here is the wall: the average protein folds into 10 to the 300th power possible shapes — more than atoms in the observable universe." },
+  { id: 12, startFrame: 1684, durationInFrames: 130, filename: "footage_vault/proof_screens/proof_wwpdb_170k_proteins_1785587492066.jpg", startFrom: 0, scriptSection: "For 50 years this was called unsolvable. Fifty years of human effort mapped only 170,000 proteins." },
+  { id: 13, startFrame: 1820, durationInFrames: 179, filename: "footage_vault/real_028_pathology.mp4", startFrom: 0, scriptSection: "Determining one single protein structure had to be done by hand — X-ray crystallography, cryo-EM — taking months of exhausting lab work." },
+  { id: 14, startFrame: 2005, durationInFrames: 65, filename: "footage_vault/dir_pharma_production_line.mp4", startFrom: 0, scriptSection: "We fought cancer blindfolded for half a century." },
+  { id: 15, startFrame: 2077, durationInFrames: 105, filename: "footage_vault/dir_ai_brain_glowing.mp4", startFrom: 0, scriptSection: "Then Google DeepMind did something insane. They pointed an AI at organic biology." },
+  { id: 16, startFrame: 2189, durationInFrames: 194, filename: "footage_vault/repo_alphafold_protein.mp4", startFrom: 60, scriptSection: "They called it AlphaFold. AlphaFold did not solve one protein. It mapped 214 million structures — nearly every protein known to science — overnight." },
+  { id: 17, startFrame: 2390, durationInFrames: 137, filename: "footage_vault/proof_screens/proof_alphafold_nature_1785587324207.jpg", startFrom: 0, scriptSection: "Fifty years of scientific labor completed in days by a machine that never touched a test tube." },
+  { id: 18, startFrame: 2534, durationInFrames: 194, filename: "footage_vault/proof_screens/proof_nobel_2024_chemistry_1785587396598.jpg", startFrom: 0, scriptSection: "That is why Hassabis and Jumper won the 2024 Nobel Prize in Chemistry — not for discovering a drug, but for giving humanity sight." },
+  { id: 19, startFrame: 2735, durationInFrames: 89, filename: "footage_vault/repo_isomorphic_drug_design.mp4", startFrom: 0, scriptSection: "Isomorphic Labs took AlphaFold and did what Big Pharma called impossible." },
+  { id: 20, startFrame: 2831, durationInFrames: 178, filename: "footage_vault/proof_screens/proof_isomorphic_21days_1785587434347.jpg", startFrom: 0, scriptSection: "In mid-2026 they put an AI-designed cancer drug into human trials. The design phase shrank from 3 years to just 21 days." },
+  { id: 21, startFrame: 3015, durationInFrames: 138, filename: "footage_vault/real_029_medical_conference.mp4", startFrom: 0, scriptSection: "Real clinical patients in active Phase I oncology studies — a 98 percent compression of the timeline." },
+  { id: 22, startFrame: 3160, durationInFrames: 154, filename: "footage_vault/dir_server_room_blue.mp4", startFrom: 0, scriptSection: "Here is a question nobody asks. AI is trained mostly on Western hospital data. Does it work on everyone?" },
+  { id: 23, startFrame: 3320, durationInFrames: 187, filename: "footage_vault/proof_screens/proof_ai_bias_who_report_1785587531717.jpg", startFrom: 0, scriptSection: "Short answer: No. AI trained on Caucasian medical records silently misdiagnoses genetics in South Asia — 88 percent of training data is Western." },
+  { id: 24, startFrame: 3513, durationInFrames: 170, filename: "footage_vault/repo_tata_oncology_facility.mp4", startFrom: 0, scriptSection: "In Mumbai, the Tata Memorial Centre and IIT Bombay built a sovereign Bio-Imaging Bank with 65,000 real Indian cancer patient scans." },
+  { id: 25, startFrame: 3690, durationInFrames: 162, filename: "footage_vault/proof_screens/proof_tata_memorial_india_1785587453291.jpg", startFrom: 0, scriptSection: "The AI model built for indigenous Indian genetics achieved 94.1 percent diagnostic sensitivity — a breakthrough for South Asian oncology." },
+  { id: 26, startFrame: 3858, durationInFrames: 146, filename: "footage_vault/repo_mobile_radiography.mp4", startFrom: 0, scriptSection: "And it didn't stay in a hospital lab. Mobile radiography vans rolled into rural Uttar Pradesh and Bihar." },
+  { id: 27, startFrame: 4011, durationInFrames: 138, filename: "footage_vault/real_001_nci_spiral_ct.mp4", startFrom: 0, scriptSection: "Over 500,000 rural citizens screened — cancer diagnosis rendered in under 45 seconds with no internet required." },
+  { id: 28, startFrame: 4155, durationInFrames: 130, filename: "footage_vault/real_003_nci_detection.mp4", startFrom: 0, scriptSection: "The real miracle isn't the technology. It is about time. In cancer, time is the war." },
+  { id: 29, startFrame: 4291, durationInFrames: 122, filename: "footage_vault/real_020_mri_sequence.mp4", startFrom: 0, scriptSection: "Normally doctors find cancer when the tumor is visible on an MRI or CT scan." },
+  { id: 30, startFrame: 4420, durationInFrames: 137, filename: "footage_vault/proof_screens/proof_pancreatic_survival_acs_1785587413233.jpg", startFrom: 0, scriptSection: "By then, pancreatic cancer survival drops to just 3.2 percent. You found out too late to win." },
+  { id: 31, startFrame: 4564, durationInFrames: 162, filename: "footage_vault/repo_blood_tube_lab.mp4", startFrom: 0, scriptSection: "But in 2026 a new method is taking over: Liquid Biopsy. One routine tube of blood — just 10 milliliters." },
+  { id: 32, startFrame: 4732, durationInFrames: 171, filename: "footage_vault/repo_liquid_biopsy_lab.mp4", startFrom: 0, scriptSection: "AI algorithms scan for circulating tumor DNA fragments shed into the bloodstream up to 36 months before a scan sees anything." },
+  { id: 33, startFrame: 4909, durationInFrames: 122, filename: "footage_vault/proof_screens/proof_liquid_biopsy_nejm_1785587342144.jpg", startFrom: 0, scriptSection: "36 months of early warning time. This is where the numbers stop being abstract statistics." },
+  { id: 34, startFrame: 5037, durationInFrames: 243, filename: "footage_vault/proof_screens/proof_survival_jama_colorectal_1785587510792.jpg", startFrom: 0, scriptSection: "Lung cancer survival leaps from 7 percent to 61.2 percent. Colorectal cancer jumps from 14 percent to over 91 percent. That is the difference between a funeral and a birthday." },
+  { id: 35, startFrame: 5287, durationInFrames: 89, filename: "footage_vault/dir_centrifuge_spinning.mp4", startFrom: 0, scriptSection: "Clinical validation is now active across 14 major health systems worldwide." },
+  { id: 36, startFrame: 5383, durationInFrames: 89, filename: "footage_vault/dir_finance_stock_charts.mp4", startFrom: 0, scriptSection: "Follow the money. Capital tells you where the future actually is." },
+  { id: 37, startFrame: 5478, durationInFrames: 106, filename: "footage_vault/repo_nvidia_supercomputer.mp4", startFrom: 0, scriptSection: "Nvidia. Microsoft. Google. Why are the world's largest chip makers obsessed with biology?" },
+  { id: 38, startFrame: 5590, durationInFrames: 211, filename: "footage_vault/proof_screens/proof_52billion_investment_1785587473613.jpg", startFrom: 0, scriptSection: "Because AI collapsed drug discovery cost from 2.3 billion to under 450 million dollars. Between 2020 and 2026, global oncology AI investment hit 52.4 billion dollars." },
+  { id: 39, startFrame: 5807, durationInFrames: 211, filename: "footage_vault/proof_screens/proof_fda_ai_approvals_1785587362118.jpg", startFrom: 0, scriptSection: "FDA-approved AI clinical tools jumped from 45 to over 910. This is not a research trend — it is the biggest infrastructure shift in healthcare history." },
+  { id: 40, startFrame: 6025, durationInFrames: 81, filename: "footage_vault/dir_advanced_oncology_center.mp4", startFrom: 0, scriptSection: "Silicon Valley capital is now flowing directly into hospital walls." },
+  { id: 41, startFrame: 6112, durationInFrames: 73, filename: "footage_vault/dir_molecular_docking.mp4", startFrom: 0, scriptSection: "The machine never sleeps, never rests, never stops designing." },
+  { id: 42, startFrame: 6192, durationInFrames: 146, filename: "footage_vault/dir_laboratory_pipette_robot.mp4", startFrom: 0, scriptSection: "But this is where the story stops being a pure triumph. Oncologists whisper about The Generative AI Wall." },
+  { id: 43, startFrame: 6344, durationInFrames: 203, filename: "footage_vault/dir_robotic_arm_factory.mp4", startFrom: 0, scriptSection: "Supercomputers are designing candidate molecules faster than physical chemistry labs can synthesize them. The bottleneck is no longer human intelligence — it is physical matter." },
+  { id: 44, startFrame: 6553, durationInFrames: 162, filename: "footage_vault/repo_da_vinci_robot.mp4", startFrom: 0, scriptSection: "And a darker question lurks underneath. Da Vinci robotic surgical systems are taking automated precision cuts in real operating theaters." },
+  { id: 45, startFrame: 6722, durationInFrames: 121, filename: "footage_vault/dir_surgeons_operation.mp4", startFrom: 0, scriptSection: "When an AI algorithm misreads biopsy tissue or a robotic knife miscalculates a surgical margin." },
+  { id: 46, startFrame: 6850, durationInFrames: 203, filename: "footage_vault/repo_robotic_surgery.mp4", startFrom: 0, scriptSection: "Who is liable in a court of law? The software developer? The data scientist? Or the surgeon standing in the room who trusted the machine?" },
+  { id: 47, startFrame: 7059, durationInFrames: 89, filename: "footage_vault/dir_law_gavel_symbol.mp4", startFrom: 0, scriptSection: "Nobody has an answer. Technology has sprinted past human legal governance." },
+  { id: 48, startFrame: 7155, durationInFrames: 73, filename: "footage_vault/dir_medical_records_digital.mp4", startFrom: 0, scriptSection: "The law is still catching up to the machine." },
+  { id: 49, startFrame: 7234, durationInFrames: 49, filename: "footage_vault/real_008_nci_cancer_cells.mp4", startFrom: 0, scriptSection: "Will artificial intelligence finally cure cancer?" },
+  { id: 50, startFrame: 7290, durationInFrames: 178, filename: "footage_vault/real_003_nci_detection.mp4", startFrom: 0, scriptSection: "It is already saving lives it could not reach five years ago — finding tumors 3 years before any radiologist spots them." },
+  { id: 51, startFrame: 7474, durationInFrames: 138, filename: "footage_vault/repo_alphafold_protein.mp4", startFrom: 90, scriptSection: "Designing targeted therapies in 21 days instead of 3 years — the sharpest biological weapon ever forged." },
+  { id: 52, startFrame: 7619, durationInFrames: 105, filename: "footage_vault/real_004_nci_treatment.mp4", startFrom: 0, scriptSection: "We are still figuring out who is legally allowed to pull the trigger." },
+  { id: 53, startFrame: 7731, durationInFrames: 97, filename: "footage_vault/dir_cells_multiplying.mp4", startFrom: 90, scriptSection: "For the first time in a century, the medical blindfold is off." },
+  { id: 54, startFrame: 7834, durationInFrames: 98, filename: "footage_vault/dir_global_network_globe.mp4", startFrom: 0, scriptSection: "The question now is what humanity does with our eyes wide open." },
+  { id: 55, startFrame: 7938, durationInFrames: 57, filename: "footage_vault/repo_robotic_surgery.mp4", startFrom: 45, scriptSection: "Subscribe. Next week: Robot surgeons on trial." },
+];

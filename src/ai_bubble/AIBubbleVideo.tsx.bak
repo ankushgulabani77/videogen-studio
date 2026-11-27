@@ -1,0 +1,2022 @@
+import React from 'react';
+import {
+  AbsoluteFill,
+  Audio,
+  Sequence,
+  OffthreadVideo,
+  Img,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+  spring,
+  interpolate,
+} from 'remotion';
+
+import { TheDepreciationClock } from './components/TheDepreciationClock';
+import { NuclearGridCard } from './components/NuclearGridCard';
+import { FinalEvidenceRecord } from './components/FinalEvidenceRecord';
+import { LowerThird } from './components/LowerThird';
+import { SourceCredit } from './components/SourceCredit';
+import { KineticCaption } from './components/KineticCaption';
+import { NvidiaStockChart } from './components/NvidiaStockChart';
+import { AnthropicCloudLoop } from './components/AnthropicCloudLoop';
+
+// ─── DESIGN TOKENS ─────────────────────────────────────────────────────────────
+const CORAL = '#FF6B4A';
+const NAVY = '#060C1A';
+const WHITE = '#FFFFFF';
+
+// ─── AUDIO FRAME MAP (from audio_manifest.json) ────────────────────────────────
+const FRAMES = {
+  COLD_OPEN_START: 0,
+  COLD_OPEN_END: 420,
+  HIGH_OPEN_START: 420,
+  HIGH_OPEN_END: 3013,
+  ACT1_START: 3013,
+  ACT1_END: 8139,
+  ACT2_START: 8139,
+  ACT2_END: 12027,
+  ACT3_START: 12027,
+  ACT3_END: 14647,
+  ACT4_START: 14647,
+  ACT4_END: 18400,
+  ACT5_START: 18400,
+  ACT5_END: 20445,
+  ACT6_START: 20445,
+  ACT6_END: 22573,
+  END_START: 22573,
+  END_END: 22893,
+  TOTAL: 22893,
+} as const;
+
+// ─── HELPER: Liquid Glass card style ───────────────────────────────────────────
+const glassCard = (extra?: React.CSSProperties): React.CSSProperties => ({
+  backgroundColor: 'rgba(255,255,255,0.22)',
+  backdropFilter: 'blur(30px) saturate(190%)',
+  WebkitBackdropFilter: 'blur(30px) saturate(190%)',
+  border: '1.5px solid rgba(255,255,255,0.55)',
+  borderLeft: `6px solid ${CORAL}`,
+  borderRadius: 20,
+  boxShadow: 'none',
+  color: WHITE,
+  ...extra,
+});
+
+// ─── HELPER: Bottom dock card (Always above bottom 160px safe zone) ─────────────
+const bottomCard = (extra?: React.CSSProperties): React.CSSProperties => ({
+  ...glassCard(),
+  position: 'absolute',
+  bottom: 200,
+  left: 80,
+  right: 80,
+  maxWidth: 860,
+  marginLeft: 'auto',
+  marginRight: 'auto',
+  padding: '22px 34px',
+  ...extra,
+});
+
+// ─── HELPER: Text styles ───────────────────────────────────────────────────────
+const headText = (size = 28): React.CSSProperties => ({
+  color: WHITE,
+  fontSize: size,
+  fontWeight: 900,
+  letterSpacing: '0.04em',
+  textShadow: '0 2px 14px rgba(0,0,0,0.9)',
+  margin: 0,
+  lineHeight: 1.25,
+});
+
+const subText = (size = 16): React.CSSProperties => ({
+  color: 'rgba(255,255,255,0.92)',
+  fontSize: size,
+  fontWeight: 500,
+  textShadow: '0 2px 10px rgba(0,0,0,0.95)',
+  margin: '6px 0 0 0',
+});
+
+const sourcePill = (): React.CSSProperties => ({
+  display: 'inline-flex',
+  alignItems: 'center',
+  gap: 6,
+  backgroundColor: 'rgba(255,255,255,0.15)',
+  borderRadius: 6,
+  padding: '4px 12px',
+  fontSize: 11,
+  color: 'rgba(255,255,255,0.85)',
+  marginTop: 10,
+  fontWeight: 600,
+});
+
+const DotSvg: React.FC = () => (
+  <svg width="6" height="6" viewBox="0 0 6 6">
+    <circle cx="3" cy="3" r="3" fill={CORAL} />
+  </svg>
+);
+
+// ─── HELPER: Animated spring-in wrapper ────────────────────────────────────────
+interface SpringInProps {
+  from: number;
+  children: React.ReactNode;
+  style?: React.CSSProperties;
+}
+const SpringIn: React.FC<SpringInProps> = ({ from, children, style }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const progress = spring({ frame: frame - from, fps, config: { damping: 14, stiffness: 180 } });
+  const opacity = interpolate(frame, [from, from + 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const translateY = interpolate(progress, [0, 1], [40, 0]);
+  return (
+    <div style={{
+      position: 'absolute',
+      top: 0,
+      left: 0,
+      width: '100%',
+      height: '100%',
+      pointerEvents: 'none',
+      transform: `translateY(${translateY}px)`,
+      opacity,
+      ...style,
+    }}>
+      {children}
+    </div>
+  );
+};
+
+// ─── HELPER: Exhibit badge (displayed during unmuted moments) ──────────────────
+interface ExhibitBadgeProps {
+  subject: string;
+  source: string;
+  enterFrame?: number;
+  quote?: string;
+  align?: 'left' | 'right' | 'center';
+}
+const ExhibitBadge: React.FC<ExhibitBadgeProps> = ({ subject, source, enterFrame = 0, quote, align = 'right' }) => {
+  const frame = useCurrentFrame();
+  const opacity = interpolate(frame, [enterFrame, enterFrame + 10], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+
+  const positionStyle: React.CSSProperties =
+    align === 'left'
+      ? { top: 48, left: 60 }
+      : align === 'center'
+      ? { top: 48, left: '50%', transform: 'translateX(-50%)' }
+      : { top: 48, right: 60 };
+
+  return (
+    <div style={{
+      position: 'absolute',
+      ...positionStyle,
+      opacity,
+      zIndex: 35,
+      ...glassCard({ borderLeft: `6px solid ${CORAL}`, borderRadius: 20, padding: '22px 30px', maxWidth: 580 }),
+    }}>
+      <div style={{
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 8,
+        backgroundColor: CORAL,
+        borderRadius: 8,
+        padding: '6px 16px',
+        marginBottom: 12,
+        boxShadow: '0 4px 14px rgba(255,107,74,0.45)',
+      }}>
+        <div style={{
+          width: 9,
+          height: 9,
+          borderRadius: '50%',
+          backgroundColor: WHITE,
+        }} />
+        <span style={{
+          fontSize: 14,
+          fontWeight: 900,
+          color: WHITE,
+          letterSpacing: '0.12em',
+          textShadow: '0 1px 4px rgba(0,0,0,0.5)',
+        }}>
+          AUTHENTIC RECORDING · UNMUTED SPEECH
+        </span>
+      </div>
+      <div style={{
+        fontSize: 28,
+        fontWeight: 900,
+        color: WHITE,
+        lineHeight: 1.25,
+        letterSpacing: '-0.01em',
+        textShadow: '0 2px 12px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.9)'
+      }}>
+        {subject}
+      </div>
+      <div style={{
+        fontSize: 18,
+        fontWeight: 600,
+        color: 'rgba(255,255,255,0.95)',
+        marginTop: 6,
+        textShadow: '0 2px 10px rgba(0,0,0,0.95), 0 1px 3px rgba(0,0,0,0.9)'
+      }}>
+        {source}
+      </div>
+      {quote && (
+        <div style={{
+          marginTop: 14, paddingTop: 12, borderTop: '1px solid rgba(255,255,255,0.35)',
+          fontSize: 20, fontWeight: 600, color: WHITE, fontStyle: 'italic', lineHeight: 1.4,
+          textShadow: '0 2px 10px rgba(0,0,0,0.95)'
+        }}>
+          &ldquo;{quote}&rdquo;
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ─── HELPER: Documentary Animation Label Pill ────────────────────────────────
+interface AnimPillProps {
+  tag: string;
+  tagBg: string;
+  tagColor?: string;
+  title: string;
+  subtitle?: string;
+  enterFrame?: number;
+}
+const AnimPill: React.FC<AnimPillProps> = ({ tag, tagBg, tagColor = '#FFFFFF', title, subtitle, enterFrame = 0 }) => {
+  const frame = useCurrentFrame();
+  const opacity = interpolate(frame, [enterFrame, enterFrame + 10], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 50,
+        left: 80,
+        opacity,
+        backgroundColor: 'rgba(6, 12, 26, 0.88)',
+        backdropFilter: 'blur(24px)',
+        WebkitBackdropFilter: 'blur(24px)',
+        border: '1.5px solid rgba(255, 255, 255, 0.22)',
+        borderLeft: `5px solid ${tagBg}`,
+        borderRadius: 12,
+        padding: '12px 22px',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 4,
+        boxShadow: '0 8px 32px rgba(0,0,0,0.40)',
+        zIndex: 40,
+        maxWidth: 640,
+      }}
+    >
+      <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        <span
+          style={{
+            backgroundColor: tagBg,
+            color: tagColor,
+            fontSize: 10,
+            fontWeight: 900,
+            padding: '2px 8px',
+            borderRadius: 4,
+            letterSpacing: '0.08em',
+          }}
+        >
+          {tag}
+        </span>
+        <span
+          style={{
+            color: '#FFFFFF',
+            fontSize: 15,
+            fontWeight: 800,
+            letterSpacing: '0.02em',
+            textShadow: '0 1px 6px rgba(0,0,0,0.8)',
+          }}
+        >
+          {title}
+        </span>
+      </div>
+      {subtitle && (
+        <div style={{ color: 'rgba(255,255,255,0.75)', fontSize: 12, fontWeight: 500, paddingLeft: 2 }}>
+          {subtitle}
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ─── VIDEO HELPER: shows footage with smooth framing ───────────────────────────
+interface FootageProps {
+  src: string;
+  volume?: number;
+  startFrom?: number;
+  dim?: number;
+}
+const Footage: React.FC<FootageProps> = ({ src, volume = 0, startFrom = 0, dim = 0.40 }) => (
+  <AbsoluteFill>
+    <OffthreadVideo
+      src={staticFile(src)}
+      volume={volume}
+      startFrom={startFrom}
+      style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+    />
+    {dim > 0 && <AbsoluteFill style={{ backgroundColor: `rgba(6,12,26,${dim})` }} />}
+  </AbsoluteFill>
+);
+
+// ─── ARCHIVAL STILL HELPER: Slow Ken Burns push ────────────────────────────────
+interface ArchivalCropProps {
+  src: string;
+  durationInFrames: number;
+}
+const ArchivalCrop: React.FC<ArchivalCropProps> = ({ src, durationInFrames }) => {
+  const frame = useCurrentFrame();
+  const scale = interpolate(frame, [0, durationInFrames], [1.0, 1.04], { extrapolateRight: 'clamp' });
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#060C1A', overflow: 'hidden' }}>
+      <div style={{
+        position: 'absolute',
+        inset: -15,
+        transform: `scale(${scale})`,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+      }}>
+        <Img
+          src={staticFile(src)}
+          style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+        />
+      </div>
+      <div style={{
+        position: 'absolute',
+        inset: 0,
+        background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(6, 12, 26, 0.45) 100%)',
+        pointerEvents: 'none',
+      }} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── SFX HELPER: Sub-boom impact ───────────────────────────────────────────────
+interface SubBoomProps {
+  atFrame: number;
+}
+const SubBoom: React.FC<SubBoomProps> = ({ atFrame }) => {
+  const frame = useCurrentFrame();
+  if (frame < atFrame || frame > atFrame + 90) return null;
+  return (
+    <Sequence from={atFrame} durationInFrames={90}>
+      <Audio src={staticFile('ai_bubble/audio/cinematic_sub_boom.wav')} volume={0.42} />
+    </Sequence>
+  );
+};
+
+// ─── COLD OPEN CUTS (14 cuts x 15 frames = 210 frames, from 180 to 390) ──────
+const COLD_OPEN_CUTS = [
+  { src: staticFile('ai_bubble/images/cold_open/cut01_nvidia_voyager_night.jpg'), tag: 'NVIDIA VOYAGER HQ', title: 'Santa Clara Silicon Epicenter' },
+  { src: staticFile('ai_bubble/images/cold_open/cut02_goldman_sachs_tower_aerial.jpg'), tag: 'GOLDMAN SACHS', title: 'The $1 Trillion Return Question' },
+  { src: staticFile('ai_bubble/images/cold_open/cut03_h100_silicon_bare_board.jpg'), tag: 'NVIDIA H100', title: '$40,000 Per Silicon Chip' },
+  { src: staticFile('ai_bubble/images/cold_open/cut04_tmi_cooling_towers_river.jpg'), tag: 'THREE MILE ISLAND', title: '20-Year Nuclear Power Restart' },
+  { src: staticFile('ai_bubble/images/cold_open/cut05_high_voltage_transformer_grid.jpg'), tag: '500KV GRID', title: 'Substations Consuming City Power' },
+  { src: staticFile('ai_bubble/images/cold_open/cut06_loudoun_county_datacenter_alley.jpg'), tag: 'HYPERSCALE', title: '$1,000,000,000,000 Capex' },
+  { src: staticFile('ai_bubble/images/cold_open/cut07_nyse_balcony_brass_bell.jpg'), tag: 'WALL STREET', title: 'Circular Revenue Networks' },
+  { src: staticFile('ai_bubble/images/cold_open/cut08_bloomberg_terminal_trading_desk.jpg'), tag: 'NYSE', title: 'Historic Mag 7 Concentration' },
+  { src: staticFile('ai_bubble/images/cold_open/cut09_us_capitol_rotunda_aerial.jpg'), tag: 'US SENATE', title: 'OpenAI Sworn Testimony Under Oath' },
+  { src: staticFile('ai_bubble/images/cold_open/cut10_microsoft_redmond_campus.jpg'), tag: 'MICROSOFT AZURE', title: 'Hyperscale Cloud Infrastructure' },
+  { src: staticFile('ai_bubble/images/cold_open/cut11_nasdaq_broadway_ticker_night.jpg'), tag: 'NASDAQ MARKETS', title: 'Semiconductor Volatility Alert' },
+  { src: staticFile('ai_bubble/images/cold_open/cut12_google_bayview_dragonscale.jpg'), tag: 'GOOGLE CLOUD', title: 'Next-Gen TPU Superclusters' },
+  { src: staticFile('ai_bubble/images/cold_open/cut13_amazon_spheres_seattle.jpg'), tag: 'AWS CLOUD', title: 'Custom Trainium Data Centers' },
+  { src: staticFile('ai_bubble/images/cold_open/cut14_sand_hill_road_sign_menlo.jpg'), tag: 'SILICON VALLEY', title: 'The $600 Billion Revenue Gap' },
+];
+
+// ─── COLD OPEN (frames 0 – 420 | 14s) ─────────────────────────────────────────
+const ColdOpen: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  // 7-cut rapid evidence strobe index (285 to 390f)
+  const tickIndex = Math.min(
+    COLD_OPEN_CUTS.length - 1,
+    Math.max(0, Math.floor((frame - 285) / 15))
+  );
+  const frameInTick = (frame - 285) % 15;
+  const currentTick = COLD_OPEN_CUTS[tickIndex];
+  const tickZoom = interpolate(frameInTick, [0, 15], [1.0, 1.05], { extrapolateRight: 'clamp' });
+  const tickFlash = interpolate(frameInTick, [0, 2], [0.22, 0], { extrapolateRight: 'clamp' });
+
+  // 390–420 slam animation
+  const slamProgress = spring({
+    frame: frame - 390,
+    fps: 30,
+    config: { damping: 14, stiffness: 200, mass: 0.8 },
+  });
+  const slamScale = interpolate(slamProgress, [0, 1], [1.32, 1.0]);
+  const slamOpacity = interpolate(frame, [390, 395], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* 0–135f (4.5s): Jensen Computex keynote speech & arena roar — UNMUTED 1.0 */}
+      <Sequence from={0} durationInFrames={135}>
+        <Footage src="ai_bubble/assets/footage/huang_computex_blackwell_stage.mp4" volume={1.0} dim={0.10} />
+        <ExhibitBadge
+          subject="Jensen Huang · CEO, NVIDIA"
+          source="Computex Keynote 2024 · Taipei Arena"
+          enterFrame={0}
+        />
+        <KineticCaption text="&ldquo;Ladies and gentlemen, this is Blackwell.&rdquo;" from={5} />
+      </Sequence>
+
+      {/* 135–285f (5.0s): Jim Covello on Goldman Sachs Research — UNMUTED 1.0 */}
+      <Sequence from={135} durationInFrames={150}>
+        <Footage src="ai_bubble/assets/footage/covello_goldman_skeptical_ai.mp4" dim={0.48} />
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            background:
+              'linear-gradient(to top, rgba(6, 12, 26, 1.0) 0%, rgba(6, 12, 26, 0.98) 32%, rgba(6, 12, 26, 0.65) 48%, rgba(6, 12, 26, 0) 70%)',
+            pointerEvents: 'none',
+          }}
+        />
+        <Audio src={staticFile('ai_bubble/audio/covello_1t_problem_unmuted.mp3')} volume={1.0} />
+        <ExhibitBadge
+          subject="Jim Covello · Head of Global Equity Research"
+          source="Goldman Sachs Research · Broadcast 2024"
+          enterFrame={0}
+        />
+        <div
+          style={{
+            ...glassCard({
+              borderLeft: `6px solid ${CORAL}`,
+              borderRadius: 20,
+              padding: '24px 34px',
+              maxWidth: 880,
+            }),
+            position: 'absolute',
+            bottom: 200,
+            left: 80,
+            right: 80,
+            margin: '0 auto',
+          }}
+        >
+          <div
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 8,
+              backgroundColor: CORAL,
+              borderRadius: 6,
+              padding: '4px 12px',
+              fontSize: 11,
+              fontWeight: 900,
+              color: WHITE,
+              letterSpacing: '0.12em',
+              marginBottom: 10,
+            }}
+          >
+            GOLDMAN SACHS RESEARCH · JUNE 2024
+          </div>
+          <p
+            style={{
+              fontSize: 34,
+              fontWeight: 900,
+              color: WHITE,
+              lineHeight: 1.3,
+              margin: 0,
+              fontStyle: 'italic',
+              textShadow: '0 2px 12px rgba(0,0,0,0.85)',
+            }}
+          >
+            &ldquo;What $1 trillion problem is AI going to solve?&rdquo;
+          </p>
+          <p
+            style={{
+              fontSize: 16,
+              color: 'rgba(255,255,255,0.9)',
+              margin: '8px 0 0 0',
+              fontWeight: 600,
+              textShadow: '0 1px 6px rgba(0,0,0,0.8)',
+            }}
+          >
+            — Jim Covello · Head of Global Equity Research, Goldman Sachs
+          </p>
+        </div>
+      </Sequence>
+
+      {/* 285–390f (3.5s): 7-cut rapid evidence strobe cutting every 15 frames */}
+      {frame >= 285 && frame < 390 && (
+        <AbsoluteFill style={{ overflow: 'hidden', backgroundColor: '#060C1A' }}>
+          <div
+            style={{
+              position: 'absolute',
+              inset: -20,
+              transform: `scale(${tickZoom})`,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Img
+              src={currentTick.src}
+              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            />
+          </div>
+
+          {/* Cinematic Vignette */}
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background:
+                'radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(6, 12, 26, 0.70) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+
+          {/* Micro-flash on each cut */}
+          {tickFlash > 0 && (
+            <div
+              style={{
+                position: 'absolute',
+                inset: 0,
+                backgroundColor: '#FFFFFF',
+                opacity: tickFlash,
+                pointerEvents: 'none',
+              }}
+            />
+          )}
+
+          {/* High-Contrast White & Peach Liquid Glass Evidence Pill */}
+          <div
+            style={{
+              position: 'absolute',
+              bottom: 200,
+              left: 80,
+              zIndex: 40,
+              ...glassCard({
+                display: 'inline-flex',
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 12,
+                padding: '10px 22px',
+                borderRadius: 14,
+                maxWidth: 780,
+              }),
+            }}
+          >
+            <div
+              style={{
+                backgroundColor: CORAL,
+                color: WHITE,
+                fontSize: 11,
+                fontWeight: 900,
+                letterSpacing: '0.12em',
+                padding: '4px 10px',
+                borderRadius: 6,
+                textShadow: '0 1px 4px rgba(0,0,0,0.5)',
+              }}
+            >
+              {currentTick.tag}
+            </div>
+            <div
+              style={{
+                color: WHITE,
+                fontSize: 18,
+                fontWeight: 800,
+                letterSpacing: '0.02em',
+                textShadow: '0 2px 8px rgba(0,0,0,0.9)',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {currentTick.title}
+            </div>
+          </div>
+        </AbsoluteFill>
+      )}
+
+      {/* Audio shutter ticks for the 7 strobe cuts */}
+      {Array.from({ length: 7 }).map((_, i) => (
+        <Sequence key={i} from={285 + i * 15} durationInFrames={15}>
+          <Audio src={staticFile('ai_bubble/audio/camera_shutter_tick.wav')} volume={0.8} />
+        </Sequence>
+      ))}
+
+      {/* 390–420f (1.0s): 2027 Reckoning impact slam + sub-boom with cinematic b-roll */}
+      {frame >= 390 && (
+        <AbsoluteFill>
+          <Footage src="ai_bubble/assets/footage/jensen_huang_b200_keynote_presentation.mp4" startFrom={30} dim={0.25} />
+          <AbsoluteFill
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexDirection: 'column',
+              opacity: slamOpacity,
+              transform: `scale(${slamScale})`,
+              background: 'radial-gradient(ellipse at center, rgba(6,12,26,0.35) 0%, rgba(6,12,26,0.85) 100%)',
+            }}
+          >
+          <div
+            style={{
+              backgroundColor: 'rgba(255, 107, 74, 0.15)',
+              border: `1.5px solid ${CORAL}`,
+              borderRadius: 8,
+              padding: '6px 22px',
+              fontSize: 13,
+              fontWeight: 900,
+              color: CORAL,
+              letterSpacing: '0.22em',
+              marginBottom: 16,
+              textShadow: '0 0 12px rgba(255,107,74,0.6)',
+            }}
+          >
+            INVESTIGATIVE SPECIAL REPORT
+          </div>
+          <h1
+            style={{
+              fontSize: 72,
+              fontWeight: 900,
+              color: WHITE,
+              margin: 0,
+              letterSpacing: '0.04em',
+              textShadow: '0 4px 30px rgba(0,0,0,0.95), 0 0 40px rgba(255,107,74,0.3)',
+              textAlign: 'center',
+              lineHeight: 1.15,
+            }}
+          >
+            THE $1 TRILLION<br />
+            <span style={{ color: CORAL }}>AI RECKONING</span>
+          </h1>
+          <div
+            style={{
+              fontSize: 20,
+              fontWeight: 700,
+              color: 'rgba(255,255,255,0.85)',
+              letterSpacing: '0.12em',
+              marginTop: 18,
+              textShadow: '0 2px 10px rgba(0,0,0,0.9)',
+            }}
+          >
+            2025 &ndash; 2027
+          </div>
+        </AbsoluteFill>
+        </AbsoluteFill>
+      )}
+
+      {/* Sub-boom impact at frame 390 */}
+      <SubBoom atFrame={390} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── TECH GIANT CARD HELPER ───────────────────────────────────────────────────
+interface TechGiantCardProps {
+  indexStr: string;
+  name: string;
+  sub: string;
+  accent: string;
+}
+const TechGiantCard: React.FC<TechGiantCardProps> = ({ indexStr, name, sub, accent }) => {
+  const frame = useCurrentFrame();
+  const progress = spring({ frame, fps: 30, config: { damping: 14, stiffness: 180 } });
+  const translateY = interpolate(progress, [0, 1], [30, 0]);
+  const opacity = interpolate(frame, [0, 8], [0, 1], { extrapolateRight: 'clamp' });
+  return (
+    <div
+      style={{
+        ...bottomCard({ maxWidth: 680 }),
+        transform: `translateY(${translateY}px)`,
+        opacity,
+      }}
+    >
+      <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        <span
+          style={{
+            backgroundColor: accent,
+            color: accent === '#FF9900' ? NAVY : WHITE,
+            fontSize: 11,
+            fontWeight: 900,
+            padding: '3px 10px',
+            borderRadius: 6,
+            letterSpacing: '0.1em',
+          }}
+        >
+          {indexStr}
+        </span>
+        <span style={headText(26)}>{name}</span>
+      </div>
+      <p style={subText(15)}>{sub}</p>
+    </div>
+  );
+};
+
+// ─── HIGH OPEN (frames 420 – 3013 | dur 2593 | 86.42s) ─────────────────────────
+// Whisper Transcription Frame Mapping:
+// 0 - 108: 'In the last two years, something extraordinary happened.'
+// 108 - 307: 'The four largest technology companies on earth, Microsoft, Google, Meta, Amazon,'
+// 307 - 554: 'made a collective bet, not small bet, not an exploratory investment, a bet larger than the entire economy of Switzerland.'
+// 554 - 760: 'One trillion dollars committed to building artificial intelligence infrastructure in under 24 months.'
+// 760 - 861: 'Data centers the size of small cities.'
+// 861 - 1027: 'GPU clusters consuming as much electricity as entire nations.'
+// 1027 - 1132: 'And at the center of it all, one chip, one company,'
+// 1132 - 1281: "Nvidia's stock price climbed over 700% in two years."
+// 1281 - 1392: 'Jensen Huang became one of the richest men alive.'
+// 1392 - 1768: "And every CEO on stage at every conference in 2023 and 2024 said the same thing. This is the most important technology of our generation. We're going all in."
+// 1768 - 1984: "There's just one problem. The most powerful bank in the world looked at the numbers and could not find the returns."
+// 1984 - 2467: 'In June 2024, Goldman Sachs published a research report... Near zero measurable productivity gains from one trillion dollars in spending.'
+// 2467 - 2593: 'And Goldman Sachs was not the only institution running this math.'
+const HighOpen: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* 0–108f (3.6s): Establishing shot — hyperscale datacenter campus */}
+      <Sequence from={0} durationInFrames={108}>
+        <Footage src="ai_bubble/assets/footage/datacenter_aerial_hyperscale.mp4" dim={0.22} />
+        <SourceCredit text="Global Hyperscale Infrastructure · 2024–2025" from={10} />
+      </Sequence>
+
+      {/* 108–307f (6.64s): Big 4 Tech Giants (Microsoft, Google, Meta, Amazon — ~50f each) */}
+      <Sequence from={108} durationInFrames={50}>
+        <ArchivalCrop src="ai_bubble/images/microsoft_azure_datacenter_2024.jpg" durationInFrames={50} />
+        <TechGiantCard
+          indexStr="1 OF 4"
+          name="MICROSOFT"
+          sub="Azure Hyperscale Cloud · OpenAI Multi-Billion Commitment"
+          accent="#00A4EF"
+        />
+      </Sequence>
+
+      <Sequence from={158} durationInFrames={50}>
+        <ArchivalCrop src="ai_bubble/images/google_cloud_datacenter_2024.jpg" durationInFrames={50} />
+        <TechGiantCard
+          indexStr="2 OF 4"
+          name="ALPHABET / GOOGLE"
+          sub="Custom TPU Infrastructure · Global AI Datacenter Fleet"
+          accent="#4285F4"
+        />
+      </Sequence>
+
+      <Sequence from={208} durationInFrames={50}>
+        <ArchivalCrop src="ai_bubble/images/silicon_valley_tech_campus_2024.jpg" durationInFrames={50} />
+        <TechGiantCard
+          indexStr="3 OF 4"
+          name="META PLATFORMS"
+          sub="600,000 H100 GPU Equivalent Fleet · Open-Source Llama"
+          accent="#0668E1"
+        />
+      </Sequence>
+
+      <Sequence from={258} durationInFrames={49}>
+        <ArchivalCrop src="ai_bubble/images/aws_cloud_datacenter_2024.jpg" durationInFrames={49} />
+        <TechGiantCard
+          indexStr="4 OF 4"
+          name="AMAZON"
+          sub="AWS Cloud Backbone · Anthropic $8B Infrastructure Partner"
+          accent="#FF9900"
+        />
+      </Sequence>
+
+      {/* 307–554f (8.24s): Massive scale bet — larger than Swiss economy */}
+      <Sequence from={307} durationInFrames={247}>
+        <ArchivalCrop src="ai_bubble/images/hundred_dollar_store_loop_chart.jpg" durationInFrames={247} />
+        <SourceCredit text="New York Stock Exchange · Global Capital Allocation" from={10} />
+      </Sequence>
+
+      {/* 446–554f: Switzerland GDP benchmark card */}
+      {frame >= 446 && frame < 554 && (
+        <SpringIn from={446}>
+          <div style={bottomCard({ maxWidth: 760 })}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6 }}>
+              <div
+                style={{
+                  backgroundColor: CORAL,
+                  color: WHITE,
+                  fontSize: 11,
+                  fontWeight: 900,
+                  padding: '3px 8px',
+                  borderRadius: 5,
+                  letterSpacing: '0.1em',
+                }}
+              >
+                MACROECONOMIC BENCHMARK
+              </div>
+            </div>
+            <p style={headText(28)}>Larger Than Switzerland&apos;s Entire Economy</p>
+            <p style={subText(15)}>Swiss Gross Domestic Product: $905 Billion · AI Capex: $1,000 Billion+</p>
+            <div style={sourcePill()}><DotSvg />World Bank &amp; IMF Economic Consensus</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 554–760f (6.88s): $1 TRILLION+ committed spend over msft servers */}
+      <Sequence from={554} durationInFrames={206}>
+        <Footage src="ai_bubble/assets/footage/msft_datacenter_servers.mp4" dim={0.25} />
+      </Sequence>
+      {frame >= 554 && frame < 760 && (
+        <SpringIn from={554}>
+          <div style={bottomCard()}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+              <div
+                style={{
+                  backgroundColor: CORAL,
+                  borderRadius: 6,
+                  padding: '4px 12px',
+                  fontSize: 11,
+                  fontWeight: 900,
+                  color: WHITE,
+                  letterSpacing: '0.12em',
+                }}
+              >
+                HISTORIC CAPITAL EXPENDITURE
+              </div>
+            </div>
+            <p style={headText(46)}>$1 TRILLION+</p>
+            <p style={subText(16)}>AI Infrastructure Capex Committed · 2023–2025</p>
+            <div style={sourcePill()}><DotSvg />Bloomberg Intelligence · Tech Capex Tracking</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 760–861f (3.36s): Data centers the size of small cities */}
+      <Sequence from={760} durationInFrames={101}>
+        <Footage src="ai_bubble/assets/footage/aws_anthropic_compute_cnbc.mp4" startFrom={60} dim={0.22} />
+      </Sequence>
+      {frame >= 760 && frame < 861 && (
+        <SpringIn from={760}>
+          <div style={bottomCard({ maxWidth: 720 })}>
+            <div
+              style={{
+                backgroundColor: CORAL,
+                borderRadius: 6,
+                padding: '3px 10px',
+                fontSize: 11,
+                fontWeight: 900,
+                color: WHITE,
+                letterSpacing: '0.12em',
+                display: 'inline-block',
+                marginBottom: 6,
+              }}
+            >
+              PHYSICAL FOOTPRINT
+            </div>
+            <p style={headText(28)}>Data Centers The Size of Small Cities</p>
+            <p style={subText(15)}>Hyperscale facilities consuming over 2,000,000 square feet</p>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 861–1027f (5.52s): GPU clusters consuming electricity of nations */}
+      <Sequence from={861} durationInFrames={166}>
+        <ArchivalCrop src="ai_bubble/images/substation_high_angle_aerial.jpg" durationInFrames={166} />
+      </Sequence>
+      {frame >= 861 && frame < 1027 && (
+        <SpringIn from={861}>
+          <div style={bottomCard()}>
+            <div
+              style={{
+                backgroundColor: CORAL,
+                borderRadius: 6,
+                padding: '3px 10px',
+                fontSize: 11,
+                fontWeight: 900,
+                color: WHITE,
+                letterSpacing: '0.12em',
+                display: 'inline-block',
+                marginBottom: 8,
+              }}
+            >
+              POWER CONSUMPTION
+            </div>
+            <p style={headText(30)}>Consuming Electricity Like Entire Nations</p>
+            <p style={subText(15)}>Gigawatt-scale clusters match the total grid load of Ireland</p>
+            <div style={sourcePill()}><DotSvg />International Energy Agency (IEA) Electricity 2024</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 1027–1132f (3.52s): One chip, one company — NVIDIA Blackwell B200 Superchip */}
+      <Sequence from={1027} durationInFrames={105}>
+        <div style={{ position: 'absolute', inset: 0, backgroundColor: '#060C1A', overflow: 'hidden' }}>
+          <div
+            style={{
+              position: 'absolute',
+              inset: -10,
+              transform: `scale(${interpolate(frame - 1027, [0, 105], [1.16, 1.24], { extrapolateRight: 'clamp' })}) translateY(-25px)`,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Img
+              src={staticFile('ai_bubble/images/nvidia_blackwell_b200_superchip_2024.jpg')}
+              style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+            />
+          </div>
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(6, 12, 26, 0.60) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+        </div>
+      </Sequence>
+      {frame >= 1027 && frame < 1132 && (
+        <SpringIn from={1027}>
+          <div style={bottomCard({ maxWidth: 740 })}>
+            <div
+              style={{
+                backgroundColor: CORAL,
+                borderRadius: 6,
+                padding: '3px 10px',
+                fontSize: 11,
+                fontWeight: 900,
+                color: WHITE,
+                letterSpacing: '0.12em',
+                display: 'inline-block',
+                marginBottom: 6,
+              }}
+            >
+              SILICON MONOPOLY
+            </div>
+            <p style={headText(30)}>One Chip. One Company.</p>
+            <p style={subText(15)}>NVIDIA Hopper &amp; Blackwell Silicon Architecture</p>
+            <div style={sourcePill()}><DotSvg />NVIDIA Official Hardware Architecture · TSMC 4NP Process</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 1132–1281f (4.96s): Nvidia stock climbed over 700% — Native Animated Stock Chart */}
+      <Sequence from={1132} durationInFrames={149}>
+        <NvidiaStockChart />
+      </Sequence>
+
+      {/* 1281–1392f (3.68s): Jensen Huang richest men alive */}
+      <Sequence from={1281} durationInFrames={111}>
+        <Footage src="ai_bubble/assets/footage/nvidia_blackwell_die_macro_2024.mp4" startFrom={30} dim={0.20} />
+        <LowerThird name="Jensen Huang" title="Founder &amp; CEO · NVIDIA · Net Worth: $100B+" accentColor="#76B900" from={10} />
+      </Sequence>
+
+      {/* 1392–1768f (12.56s): Every CEO on stage said the same thing */}
+      {/* 1392–1580 (188f): Nadella MSFT Build */}
+      <Sequence from={1392} durationInFrames={188}>
+        <Footage src="ai_bubble/assets/footage/nadella_msft_build.mp4" dim={0.20} />
+        <LowerThird name="Satya Nadella" title="Chairman &amp; CEO · Microsoft" accentColor="#00A4EF" from={10} />
+      </Sequence>
+      {/* 1580–1768 (188f): Huang keynote + Industry quote */}
+      <Sequence from={1580} durationInFrames={188}>
+        <Footage src="ai_bubble/assets/footage/jensen_huang_nvidia_event.mp4" dim={0.20} />
+      </Sequence>
+      {frame >= 1600 && frame < 1768 && (
+        <SpringIn from={1600}>
+          <div style={bottomCard({ maxWidth: 840 })}>
+            <p
+              style={{
+                fontSize: 26,
+                fontWeight: 900,
+                color: WHITE,
+                lineHeight: 1.3,
+                fontStyle: 'italic',
+                margin: 0,
+                textShadow: '0 2px 10px rgba(0,0,0,0.9)',
+              }}
+            >
+              &ldquo;This is the most important technology of our generation. We&apos;re going all in.&rdquo;
+            </p>
+            <p style={subText(15)}>Tech Industry Keynote Consensus · 2023–2024</p>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 1768–1984f (7.20s): There's just one problem — most powerful bank */}
+      <Sequence from={1768} durationInFrames={216}>
+        <Footage src="ai_bubble/assets/footage/nyse_floor_benzinga_2024.mp4" startFrom={60} dim={0.22} />
+      </Sequence>
+      {frame >= 1780 && frame < 1984 && (
+        <SpringIn from={1780}>
+          <div style={bottomCard({ maxWidth: 780 })}>
+            <div
+              style={{
+                backgroundColor: CORAL,
+                borderRadius: 6,
+                padding: '3px 10px',
+                fontSize: 11,
+                fontWeight: 900,
+                color: WHITE,
+                letterSpacing: '0.12em',
+                display: 'inline-block',
+                marginBottom: 8,
+              }}
+            >
+              THE MISSING RETURN EQUATION
+            </div>
+            <p style={headText(28)}>The Most Powerful Bank Looked At The Numbers</p>
+            <p style={subText(15)}>And Could Not Find The Commercial Returns</p>
+            <div style={sourcePill()}><DotSvg />Goldman Sachs Macro &amp; Equity Research</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* 1984–2467f: Goldman Sachs research report — 3 dynamic synchronized cuts */}
+      {/* 1984–2150 (5.5s): Report Cover */}
+      <Sequence from={1984} durationInFrames={166}>
+        <ArchivalCrop src="ai_bubble/images/archival/goldman_sachs_report_june2024.jpg" durationInFrames={166} />
+      </Sequence>
+      {/* 2150–2310 (5.3s): Wall Street trading floor — capital allocation test */}
+      <Sequence from={2150} durationInFrames={160}>
+        <ArchivalCrop src="ai_bubble/images/charging_bull_bowling_green_2024.jpg" durationInFrames={160} />
+        <SourceCredit text="Wall Street Capital Allocation · The $1 Trillion Return Question" from={10} />
+      </Sequence>
+      {/* 2310–2467 (5.2s): Federal Hall & Wall Street Canyon */}
+      <Sequence from={2310} durationInFrames={157}>
+        <ArchivalCrop src="ai_bubble/images/nadella_msft_build_keynote_wide.jpg" durationInFrames={157} />
+        <SourceCredit text="Goldman Sachs Global Economics · Capital Expenditure Dilemma" from={10} />
+      </Sequence>
+
+      {/* 2467–2593f (4.18s): Goldman was not the only institution */}
+      <Sequence from={2467} durationInFrames={126}>
+        <ArchivalCrop src="ai_bubble/images/nadella_stargate_cnbc_frame.jpg" durationInFrames={126} />
+        <SourceCredit text="Wall Street Capex Skepticism · Sequoia, Barclays, MIT" from={10} />
+      </Sequence>
+
+      {/* Voiceover */}
+      <Audio src={staticFile('ai_bubble/audio/vo_high_open.mp3')} volume={1.0} />
+
+      {/* Cinematic Sub-booms synced with narrative turning points */}
+      <SubBoom atFrame={0} />
+      <SubBoom atFrame={554} />
+      <SubBoom atFrame={1132} />
+      <SubBoom atFrame={1984} />
+    </AbsoluteFill>
+  );
+};
+
+
+// ─── ACT I — THE MAGIC TRICK (frames 3013 – 8139 | dur 5126 | 170.9s) ──────────
+const ActOne: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* ─── PART 1A: 0–645 (21.5s) — THE MICROSOFT OPENAI REVEAL ─── */}
+      {/* 0–143 (4.8s): Satya Nadella Keynote Real Photo + LowerThird */}
+      <Sequence from={0} durationInFrames={143}>
+        <ArchivalCrop src="ai_bubble/images/satya_nadella_keynote_2024.jpg" durationInFrames={143} />
+        <LowerThird name="Satya Nadella" title="Chairman & CEO · Microsoft" accentColor="#00A4EF" from={10} />
+      </Sequence>
+
+      {/* 143–394 (8.4s): Phase 1 Animation: Microsoft $13B Investment to OpenAI */}
+      <Sequence from={143} durationInFrames={251}>
+        <Footage src="ai_bubble/assets/footage/msft_loop_phase1_invest.mp4" dim={0} />
+        <AnimPill
+          tag="SEC DISCLOSURE"
+          tagBg={CORAL}
+          title="Microsoft Corp · $13B Commitment to OpenAI"
+          subtitle="Strategic partnership agreement binding OpenAI to Microsoft cloud"
+          enterFrame={12}
+        />
+      </Sequence>
+
+      {/* 394–645 (8.4s): Live broadcast: Satya Nadella joins Sam Altman on stage */}
+      <Sequence from={394} durationInFrames={251}>
+        <Footage src="ai_bubble/assets/footage/msft_openai_devday_handshake.mp4" dim={0.15} />
+        <SourceCredit text="OpenAI DevDay Keynote · San Francisco, CA" from={10} />
+      </Sequence>
+
+      {/* ─── DELIBERATE PAUSE: 645–660 (15 frames = 0.5s) ─── */}
+      {/* Music ducks to 0.08, narrator pauses so viewers anticipate authentic evidence */}
+
+      {/* ─── UNMUTED SPEECH: 660–875 (7.16s / 215f) — SATYA NADELLA ─── */}
+      <Sequence from={660} durationInFrames={215}>
+        <Footage src="ai_bubble/assets/footage/nadella_cnbc_stargate_openai.mp4" volume={1.0} startFrom={0} dim={0.10} />
+        <ExhibitBadge
+          subject="Satya Nadella · CEO, Microsoft"
+          source="CNBC · Squawk Box Interview · World Economic Forum"
+          enterFrame={0}
+        />
+        <KineticCaption
+          text="&ldquo;OpenAI APIs are exclusive to Azure, going forward even.&rdquo;"
+          from={12}
+          bottom={380}
+        />
+      </Sequence>
+
+      {/* ─── DELIBERATE PAUSE: 875–890 (15 frames = 0.5s) ─── */}
+
+      {/* ─── PART 1B: 890–3427 (84.6s) — THE CIRCULAR LOOP & BIG TECH REPLICATION ─── */}
+      {/* 890–1091 (6.7s): Phase 2 Animation: Exclusive Compute Contract with Azure */}
+      <Sequence from={890} durationInFrames={201}>
+        <Footage src="ai_bubble/assets/footage/msft_loop_phase2_azure.mp4" dim={0} />
+        <AnimPill
+          tag="CONTRACTUAL MANDATE"
+          tagBg="#00A4EF"
+          title="Exclusive Compute Clause · Azure Infrastructure"
+          subtitle="100% of OpenAI training and inference mandated on Microsoft Cloud"
+          enterFrame={12}
+        />
+      </Sequence>
+
+      {/* 1091–1558 (15.6s): Phase 3 Animation: The Circular Loop (Cloud Fees returning to Azure) */}
+      <Sequence from={1091} durationInFrames={467}>
+        <Footage src="ai_bubble/assets/footage/msft_loop_phase3_circular.mp4" dim={0} />
+        <AnimPill
+          tag="ROUND-TRIP REVENUE"
+          tagBg="#10B981"
+          title="The Circular Deal · Capital In, Revenue Out"
+          subtitle="Invested capital returns directly to Microsoft as recurring cloud computing fees"
+          enterFrame={12}
+        />
+      </Sequence>
+
+      {/* 1558–1776 (7.3s): Phase 4 Animation: Quarterly Earnings Call Line Graph */}
+      <Sequence from={1558} durationInFrames={218}>
+        <Footage src="ai_bubble/assets/footage/msft_loop_phase4_revenue.mp4" dim={0} />
+        <AnimPill
+          tag="QUARTERLY EARNINGS"
+          tagBg="#FFB900"
+          tagColor="#060C1A"
+          title="Evidence of AI Growth · Wall Street Disclosures"
+          subtitle="Round-trip cloud revenue booked to justify multi-trillion dollar market valuations"
+          enterFrame={12}
+        />
+      </Sequence>
+
+      {/* 1776–2076 (10s): $100 Store Analogy - Part 1 */}
+      <Sequence from={1776} durationInFrames={300}>
+        <Footage src="ai_bubble/assets/footage/hundred_dollar_store_part1.mp4" dim={0} />
+      </Sequence>
+
+      {/* 2076–2376 (10s): $100 Store Analogy - Part 2 */}
+      <Sequence from={2076} durationInFrames={300}>
+        <Footage src="ai_bubble/assets/footage/hundred_dollar_store_part2.mp4" dim={0} />
+      </Sequence>
+
+      {/* 2376–2681 (10.2s): Wall Street NYSE Floor Broadcast */}
+      <Sequence from={2376} durationInFrames={305}>
+        <Footage src="ai_bubble/assets/footage/nyse_floor_cnn_broadcast.mp4" startFrom={0} dim={0.25} />
+      </Sequence>
+
+      {/* 2681–3271 (19.7s / 590f): DEDICATED MOTION GRAPHIC: BIG TECH ANTHROPIC CLOUD LOOPS */}
+      <Sequence from={2681} durationInFrames={590}>
+        <AnthropicCloudLoop enterFrame={0} />
+      </Sequence>
+
+      {/* 3271–3427 (5.2s / 156f): Ed Zitron intro lower third */}
+      <Sequence from={3271} durationInFrames={156}>
+        <ArchivalCrop src="ai_bubble/images/ed_zitron_analyst_studio_2024.jpg" durationInFrames={156} />
+        <LowerThird name="Ed Zitron" title="Tech Industry Analyst · 16 Years" from={10} />
+      </Sequence>
+
+      {/* ─── DELIBERATE PAUSE: 3427–3445 (18 frames = 0.6s) ─── */}
+      {/* Music ducks to 0.08, narrator takes a deliberate pause */}
+
+      {/* ─── UNMUTED SPEECH: 3445–3691 (8.2s / 246f) — ED ZITRON ─── */}
+      <Sequence from={3445} durationInFrames={246}>
+        <Footage src="ai_bubble/assets/footage/zitron_doac_misleading.mp4" volume={1.0} startFrom={0} dim={0.20} />
+        <ExhibitBadge
+          subject="Ed Zitron · Tech Industry Analyst"
+          source="The Diary of a CEO · 2024"
+          quote="I think that they overstate both what it can do, what it will do, and the underlying financials to the point that they are misleading the entire world."
+        />
+        <KineticCaption text="&ldquo;They are misleading the entire world.&rdquo;" from={18} />
+      </Sequence>
+
+      {/* ─── DELIBERATE PAUSE: 3691–3709 (18 frames = 0.6s) ─── */}
+
+      {/* ─── PART 1C: 3709–5126 (47.2s / 1417f) — COREWEAVE & THE DEPRECIATION COUNTDOWN ─── */}
+      {/* 3709–3919 (7s): CoreWeave Datacenter Hall */}
+      <Sequence from={3709} durationInFrames={210}>
+        <Footage src="ai_bubble/assets/footage/coreweave_facility_hall.mp4" startFrom={75} dim={0.25} />
+        <SourceCredit text="CoreWeave Tier-3 AI Datacenter Infrastructure · Real Asset Collateral" from={10} />
+      </Sequence>
+
+      {/* 3919–4079 (5.3s): Archival crop: CoreWeave $7.5B debt facility */}
+      <Sequence from={3919} durationInFrames={160}>
+        <ArchivalCrop src="ai_bubble/images/archival/coreweave_7b_debt_gpu.jpg" durationInFrames={160} />
+      </Sequence>
+
+      {/* 4079–4279 (6.7s): NVIDIA vs Cloud chips */}
+      <Sequence from={4079} durationInFrames={200}>
+        <Footage src="ai_bubble/assets/footage/nvidia_vs_cloud_chips_cnbc.mp4" dim={0.25} />
+      </Sequence>
+
+      {/* 4279–4479 (6.7s): NVIDIA HGX H100 Enterprise Compute Board */}
+      <Sequence from={4279} durationInFrames={200}>
+        <Footage src="ai_bubble/assets/footage/nvidia_hgx_h100_assembly.mp4" dim={0.25} />
+        <SourceCredit text="NVIDIA HGX H100 Enterprise Compute Board · $40,000 Hardware" from={10} />
+      </Sequence>
+
+      {/* 4479–4677 (6.6s): CoreWeave $7.5B Debt Package — Bloomberg Technology Broadcast */}
+      <Sequence from={4479} durationInFrames={198}>
+        <Footage src="ai_bubble/assets/footage/coreweave_bloomberg_debt.mp4" dim={0.25} />
+      </Sequence>
+
+      {/* 4677–5126 (15s): CoreWeave Liquid-Cooled GPU Racks + Kinetic text on depreciation */}
+      <Sequence from={4677} durationInFrames={449}>
+        <Footage src="ai_bubble/assets/footage/coreweave_liquid_gpu_racks.mp4" dim={0.25} />
+        <KineticCaption text="Keep that word: Depreciation." from={30} />
+      </Sequence>
+
+      {/* Sub-booms */}
+      <SubBoom atFrame={660} />
+      <SubBoom atFrame={1776} />
+      <SubBoom atFrame={2681} />
+      <SubBoom atFrame={3445} />
+      <SubBoom atFrame={3709} />
+
+      {/* Circular loop evidence card */}
+      {frame >= 2376 && frame < 2681 && (
+        <SpringIn from={2376}>
+          <div style={bottomCard({ maxWidth: 840 })}>
+            <p style={headText(22)}>THE CIRCULAR LOOP — ON THE RECORD</p>
+            <p style={{ ...subText(15), color: WHITE, marginTop: 6 }}>Microsoft → OpenAI: $13B investment (2023)</p>
+            <p style={{ ...subText(15), color: WHITE }}>OpenAI → Microsoft Azure: ~$10B+ in cloud compute fees (2023–24)</p>
+            <div style={sourcePill()}><DotSvg />The Information · Bloomberg Intelligence Consensus 2024</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* CoreWeave second loop card */}
+      {frame >= 4079 && frame < 4677 && (
+        <SpringIn from={4079}>
+          <div style={bottomCard({ maxWidth: 840 })}>
+            <p style={headText(22)}>COREWEAVE — THE SECOND LOOP</p>
+            <p style={{ ...subText(15), color: WHITE, marginTop: 6 }}>CoreWeave: Borrowed $7.5B+ · Collateral: NVIDIA GPU chips</p>
+            <p style={{ ...subText(15), color: WHITE }}>Those chips: Bought from NVIDIA · Rented to NVIDIA-backed startups</p>
+            <div style={sourcePill()}><DotSvg />Bloomberg · Financial Times Investigative Record 2024</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* ─── NON-COLLIDING MULTI-PART VOICEOVER ─── */}
+      {/* Voiceover Part A (0 to 645) */}
+      <Sequence from={0} durationInFrames={645}>
+        <Audio src={staticFile('ai_bubble/audio/vo_act1_partA.mp3')} volume={1.0} />
+      </Sequence>
+
+      {/* Voiceover Part B (890 to 3427) */}
+      <Sequence from={890} durationInFrames={2537}>
+        <Audio src={staticFile('ai_bubble/audio/vo_act1_partB.mp3')} volume={1.0} />
+      </Sequence>
+
+      {/* Voiceover Part C (3709 to 5126) */}
+      <Sequence from={3709} durationInFrames={1417}>
+        <Audio src={staticFile('ai_bubble/audio/vo_act1_partC.mp3')} volume={1.0} />
+      </Sequence>
+    </AbsoluteFill>
+  );
+};
+
+// ─── ACT II — THE WHISTLEBLOWERS (frames 8139 – 12027 | dur 3888 | 129.6s) ─────
+const ActTwo: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* 0–216 (7.2s): Jim Covello Goldman Sachs intro */}
+      <Sequence from={0} durationInFrames={216}>
+        <ArchivalCrop src="ai_bubble/images/goldman_sachs_200_west_facade_2024.jpg" durationInFrames={216} />
+        <LowerThird name="Jim Covello" title="Head of Global Equity Research · Goldman Sachs" from={10} />
+      </Sequence>
+
+      {/* 216–436 (7.3s): NYSE Trading Floor Facade — Wall Street's biggest capital */}
+      <Sequence from={216} durationInFrames={220}>
+        <ArchivalCrop src="ai_bubble/images/wall_street_nyse_facade_2024.jpg" durationInFrames={220} />
+        <SourceCredit text="New York Stock Exchange · Wall Street Financial Hub" from={10} />
+      </Sequence>
+
+      {/* 436–600 (5.5s): Live TV visual entrance as narrator speaks: 'And on live television, he said this:' */}
+      <Sequence from={436} durationInFrames={164}>
+        <ArchivalCrop src="ai_bubble/images/bloomberg_anchor_desk_live.jpg" durationInFrames={164} />
+        <SourceCredit text="Bloomberg Television Markets · Live Studio Set 2024" from={10} />
+      </Sequence>
+
+      {/* ─── DELIBERATE PAUSE: 574–600 (26 frames = 0.87s) ─── */}
+      {/* Music ducks to 0.08, narrator takes a deliberate breath */}
+
+      {/* ─── UNMUTED SPEECH: 600–993 (13.1s / 393f) — JIM COVELLO (BLOOMBERG TELEVISION LIVE) ─── */}
+      <Sequence from={600} durationInFrames={393}>
+        <Footage src="ai_bubble/assets/footage/covello_bloomberg_1t_problem.mp4" startFrom={60} dim={0.18} />
+        <Audio src={staticFile('ai_bubble/audio/covello_cheaper_solutions_unmuted.mp3')} volume={1.0} />
+        <ExhibitBadge
+          subject="Jim Covello · Head of Global Equity Research, Goldman Sachs"
+          source="Bloomberg Television Markets · Live Broadcast 2024"
+          align="left"
+        />
+        <KineticCaption text="&ldquo;That doesn't even make any sense from the jump.&rdquo;" from={18} />
+      </Sequence>
+
+      {/* ─── DELIBERATE PAUSE: 993–1010 (17 frames = 0.57s) ─── */}
+
+      {/* 1010–1945: Tech Revolution Progression (Directly proving every narrative claim) */}
+      {/* 1010–1240 (7.7s): The Internet Revolution — Global subsea fiber backbone */}
+      <Sequence from={1010} durationInFrames={230}>
+        <Footage src="ai_bubble/assets/footage/history_internet_fiber_cables.mp4" startFrom={0} dim={0.25} />
+        <SourceCredit text="Global Fiber Optic Subsea Backbone · The Free Communication Shift" from={10} />
+      </Sequence>
+
+      {/* 1240–1470 (7.7s): The PC Revolution — Replaced $50K mainframes with $1K desktop PCs */}
+      <Sequence from={1240} durationInFrames={230}>
+        <Footage src="ai_bubble/assets/footage/history_pc_revolution_ibm_1981.mp4" startFrom={0} dim={0.25} />
+        <SourceCredit text="IBM Personal Computer Launch 1981 · Microcomputer Mass Adoption" from={10} />
+      </Sequence>
+
+      {/* 1470–1700 (7.7s): The Smartphone Revolution — Supercomputer in every pocket under $500 */}
+      <Sequence from={1470} durationInFrames={230}>
+        <Footage src="ai_bubble/assets/footage/history_smartphone_revolution_jobs_2007.mp4" startFrom={0} dim={0.25} />
+        <SourceCredit text="Apple Macworld Keynote 2007 · Mobile Pocket Computing Revolution" from={10} />
+      </Sequence>
+
+      {/* 1700–1945: Generative AI Contrast — Hyperscale GPU clusters consuming billions (2 dynamic cuts) */}
+      <Sequence from={1700} durationInFrames={120}>
+        <ArchivalCrop src="ai_bubble/images/meta_grand_teton_cluster_hall.jpg" durationInFrames={120} />
+        <SourceCredit text="Hyperscale AI Supercluster Architecture · Ultra-Capital Intensive Infrastructure" from={10} />
+      </Sequence>
+      <Sequence from={1820} durationInFrames={125}>
+        <ArchivalCrop src="ai_bubble/images/liquid_cooled_compute_racks_2024.jpg" durationInFrames={125} />
+        <SourceCredit text="High-Density Liquid-Cooled Server Racks · Multi-Gigawatt Deployment" from={10} />
+      </Sequence>
+
+      {/* 1945–2248: Archival crop: Goldman Sachs Report qualitative verdict (split into 2 cuts) */}
+      <Sequence from={1945} durationInFrames={155}>
+        <ArchivalCrop src="ai_bubble/images/archival/goldman_sachs_report_page4_verdict.jpg" durationInFrames={155} />
+      </Sequence>
+      <Sequence from={2100} durationInFrames={148}>
+        <Footage src="ai_bubble/assets/footage/datacenter_rush_infrastructure_cnbc.mp4" startFrom={30} dim={0.25} />
+        <SourceCredit text="Goldman Sachs Macro Research · Capex Amortization Breakdown" from={10} />
+      </Sequence>
+
+      {/* 2248–2448 (6.7s): Silicon Valley firms Sand Hill Road */}
+      <Sequence from={2248} durationInFrames={200}>
+        <ArchivalCrop src="ai_bubble/images/openai_sf_mission_hq_2024.jpg" durationInFrames={200} />
+        <SourceCredit text="Sand Hill Road · Silicon Valley AI Investment Hub" from={10} />
+      </Sequence>
+
+      {/* 2448–2678 (7.7s): Archival crop: Sequoia Capital $600B Question */}
+      <Sequence from={2448} durationInFrames={230}>
+        <ArchivalCrop src="ai_bubble/images/archival/sequoia_600b_question.jpg" durationInFrames={230} />
+      </Sequence>
+
+      {/* 2678–3318 (21.3s): Sequoia $600B vs $20B Card over 4 dynamic cuts */}
+      <Sequence from={2678} durationInFrames={160}>
+        <ArchivalCrop src="ai_bubble/images/nasdaq_marketsite_times_square_2024.jpg" durationInFrames={160} />
+      </Sequence>
+      <Sequence from={2838} durationInFrames={160}>
+        <ArchivalCrop src="ai_bubble/images/msft_openai_partnership_briefing_2023.jpg" durationInFrames={160} />
+        <SourceCredit text="Sand Hill Road · Venture Capital AI Revenue Deficit" from={10} />
+      </Sequence>
+      <Sequence from={2998} durationInFrames={160}>
+        <ArchivalCrop src="ai_bubble/images/federal_reserve_ny_liberty_street.jpg" durationInFrames={160} />
+      </Sequence>
+      <Sequence from={3158} durationInFrames={160}>
+        <ArchivalCrop src="ai_bubble/images/wall_street_financial_district.jpg" durationInFrames={160} />
+        <SourceCredit text="Wall Street Capital Market · Historical Capex Concentration" from={10} />
+      </Sequence>
+
+      {/* 3318–3528 (7s): Wall Street trading board */}
+      <Sequence from={3318} durationInFrames={210}>
+        <Footage src="ai_bubble/assets/footage/nyse_closing_bell.mp4" startFrom={400} dim={0.22} />
+      </Sequence>
+
+      {/* 3528–3888 (12s): Supercomputer hall corridor + 'The Most Credible Alarm the Market Knows' */}
+      <Sequence from={3528} durationInFrames={360}>
+        <Footage src="ai_bubble/assets/footage/meta_server_corridors_bloomberg.mp4" startFrom={0} dim={0.25} />
+        <KineticCaption text="The Most Credible Alarm the Market Knows" from={10} />
+      </Sequence>
+
+      {/* Sub-booms */}
+      <SubBoom atFrame={600} />
+      <SubBoom atFrame={1010} />
+      <SubBoom atFrame={1945} />
+      <SubBoom atFrame={2448} />
+      <SubBoom atFrame={2678} />
+
+      {/* Tech revolution comparison table */}
+      {frame >= 1010 && frame < 1945 && (
+        <SpringIn from={1010}>
+          <div style={bottomCard({ maxWidth: 920, padding: '24px 38px' })}>
+            <p style={headText(24)}>THE PATTERN EVERY TECH REVOLUTION HAS FOLLOWED</p>
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px 28px', marginTop: 14 }}>
+              {[
+                ['Internet', 'Made global communication 99% cheaper', true],
+                ['PC', 'Replaced $50K mainframes with $1K desktops', true],
+                ['Smartphone', 'Computer for every pocket, under $500', true],
+                ['Generative AI', 'Extremely expensive solution to cheap tasks', false],
+              ].map(([tech, desc, pass]) => (
+                <div key={String(tech)} style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
+                  <span style={{
+                    color: pass ? '#10B981' : '#FF6B4A',
+                    fontWeight: 900,
+                    fontSize: 20,
+                    lineHeight: 1.1,
+                  }}>
+                    {pass ? '✓' : '✗'}
+                  </span>
+                  <div>
+                    <span style={{
+                      color: WHITE,
+                      fontWeight: 800,
+                      fontSize: 18,
+                      letterSpacing: '-0.01em',
+                      textShadow: '0 1px 4px rgba(0,0,0,0.85)',
+                    }}>
+                      {String(tech)}
+                    </span>
+                    <span style={{
+                      color: 'rgba(255,255,255,0.92)',
+                      fontSize: 15,
+                      display: 'block',
+                      marginTop: 3,
+                      lineHeight: 1.35,
+                      textShadow: '0 1px 4px rgba(0,0,0,0.85)',
+                    }}>
+                      {String(desc)}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div style={sourcePill()}><DotSvg />Goldman Sachs Equity Research · Historical Tech Analysis</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* Sequoia Capital $600B Question reveal card */}
+      {frame >= 2678 && frame < 3318 && (
+        <SpringIn from={2678}>
+          <div style={bottomCard({ maxWidth: 860 })}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+              <div style={{
+                backgroundColor: CORAL, borderRadius: 6, padding: '4px 14px',
+                fontSize: 11, fontWeight: 900, color: WHITE, letterSpacing: '0.1em',
+              }}>SEQUOIA CAPITAL · PUBLIC ANALYSIS, 2024</div>
+            </div>
+            <p style={headText(26)}>&ldquo;AI&apos;s $600 Billion Question&rdquo;</p>
+            <p style={{ color: WHITE, fontSize: 16, marginTop: 10, lineHeight: 1.6, textShadow: '0 1px 8px rgba(0,0,0,0.8)' }}>
+              Required annual software revenue to justify AI capex: <strong style={{ color: CORAL }}>$600B</strong>
+              <br />
+              Current generative AI revenue worldwide: <strong style={{ color: '#EF4444' }}>~$20B</strong>
+              <br />
+              <strong style={{ color: '#FCD34D' }}>Annual Gap: $580 Billion missing every single year</strong>
+            </p>
+            <div style={sourcePill()}><DotSvg />David Cahn, Partner · Sequoia Capital</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* ─── NON-COLLIDING MULTI-PART VOICEOVER ─── */}
+      {/* Voiceover Part A (0 to 582) */}
+      <Sequence from={0} durationInFrames={582}>
+        <Audio src={staticFile('ai_bubble/audio/vo_act2_partA.mp3')} volume={1.0} />
+      </Sequence>
+
+      {/* Voiceover Part B (1010 to 3888) */}
+      <Sequence from={1010} durationInFrames={2878}>
+        <Audio src={staticFile('ai_bubble/audio/vo_act2_partB.mp3')} volume={1.0} />
+      </Sequence>
+    </AbsoluteFill>
+  );
+};
+
+// ─── ACT III — THE PHYSICAL WALL (frames 11182 – 13802 | dur 2620 | 87.3s) ─────
+const ActThree: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* 0–161 (5.4s): Three Mile Island drone cooling towers */}
+      <Sequence from={0} durationInFrames={161}>
+        <Footage src="ai_bubble/assets/footage/threemileisland_drone_news.mp4" dim={0.35} />
+        <SourceCredit text="Three Mile Island Nuclear Facility · Middletown, PA" from={10} />
+      </Sequence>
+
+      {/* 161–270 (3.6s): Archival crop: Constellation Energy press release on TMI restart */}
+      <Sequence from={161} durationInFrames={109}>
+        <ArchivalCrop src="ai_bubble/images/archival/tmi_nuclear_restart_microsoft.jpg" durationInFrames={109} />
+        <SourceCredit text="Constellation Energy Press Release · September 2024" from={5} />
+      </Sequence>
+
+      {/* 270–420 (5s): David Faber CNBC broadcast b-roll (muted to prevent voice collision) */}
+      <Sequence from={270} durationInFrames={150}>
+        <Footage src="ai_bubble/assets/footage/constellation_tmi_presser.mp4" startFrom={75} dim={0.25} />
+        <SourceCredit text="David Faber · CNBC Squawk on the Street · Nuclear Restart Agreement" from={10} />
+      </Sequence>
+
+      {/* 420–703 (9.4s): Three Mile Island reactor & Constellation deal (split into 2 dynamic cuts) */}
+      <Sequence from={420} durationInFrames={140}>
+        <ArchivalCrop src="ai_bubble/images/tmi_unit1_drone_aerial.jpg" durationInFrames={140} />
+        <SourceCredit text="Three Mile Island Unit 1 Reactor Facility · Middletown, PA" from={10} />
+      </Sequence>
+      <Sequence from={560} durationInFrames={143}>
+        <ArchivalCrop src="ai_bubble/images/constellation_deal_cnbc_graphic.jpg" durationInFrames={143} />
+        <SourceCredit text="Constellation Energy 20-Year Microsoft Power Agreement" from={10} />
+      </Sequence>
+
+      {/* 703–1115 (13.7s): NuclearGridCard motion graphic over city night grid (835MW / 800k homes) */}
+      <Sequence from={703} durationInFrames={412}>
+        <Footage src="ai_bubble/assets/footage/city_power_grid_night.mp4" dim={0.28} />
+        <NuclearGridCard />
+      </Sequence>
+
+      {/* 1115–1513 (13.3s): Big Tech energy deals (split into 3 dynamic cuts) */}
+      <Sequence from={1115} durationInFrames={135}>
+        <Footage src="ai_bubble/assets/footage/google_tpu_v5p_cluster.mp4" dim={0.25} />
+        <SourceCredit text="Google Cloud TPU Supercluster · Gigawatt-Scale Energy Footprint" from={10} />
+      </Sequence>
+      <Sequence from={1250} durationInFrames={130}>
+        <Footage src="ai_bubble/assets/footage/meta_datacenter_construction_bloomberg.mp4" dim={0.25} />
+        <SourceCredit text="Meta AI Datacenter Infrastructure · Heavy Grid Interconnects" from={10} />
+      </Sequence>
+      <Sequence from={1380} durationInFrames={133}>
+        <ArchivalCrop src="ai_bubble/images/msft_azure_cloud_server_hall.jpg" durationInFrames={133} />
+        <SourceCredit text="Hyperscale AI Cloud Server Architecture · Nuclear Energy Contracts" from={10} />
+      </Sequence>
+
+      {/* 1513–1952 (14.6s): Hyperscale power demand (2 dynamic cuts) */}
+      <Sequence from={1513} durationInFrames={220}>
+        <ArchivalCrop src="ai_bubble/images/steve_jobs_iphone_2007_keynote.jpg" durationInFrames={220} />
+        <SourceCredit text="Consumer Compute Shift vs Commercial Datacenter Grid Demands" from={10} />
+      </Sequence>
+      <Sequence from={1733} durationInFrames={219}>
+        <ArchivalCrop src="ai_bubble/images/google_tpu_v5p_liquid_racks.jpg" durationInFrames={219} />
+        <SourceCredit text="Gigawatt-Scale Infrastructure · Regional Power Grid Load" from={10} />
+      </Sequence>
+
+      {/* 1952–2120 (5.6s): Archival crop: Utility electric rate hikes in VA, TX, GA */}
+      <Sequence from={1952} durationInFrames={168}>
+        <ArchivalCrop src="ai_bubble/images/archival/utility_rate_hikes_datacenters.jpg" durationInFrames={168} />
+        <SourceCredit text="State Utility Commission Filings · Rate Hike Approvals" from={5} />
+      </Sequence>
+
+      {/* 2120–2413 (9.8s): High-voltage transformer & utility bills (split into 2 dynamic cuts) */}
+      <Sequence from={2120} durationInFrames={145}>
+        <ArchivalCrop src="ai_bubble/images/substation_transformer_close.jpg" durationInFrames={145} />
+        <SourceCredit text="High-Voltage Transmission Grid Subsidies · Ratepayer Impact" from={10} />
+      </Sequence>
+      <Sequence from={2265} durationInFrames={148}>
+        <ArchivalCrop src="ai_bubble/images/datacenter_infrastructure_cnbc_exhibit.jpg" durationInFrames={148} />
+        <SourceCredit text="Utility Rate Hike Filings · Transmission Upgrades for AI" from={10} />
+      </Sequence>
+
+      {/* 2413–2620 (6.9s): High-voltage substation + KineticCaption ('That Data Center is Already On Your Electricity Bill') */}
+      <Sequence from={2413} durationInFrames={207}>
+        <Footage src="ai_bubble/assets/footage/power_substation_grid.mp4" dim={0.25} />
+        <KineticCaption text="That Data Center is Already On Your Electricity Bill" from={0} />
+      </Sequence>
+
+      {/* Sub-booms */}
+      <SubBoom atFrame={270} />
+      <SubBoom atFrame={703} />
+      <SubBoom atFrame={1952} />
+      <SubBoom atFrame={2413} />
+
+      {/* Utility rate hike evidence card — perfectly synced to frame 1952–2413 when VA, GA, TX are narrated */}
+      {frame >= 1952 && frame < 2413 && (
+        <SpringIn from={1952}>
+          <div style={bottomCard({ maxWidth: 860 })}>
+            <p style={headText(22)}>DATA CENTERS ON YOUR ELECTRIC BILL</p>
+            <p style={{ color: WHITE, fontSize: 15, marginTop: 8, lineHeight: 1.6, textShadow: '0 1px 8px rgba(0,0,0,0.8)' }}>
+              Regulators in Virginia, Georgia, and Texas approve electric rate hikes<br />
+              Cause: Billions in regional transmission upgrades required by AI hyperscalers<br />
+              <strong style={{ color: CORAL }}>Result: Everyday consumers subsidize the AI buildout on monthly bills</strong>
+            </p>
+            <div style={sourcePill()}><DotSvg />Wall Street Journal & State Utility Commission Filings · 2024</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* Voiceover */}
+      <Audio src={staticFile('ai_bubble/audio/vo_act3_physical_wall.mp3')} volume={1.0} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── ACT IV — THE 2027 COUNTDOWN (frames 13802 – 17555 | dur 3753 | 125.1s) ────
+const ActFour: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* 0–364 (12.1s): Wall Street trading floor — bomb on balance sheets set for 2027 (2 dynamic cuts) */}
+      <Sequence from={0} durationInFrames={180}>
+        <ArchivalCrop src="ai_bubble/images/institutional_trading_floor_desks.jpg" durationInFrames={180} />
+        <SourceCredit text="Wall Street Institutional Trading Desks · Hardware Capex Risk" from={10} />
+      </Sequence>
+      <Sequence from={180} durationInFrames={184}>
+        <ArchivalCrop src="ai_bubble/images/nyse_traders_crowd.jpg" durationInFrames={184} />
+        <SourceCredit text="New York Stock Exchange · Amortization Clock Countdown" from={10} />
+      </Sequence>
+
+      {/* 364–568 (6.8s): CoreWeave loans collateralized against GPU chips */}
+      <Sequence from={364} durationInFrames={204}>
+        <Footage src="ai_bubble/assets/footage/msft_openai_circular_loop_animation.mp4" startFrom={0} dim={0.20} />
+        <SourceCredit text="CoreWeave · $7.5 Billion Debt Facility Collateralized by GPUs" from={10} />
+      </Sequence>
+
+      {/* 568–900 (11.1s): NVIDIA H100 Silicon Board — $40,000 chip purchase narrated (2 dynamic cuts) */}
+      <Sequence from={568} durationInFrames={166}>
+        <ArchivalCrop src="ai_bubble/images/nvidia_hgx_board_chassis.jpg" durationInFrames={166} />
+        <SourceCredit text="NVIDIA HGX Enterprise Compute System · $40,000 Per Board" from={10} />
+      </Sequence>
+      <Sequence from={734} durationInFrames={166}>
+        <ArchivalCrop src="ai_bubble/images/silicon_die_macro_inspection.jpg" durationInFrames={166} />
+        <SourceCredit text="Bare Silicon Die Packaging · Hundreds of Thousands Purchased" from={10} />
+      </Sequence>
+
+      {/* 900–1190 (9.7s): GPU Silicon Die — $40,000 per chip, hundreds of thousands bought (2 dynamic cuts) */}
+      <Sequence from={900} durationInFrames={145}>
+        <ArchivalCrop src="ai_bubble/images/nvidia_blackwell_silicon_die_2024.jpg" durationInFrames={145} />
+        <SourceCredit text="NVIDIA Hopper &amp; Blackwell Architecture · Capex Depreciation" from={10} />
+      </Sequence>
+      <Sequence from={1045} durationInFrames={145}>
+        <ArchivalCrop src="ai_bubble/images/nvidia_gb200_grace_blackwell_superchip.jpg" durationInFrames={145} />
+        <SourceCredit text="Next-Gen GB200 Superchip · Accelerating Replacement Cycles" from={10} />
+      </Sequence>
+
+      {/* 1190–2219 (34.3s): TheDepreciationClock over server halls & Wall Street market reaction */}
+      <Sequence from={1190} durationInFrames={260}>
+        <ArchivalCrop src="ai_bubble/images/blackwell_nvl72_liquid_rack_2024.jpg" durationInFrames={260} />
+      </Sequence>
+      <Sequence from={1450} durationInFrames={255}>
+        <ArchivalCrop src="ai_bubble/images/meta_datacenter_steel_construction.jpg" durationInFrames={255} />
+      </Sequence>
+      <Sequence from={1705} durationInFrames={170}>
+        <ArchivalCrop src="ai_bubble/images/ed_zitron_doac_interview_set.jpg" durationInFrames={170} />
+      </Sequence>
+      <Sequence from={1875} durationInFrames={170}>
+        <ArchivalCrop src="ai_bubble/images/market_depth_chart_analysis.jpg" durationInFrames={170} />
+      </Sequence>
+      <Sequence from={2045} durationInFrames={174}>
+        <ArchivalCrop src="ai_bubble/images/ibm_pc_1981_microcomputer_launch.jpg" durationInFrames={174} />
+        <SourceCredit text="40-Year Hardware Cycle Comparison · Capex vs Depreciation" from={10} />
+      </Sequence>
+      <Sequence from={1190} durationInFrames={1029}>
+        <TheDepreciationClock />
+      </Sequence>
+
+      {/* 2219–2827 (20.3s): NYSE Wall Street facade — 2027 write-down bill comes due (split into 4 sharp cuts) */}
+      <Sequence from={2219} durationInFrames={151}>
+        <ArchivalCrop src="ai_bubble/images/federal_hall_wall_street_washington.jpg" durationInFrames={151} />
+        <SourceCredit text="Federal Hall &amp; Wall Street Canyon · Debt Maturity Reckoning" from={10} />
+      </Sequence>
+      <Sequence from={2370} durationInFrames={150}>
+        <ArchivalCrop src="ai_bubble/images/bloomberg_terminal_screen_chart.jpg" durationInFrames={150} />
+        <SourceCredit text="Institutional Terminal Analytics · Balance Sheet Write-Down Cliff" from={10} />
+      </Sequence>
+      <Sequence from={2520} durationInFrames={150}>
+        <ArchivalCrop src="ai_bubble/images/coreweave_datacenter_corridor_wide.jpg" durationInFrames={150} />
+        <SourceCredit text="Institutional Bloomberg Terminal · Hardware Amortization Data" from={10} />
+      </Sequence>
+      <Sequence from={2670} durationInFrames={157}>
+        <ArchivalCrop src="ai_bubble/images/nyse_closing_bell_traders_cheering.jpg" durationInFrames={157} />
+        <SourceCredit text="New York Stock Exchange · Systemic Market Exposure Realization" from={10} />
+      </Sequence>
+
+      {/* 2827–3000 (5.8s): Archival crop: S&P 500 Mag 7 concentration */}
+      <Sequence from={2827} durationInFrames={173}>
+        <ArchivalCrop src="ai_bubble/images/archival/sp500_mag7_concentration.jpg" durationInFrames={173} />
+        <SourceCredit text="S&amp;P 500 Index Concentration Risk · 2024–2025" from={5} />
+      </Sequence>
+
+      {/* 3000–3365 (12.2s): Nasdaq & Market Exposure under pension risk card (split into 2 dynamic cuts) */}
+      <Sequence from={3000} durationInFrames={180}>
+        <ArchivalCrop src="ai_bubble/images/nasdaq_times_square_display.jpg" durationInFrames={180} />
+        <SourceCredit text="Nasdaq Marketsite · Index Capitalization Vulnerability" from={10} />
+      </Sequence>
+      <Sequence from={3180} durationInFrames={185}>
+        <ArchivalCrop src="ai_bubble/images/nvidia_vs_custom_silicon_cnbc_chart.jpg" durationInFrames={185} />
+        <SourceCredit text="Semiconductor Equity Index · Retail &amp; Pension Exposure" from={10} />
+      </Sequence>
+
+      {/* 3365–3753 (12.9s): Capex Overhang & Market Concentration (split into 2 cuts) */}
+      <Sequence from={3365} durationInFrames={185}>
+        <ArchivalCrop src="ai_bubble/images/semiconductor_stock_basket_cnbc.jpg" durationInFrames={185} />
+        <SourceCredit text="Big Tech Capex Escalation · Multi-Billion Balance Sheet Commitments" from={10} />
+      </Sequence>
+      <Sequence from={3550} durationInFrames={203}>
+        <ArchivalCrop src="ai_bubble/images/zuckerberg_emily_chang_bloomberg_set.jpg" durationInFrames={203} />
+        <SourceCredit text="Wall Street Capital Exposure · Systemic Equity Vulnerability" from={10} />
+      </Sequence>
+      <Sequence from={3648} durationInFrames={105}>
+        <KineticCaption text="When Their Stock Corrects, The Correction is Yours Too" from={0} />
+      </Sequence>
+
+      {/* Sub-booms */}
+      <SubBoom atFrame={568} />
+      <SubBoom atFrame={1190} />
+      <SubBoom atFrame={2219} />
+      <SubBoom atFrame={2827} />
+      <SubBoom atFrame={3648} />
+
+      {/* 2027 cliff card — synced to frame 2219–2827 when write-down bill is narrated */}
+      {frame >= 2219 && frame < 2827 && (
+        <SpringIn from={2219}>
+          <div style={bottomCard({ maxWidth: 860 })}>
+            <p style={headText(22)}>THE 2027 WRITE-DOWN CLIFF</p>
+            <div style={{ marginTop: 10, lineHeight: 1.7, fontSize: 15, color: WHITE, textShadow: '0 1px 8px rgba(0,0,0,0.8)' }}>
+              <div>2023 H100 Purchases → Depreciation schedule ends: <strong style={{ color: CORAL }}>2026</strong></div>
+              <div>2024 Blackwell Purchases → Depreciation schedule ends: <strong style={{ color: CORAL }}>2027</strong></div>
+              <div style={{ marginTop: 6 }}>
+                Projected corporate write-downs: <strong style={{ color: '#EF4444' }}>$300B – $500B+</strong>
+              </div>
+            </div>
+            <div style={sourcePill()}><DotSvg />Goldman Sachs Equity Analysis · Hardware Amortization Schedules</div>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* S&P 500 / pension message card — synced to frame 3000–3365 */}
+      {frame >= 3000 && frame < 3365 && (
+        <SpringIn from={3000}>
+          <div style={bottomCard({ maxWidth: 860 })}>
+            <p style={headText(24)}>Microsoft · Amazon · Google · Meta · NVIDIA</p>
+            <p style={subText(16)}>Nearly 1/3 of the entire S&amp;P 500 Index</p>
+            <p style={{ color: 'rgba(255,255,255,0.9)', fontSize: 15, marginTop: 8, lineHeight: 1.5, textShadow: '0 1px 8px rgba(0,0,0,0.8)' }}>
+              If you own an index fund, 401(k), or pension — the write-down belongs to you too.
+            </p>
+          </div>
+        </SpringIn>
+      )}
+
+      {/* Voiceover */}
+      <Audio src={staticFile('ai_bubble/audio/vo_act4_2027_countdown.mp3')} volume={1.0} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── ACT V — THE QUIET PART (frames 17555 – 19600 | dur 2045 | 68.2s) ──────────
+const ActFive: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* 0–60 (2s): Meta Headquarters Menlo Park campus intro */}
+      <Sequence from={0} durationInFrames={60}>
+        <ArchivalCrop src="ai_bubble/images/meta_1_hacker_way_menlo_park.jpg" durationInFrames={60} />
+        <LowerThird name="Mark Zuckerberg" title="Founder & CEO · Meta Platforms" accentColor="#0668E1" from={5} />
+      </Sequence>
+
+      {/* 60–120 (2s): Archival crop: Meta $65B capex guidance 2025 */}
+      <Sequence from={60} durationInFrames={60}>
+        <ArchivalCrop src="ai_bubble/images/archival/meta_65b_capex_2025.jpg" durationInFrames={60} />
+        <SourceCredit text="Meta Platforms 2025 Capex Guidance · $65 Billion" from={5} />
+      </Sequence>
+
+      {/* 120–300 (6s): Mark Zuckerberg broadcast b-roll (muted to eliminate voice collision) */}
+      <Sequence from={120} durationInFrames={180}>
+        <Footage src="ai_bubble/assets/footage/zuckerberg_bloomberg_overbuilding.mp4" startFrom={105} dim={0.25} />
+        <SourceCredit text="Mark Zuckerberg · Bloomberg Originals Interview with Emily Chang" from={10} />
+        <KineticCaption text="&ldquo;A meaningful chance companies are overbuilding.&rdquo;" from={50} />
+      </Sequence>
+
+      {/* 300–540 (8s): Meta Datacenter Buildout Broadcast — err on the side of building more */}
+      <Sequence from={300} durationInFrames={240}>
+        <Footage src="ai_bubble/assets/footage/meta_datacenter_news.mp4" dim={0.25} />
+        <SourceCredit text="Meta AI Datacenter Expansion · Broadcast Record 2024" from={10} />
+      </Sequence>
+
+      {/* 540–660 (4s): Sam Altman Senate intro */}
+      <Sequence from={540} durationInFrames={120}>
+        <ArchivalCrop src="ai_bubble/images/us_senate_judiciary_hearing_2023.jpg" durationInFrames={120} />
+        <LowerThird name="Sam Altman" title="CEO, OpenAI · Under Oath" accentColor="#10B981" from={10} />
+      </Sequence>
+
+      {/* 660–840 (6s): Sam Altman Senate testimony b-roll (muted to eliminate voice collision) */}
+      <Sequence from={660} durationInFrames={180}>
+        <Footage src="ai_bubble/assets/footage/altman_senate_cspan_2023.mp4" startFrom={0} dim={0.25} />
+        <SourceCredit text="Sam Altman · Testimony Under Oath · U.S. Senate Judiciary Subcommittee" from={10} />
+      </Sequence>
+
+      {/* 840–1100 (8.7s): Senate hearing room & committee panel (split into 2 dynamic cuts) */}
+      <Sequence from={840} durationInFrames={130}>
+        <ArchivalCrop src="ai_bubble/images/us_capitol_hearing_room_2023.jpg" durationInFrames={130} />
+        <SourceCredit text="U.S. Senate Hearing Record · Hart Senate Building" from={10} />
+      </Sequence>
+      <Sequence from={970} durationInFrames={130}>
+        <ArchivalCrop src="ai_bubble/images/senate_judiciary_panel_hearing.jpg" durationInFrames={130} />
+        <SourceCredit text="Senate Judiciary Subcommittee on Privacy &amp; Technology" from={10} />
+      </Sequence>
+
+      {/* 1100–1400 (10s): Microsoft $13B investment & OpenAI losses (split into 2 dynamic cuts) */}
+      <Sequence from={1100} durationInFrames={150}>
+        <ArchivalCrop src="ai_bubble/images/archival/msft_openai_13b_deal.jpg" durationInFrames={150} />
+        <SourceCredit text="Microsoft $13B Investment in OpenAI · Regulatory Filings" from={10} />
+      </Sequence>
+      <Sequence from={1250} durationInFrames={150}>
+        <ArchivalCrop src="ai_bubble/images/archival/the_information_openai_losses.jpg" durationInFrames={150} />
+        <SourceCredit text="OpenAI Financial Filings · Multi-Billion Operating Losses" from={10} />
+      </Sequence>
+
+      {/* 1400–1945 (18.2s): The $1 Trillion Tower (split into 3 dynamic cuts) */}
+      <Sequence from={1400} durationInFrames={180}>
+        <ArchivalCrop src="ai_bubble/images/archival/amazon_anthropic_8b_deal.jpg" durationInFrames={180} />
+        <SourceCredit text="Amazon &amp; Anthropic $8 Billion Cloud Partnership" from={10} />
+      </Sequence>
+      <Sequence from={1580} durationInFrames={180}>
+        <ArchivalCrop src="ai_bubble/images/hyperscale_gpu_supercluster_2024.jpg" durationInFrames={180} />
+        <SourceCredit text="Trillion-Dollar Global AI Infrastructure Deployment" from={10} />
+      </Sequence>
+      <Sequence from={1760} durationInFrames={185}>
+        <ArchivalCrop src="ai_bubble/images/nvidia_voyager_headquarters_2024.jpg" durationInFrames={185} />
+        <SourceCredit text="Silicon Valley Semiconductor Hub · Market Capitalization" from={10} />
+      </Sequence>
+
+      {/* 1945–2045 (3.3s): NYSE podium close + KineticCaption ('That Sentence Was Not Asked of Him. He Volunteered It.') */}
+      <Sequence from={1945} durationInFrames={100}>
+        <ArchivalCrop src="ai_bubble/images/nyse_closing_bell_podium_shot.jpg" durationInFrames={100} />
+        <KineticCaption text="That Sentence Was Not Asked of Him. He Volunteered It." from={0} />
+      </Sequence>
+
+      {/* Sub-booms */}
+      <SubBoom atFrame={120} />
+      <SubBoom atFrame={660} />
+      <SubBoom atFrame={1945} />
+
+      {/* Voiceover */}
+      <Audio src={staticFile('ai_bubble/audio/vo_act5_quiet_part.mp3')} volume={1.0} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── ACT VI — THE HANGOVER (frames 19600 – 21728 | dur 2128 | 70.9s) ───────────
+const ActSix: React.FC = () => {
+  const frame = useCurrentFrame();
+  const quoteFadeIn = interpolate(frame, [1750, 1800], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const darkOut = interpolate(frame, [1980, 2128], [0, 0.95], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* Rapid cinematic recap: Computex -> Datacenter -> Three Mile Island -> Substation -> H100 -> Ticker -> Trading Floor */}
+      <Sequence from={0} durationInFrames={240}>
+        <ArchivalCrop src="ai_bubble/images/jensen_huang_keynote_real.jpg" durationInFrames={240} />
+      </Sequence>
+      <Sequence from={240} durationInFrames={200}>
+        <Footage src="ai_bubble/assets/footage/corweave_datacenter_news.mp4" dim={0.25} />
+      </Sequence>
+      <Sequence from={440} durationInFrames={200}>
+        <ArchivalCrop src="ai_bubble/images/subsea_fiber_optic_global_cable.jpg" durationInFrames={200} />
+      </Sequence>
+      <Sequence from={640} durationInFrames={200}>
+        <ArchivalCrop src="ai_bubble/images/power_substation_500kv_transformers.jpg" durationInFrames={200} />
+      </Sequence>
+      <Sequence from={840} durationInFrames={200}>
+        <Footage src="ai_bubble/assets/footage/nvidiaH100_datacenter_rack.mp4" startFrom={30} dim={0.25} />
+      </Sequence>
+      <Sequence from={1040} durationInFrames={310}>
+        <Footage src="ai_bubble/assets/footage/nvidia_chip_stocks_cnbc.mp4" dim={0.25} />
+      </Sequence>
+      <Sequence from={1350} durationInFrames={778}>
+        <Footage src="ai_bubble/assets/footage/nyse_floor_timelapse.mp4" startFrom={400} dim={0.25 + darkOut * 0.70} />
+      </Sequence>
+
+      {/* Final Evidence Record VFX — runs from f60 to f440 during the record recap */}
+      <Sequence from={60} durationInFrames={380}>
+        <FinalEvidenceRecord />
+      </Sequence>
+
+      {/* Sub-booms */}
+      <SubBoom atFrame={60} />
+      <SubBoom atFrame={1750} />
+
+      {/* Final Covello quote re-emerges over dark trading floor at frame 1750 */}
+      {frame >= 1750 && (
+        <AbsoluteFill style={{
+          display: 'flex', alignItems: 'center', justifyContent: 'center',
+          opacity: quoteFadeIn,
+        }}>
+          <div style={{ textAlign: 'center', maxWidth: 960, padding: '0 80px' }}>
+            <p style={{
+              fontSize: 42, fontWeight: 900, color: WHITE, lineHeight: 1.35,
+              fontStyle: 'italic', textShadow: '0 4px 24px rgba(0,0,0,0.95)',
+            }}>
+              &ldquo;What $1 trillion problem is AI going to solve?&rdquo;
+            </p>
+            <p style={{ fontSize: 18, color: CORAL, marginTop: 20, fontWeight: 600, letterSpacing: '0.04em' }}>
+              — Jim Covello · Head of Global Equity Research, Goldman Sachs · Bloomberg Television
+            </p>
+          </div>
+        </AbsoluteFill>
+      )}
+
+      {/* Voiceover */}
+      <Audio src={staticFile('ai_bubble/audio/vo_act6_hangover.mp3')} volume={1.0} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── END CARD (frames 21728 – 22048 | dur 320 | 10.7s) ─────────────────────────
+const EndCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const logoOpacity = interpolate(frame, [0, 20], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY, display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column' }}>
+      <div style={{ opacity: logoOpacity, textAlign: 'center' }}>
+        <p style={{ fontSize: 56, fontWeight: 900, color: CORAL, letterSpacing: '0.08em', margin: 0 }}>
+          DREAMS UNTOLD
+        </p>
+        <p style={{ fontSize: 18, color: 'rgba(255,255,255,0.7)', marginTop: 10, letterSpacing: '0.15em', fontWeight: 600 }}>
+          INVESTIGATIVE DOCUMENTARY
+        </p>
+      </div>
+      {/* End card CTA voiceover */}
+      <Audio src={staticFile('ai_bubble/audio/vo_end_card.mp3')} volume={1.0} />
+    </AbsoluteFill>
+  );
+};
+
+// ─── MASTER MUSIC SCORE LAYER (Continuous tension score with dynamic ducking) ───
+const MasterMusicScore: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  // Unmuted speech intervals across the master timeline (global frames):
+  // 1. Cold Open (Huang & Covello): 0 to 285
+  // 2. Act I Nadella: 3013 + 120 = 3133 to 3313
+  // 3. Act I Zitron: 3013 + 3150 = 6163 to 6413
+  // 4. Act II Covello: 7622 + 520 = 8142 to 8382
+  // 5. Act III David Faber TMI: 11182 + 270 = 11452 to 11602
+  // 6. Act V Zuckerberg: 17555 + 120 = 17675 to 17855
+  // 7. Act V Altman: 17555 + 660 = 18215 to 18395
+  const UNMUTED_RANGES = [
+    [0, 285],
+    [3673, 3888],  // Satya Nadella unmuted in Act 1
+    [6458, 6704],  // Ed Zitron unmuted in Act 1
+    [8739, 9132],  // Jim Covello in Act 2 (extended full quote)
+    [12297, 12447], // David Faber in Act 3
+    [18520, 18700], // Mark Zuckerberg in Act 5
+    [19060, 19240], // Sam Altman in Act 5
+  ];
+
+  const isUnmutedSpeech = UNMUTED_RANGES.some(([start, end]) => frame >= start && frame < end);
+
+  // Smooth ducking transition: 0.08 during unmuted real voice, 0.20 during VO
+  const targetMusicVol = isUnmutedSpeech ? 0.08 : 0.20;
+
+  return (
+    <>
+      {/* High Open & Act 1 (0 – 7622f) */}
+      <Sequence from={0} durationInFrames={FRAMES.ACT1_END}>
+        <Audio src={staticFile('ai_bubble/audio/track_01_midnight_audit.mp3')} volume={targetMusicVol} loop />
+      </Sequence>
+
+      {/* Act 2 & Act 3 (7622 – 13802f) */}
+      <Sequence from={FRAMES.ACT2_START} durationInFrames={FRAMES.ACT3_END - FRAMES.ACT2_START}>
+        <Audio src={staticFile('ai_bubble/audio/track_02_analytical_ledger.mp3')} volume={targetMusicVol} loop />
+      </Sequence>
+
+      {/* Act 4 & Act 5 (13802 – 19600f) */}
+      <Sequence from={FRAMES.ACT4_START} durationInFrames={FRAMES.ACT5_END - FRAMES.ACT4_START}>
+        <Audio src={staticFile('ai_bubble/audio/documentary_tension_bed.mp3')} volume={targetMusicVol} loop />
+      </Sequence>
+
+      {/* Act 6 & Outro (19600 – 22048f) */}
+      <Sequence from={FRAMES.ACT6_START} durationInFrames={FRAMES.TOTAL - FRAMES.ACT6_START}>
+        <Audio src={staticFile('ai_bubble/audio/track_04_weight_of_evidence.mp3')} volume={targetMusicVol} loop />
+      </Sequence>
+    </>
+  );
+};
+
+// ─── MASTER COMPOSITION: AIBubbleVideo (22,048 frames @ 30fps = 12m 15s) ───────
+export const AIBubbleVideo: React.FC = () => {
+  return (
+    <AbsoluteFill style={{ backgroundColor: NAVY }}>
+      {/* Master 4-Movement Documentary Soundtrack */}
+      <MasterMusicScore />
+
+      {/* Act 0: Cold Open (0 – 420) */}
+      <Sequence from={FRAMES.COLD_OPEN_START} durationInFrames={FRAMES.COLD_OPEN_END - FRAMES.COLD_OPEN_START}>
+        <ColdOpen />
+      </Sequence>
+
+      {/* High Open (420 – 3013) */}
+      <Sequence from={FRAMES.HIGH_OPEN_START} durationInFrames={FRAMES.HIGH_OPEN_END - FRAMES.HIGH_OPEN_START}>
+        <HighOpen />
+      </Sequence>
+
+      {/* Act I: The Magic Trick (3013 – 7622) */}
+      <Sequence from={FRAMES.ACT1_START} durationInFrames={FRAMES.ACT1_END - FRAMES.ACT1_START}>
+        <ActOne />
+      </Sequence>
+
+      {/* Act II: The Whistleblowers (7622 – 11182) */}
+      <Sequence from={FRAMES.ACT2_START} durationInFrames={FRAMES.ACT2_END - FRAMES.ACT2_START}>
+        <ActTwo />
+      </Sequence>
+
+      {/* Act III: The Physical Wall (11182 – 13802) */}
+      <Sequence from={FRAMES.ACT3_START} durationInFrames={FRAMES.ACT3_END - FRAMES.ACT3_START}>
+        <ActThree />
+      </Sequence>
+
+      {/* Act IV: The 2027 Countdown (13802 – 17555) */}
+      <Sequence from={FRAMES.ACT4_START} durationInFrames={FRAMES.ACT4_END - FRAMES.ACT4_START}>
+        <ActFour />
+      </Sequence>
+
+      {/* Act V: The Quiet Part (17555 – 19600) */}
+      <Sequence from={FRAMES.ACT5_START} durationInFrames={FRAMES.ACT5_END - FRAMES.ACT5_START}>
+        <ActFive />
+      </Sequence>
+
+      {/* Act VI: The Hangover (19600 – 21728) */}
+      <Sequence from={FRAMES.ACT6_START} durationInFrames={FRAMES.ACT6_END - FRAMES.ACT6_START}>
+        <ActSix />
+      </Sequence>
+
+      {/* End Card (21728 – 22048) */}
+      <Sequence from={FRAMES.END_START} durationInFrames={FRAMES.END_END - FRAMES.END_START}>
+        <EndCard />
+      </Sequence>
+    </AbsoluteFill>
+  );
+};

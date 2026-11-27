@@ -1,0 +1,148 @@
+{
+  "fontSizes": {
+    "s1_counter": 142,
+    "s1_subtitle": 52,
+    "s2_headline": 18,
+    "s3_gw": 160,
+    "s3_homes": 72,
+    "s4_name": 14,
+    "s4_amount": 30,
+    "s5_number": 280,
+    "s5_label": 40,
+    "s6_stat": 150,
+    "s6_desc": 37
+  },
+  "colors": {
+    "gold": "#ffb800",
+    "cyan": "#00d9ff",
+    "red": "#ff3a3a",
+    "green": "#00ff9d",
+    "bg": "#060a12"
+  },
+  "visibility": {
+    "s1": {
+      "cornerLabel": true,
+      "counter": true,
+      "subtitle": true,
+      "goldLine": true
+    },
+    "s2": {
+      "highlightBox": true,
+      "annotationCard": true,
+      "underline": true
+    },
+    "s3": {
+      "gwStat": true,
+      "equalsSign": true,
+      "connectLine": true,
+      "houses": true,
+      "homesLabel": true,
+      "scrollText": true
+    },
+    "s4": {
+      "locationBadge": true,
+      "dataPanel": true
+    },
+    "s5": {
+      "preText": true,
+      "mainNumber": true,
+      "mainLabel": true,
+      "subText": true,
+      "source": true
+    },
+    "s6": {
+      "header": true,
+      "energyCol": true,
+      "waterCol": true,
+      "oppositionCol": true,
+      "sourceLine": true
+    }
+  },
+  "layout": {
+    "s4_badge_top": 60,
+    "s4_badge_left": 60,
+    "s4_panel_top": 180,
+    "s4_panel_right": 60,
+    "s4_panel_width": 420,
+    "s5_number_top": 50,
+    "s6_col_padding": 28,
+    "s6_col_gap": 30
+  },
+  "overlays": [],
+  "scene1": {
+    "cornerLabel": "GLOBAL AI INVESTMENT 2024–2026",
+    "counterMax": 650,
+    "counterUnit": "BILLION",
+    "subtitle": "Committed to AI Infrastructure"
+  },
+  "scene2": {
+    "annotationLabel": "Financial Times Warning",
+    "headline": "WILL THE AI BOOM BECOME A $9 TRILLION BUST?",
+    "sourceText": "SOURCE: Financial Times"
+  },
+  "scene3": {
+    "label": "AI DATA CENTER POWER DEMAND",
+    "gwValue": 12,
+    "gwSubtitle": "Gigawatts consumed per year",
+    "homesValue": "9 MILLION HOMES",
+    "homesSubtitle": "Powered simultaneously",
+    "scrollText": "EQUIVALENT TO THE ENTIRE POWER CONSUMPTION OF NETHERLANDS ——— SWEDEN ——— NORWAY COMBINED"
+  },
+  "scene4": {
+    "locationLabel": "DATA CENTER ALLEY — ASHBURN, VIRGINIA",
+    "companies": [
+      {
+        "name": "MICROSOFT",
+        "amount": "$80 BILLION",
+        "progress": 1
+      },
+      {
+        "name": "GOOGLE",
+        "amount": "$75 BILLION",
+        "progress": 0.94
+      },
+      {
+        "name": "AMAZON",
+        "amount": "$50 BILLION",
+        "progress": 0.63
+      },
+      {
+        "name": "META",
+        "amount": "$35 BILLION",
+        "progress": 0.44
+      }
+    ]
+  },
+  "scene5": {
+    "preText": "BUT THERE'S A PROBLEM",
+    "mainNumber": 25,
+    "mainLabel": "DATA CENTERS CANCELLED IN 2025",
+    "subText": "4× MORE THAN THE PREVIOUS YEAR",
+    "source": "SOURCE: Heatmap.news — January 2026"
+  },
+  "scene6": {
+    "header": "THE AI INFRASTRUCTURE CRISIS — 3 CRITICAL PROBLEMS",
+    "energy": {
+      "title": "ENERGY CRISIS",
+      "stat": "12 GW",
+      "desc": "Equal to 9 million homes. Grid cannot keep up.",
+      "barPercent": 85,
+      "status": "GRID STRAIN: CRITICAL"
+    },
+    "water": {
+      "title": "WATER CRISIS",
+      "stat": "¼",
+      "desc": "Of Sydney's drinking water for AI data centers",
+      "status": "WATER USE: UNSUSTAINABLE"
+    },
+    "opposition": {
+      "title": "PUBLIC OPPOSITION",
+      "stat": "61%",
+      "percent": 61,
+      "desc": "Americans oppose data centers near their homes",
+      "status": "SUPPORT: ONLY 24%"
+    },
+    "sourceLine": "SOURCES: IEA / QUINNIPIAC UNIVERSITY / UCR RESEARCH / HEATMAP.NEWS"
+  },
+  "ticker": "GLOBAL AI INVESTMENT REACHES $650 BILLION  ——  FINANCIAL TIMES WARNS OF $9 TRILLION BUST  ——  AI DATA CENTERS CONSUME 12 GW = POWER FOR 9 MILLION HOMES  ——  MICROSOFT $80B · GOOGLE $75B · AMAZON $50B · META $35B  ——  25 DATA CENTRES CANCELLED IN 2025 — 4× PREVIOUS YEAR  ——  61% OF AMERICANS OPPOSE DATA CENTERS NEAR THEIR HOMES  ——  "
+}

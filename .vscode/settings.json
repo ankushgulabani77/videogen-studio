@@ -1,0 +1,23 @@
+{
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "terminal.integrated.env.windows": {
+        "NVIDIA_API_KEY": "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",
+        "GEMINI_API_KEY": "AQ.Ab8RN6Ipghb-WQAncwj1kJ7B2y_tfVdV5jEHT0MLPxlvvUEuTQ",
+        "ELEVENLABS_API_KEY": "sk_094c39a13d00a48fb453625dfc75ac0071cebc1c79012686",
+        "PEXELS_API_KEY": "8JtL1yQwuiMOkUSlaTSnXXhNISnynOSBNUVwiF5yqtbb8PRHzFOU8Qut"
+    },
+    "editor.formatOnSave": true,
+    "editor.inlineSuggest.enabled": true,
+    "continue.enableTabAutocomplete": true,
+    "github.copilot.enable": { "*": true },
+    "geminicodeassist.enable": true,
+    "files.exclude": {
+        "node_modules": true,
+        "out": false,
+        "output": false
+    },
+    "search.exclude": {
+        "node_modules": true,
+        "package-lock.json": true
+    }
+}

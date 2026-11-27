@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "The 2026 Quantum Computing Race",
+    "channel": "TechFuture",
+    "fps": 30,
+    "width": 1920,
+    "height": 1080
+  },
+  "ticker": "QUANTUM BREAKTHROUGHS ACCELERATE AS NATIONS RACE TO 2026",
+  "scenes": [
+    {
+      "id": "scene1",
+      "durationSeconds": 7.5,
+      "background": { "type": "image", "src": "quantum_lab_bg.png" },
+      "overlayType": "center",
+      "elements": [
+        {
+          "type": "hero-stat",
+          "number": "1M",
+          "label": "QUBITS",
+          "sublabel": "Projected by 2026",
+          "color": "#00D9FF",
+          "size": 130,
+          "position": "center",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "id": "scene2",
+      "durationSeconds": 7.5,
+      "background": { "type": "image", "src": "global_map_bg.png" },
+      "overlayType": "split-right",
+      "elements": [
+        {
+          "type": "annotation",
+          "label": "KEY PLAYERS",
+          "headline": "USA, China, EU Lead",
+          "body": "Investment surpasses $50B worldwide",
+          "color": "#FFB800",
+          "top": "45%",
+          "left": 60,
+          "delay": 2,
+          "animation": "fade-up"
+        }
+      ]
+    }
+  ]
+}

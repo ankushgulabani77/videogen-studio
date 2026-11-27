@@ -1,0 +1,131 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US">
+  <voice name="en-US-GuyNeural">
+
+    <!-- SCENE 01-02: slow, mysterious -->
+    <prosody rate="-25%" pitch="-12%">
+      There's a lab in Melbourne
+      <break time="1500ms"/>
+      where something keeps dying
+      <break time="1500ms"/>
+      and coming back to life.
+      Every six months, they throw it away.
+      And every six months, they grow a new one from scratch
+      <break time="1500ms"/>
+      using someone's blood.
+      It doesn't have a heartbeat.
+      <break time="1500ms"/>
+      But it has a favorite game.
+    </prosody>
+
+    <break time="800ms"/>
+
+    <!-- SCENE 02: clinical, factual -->
+    <prosody rate="-5%" pitch="-8%">
+      It doesn't have a name. It has a number.
+      <break time="1500ms"/>
+      CL1.
+      Eight hundred thousand living human neurons, grown on a chip.
+      For months, it's been getting better at Doom.
+      So I needed to know one thing
+      <break time="1500ms"/>
+      is that learning?
+      <break time="1500ms"/>
+      Or a very expensive illusion?
+    </prosody>
+
+    <break time="800ms"/>
+
+    <!-- SCENE 03-04: authoritative, sharp on numbers -->
+    <prosody rate="+5%" pitch="-8%">
+      Your brain runs on twenty watts. Less than your fridge light.
+      Fine-tuning GPT-3 burned an estimated 1.3 gigawatt hours.
+      Silicon is brute force.
+      <break time="1500ms"/>
+      And it's running out of road.
+      Two teams — Melbourne, and Switzerland — stopped trying to fix silicon.
+      In Melbourne, you can buy one.
+      <break time="1500ms"/>
+      Thirty-five thousand dollars.
+      In Switzerland, you can rent a piece of a living human brain.
+      <break time="1500ms"/>
+      Five hundred dollars a month.
+    </prosody>
+
+    <break time="800ms"/>
+
+    <!-- SCENE 05: fast, staccato -->
+    <prosody rate="+15%" pitch="-8%">
+      Step one
+      <break time="1000ms"/>
+      blood or skin, reprogrammed to stem cells.
+      Step two
+      <break time="1000ms"/>
+      stem cells become neurons.
+      Step three
+      <break time="1000ms"/>
+      mounted on a 59-electrode array that speaks in electricity.
+    </prosody>
+
+    <break time="800ms"/>
+
+    <!-- SCENE 06: investigative, hard inflections -->
+    <prosody rate="-10%" pitch="-10%">
+      In 2022, that setup played Pong. Real physics, on a real screen.
+      It learned in under five minutes.
+      <break time="1500ms"/>
+      No training data.
+      <break time="1500ms"/>
+      No score function.
+      Nobody told it what winning even meant.
+      By last year, the same idea was running Doom.
+      Nobody has independently confirmed exactly how many of its 800,000 neurons were doing the work —
+      according to Cortical Labs' own footage, it was 200,000.
+      This isn't PR spin
+      <break time="1500ms"/>
+      it's documented.
+      A piece of a human brain is playing a first-person shooter.
+      And we still don't fully understand how.
+    </prosody>
+
+    <break time="800ms"/>
+
+    <!-- SCENE 08-09: intense, slightly breathless -->
+    <prosody rate="-20%" pitch="-14%">
+      Under a microscope, the neurons weren't just firing. They were
+      <break time="1500ms"/>
+      physically rewiring.
+      Growing new connections, restructuring their own layout to survive longer.
+      The Free Energy Principle.
+      The neurons aren't trying to win.
+      They're trying to make the game feel less chaotic
+      <break time="1500ms"/>
+      building a rough model of the world, correcting it every time they're wrong.
+    </prosody>
+
+    <break time="1200ms"/>
+
+    <!-- SCENE 10-12: philosophical, profound, maximum pauses -->
+    <prosody rate="-40%" pitch="-16%">
+      Which raises a question that used to only exist in science fiction
+      <break time="2000ms"/>
+      can something like this suffer?
+      <break time="2000ms"/>
+      Right now, you can rent living human brain tissue for $500 a month.
+      By some estimates, a million times more energy-efficient than the chip in your laptop.
+      We spent seventy years teaching silicon to imitate a brain.
+      These two teams just skipped the imitation.
+      <break time="2000ms"/>
+      So here's my real question.
+      <break time="2000ms"/>
+      Would you rent one?
+    </prosody>
+
+    <break time="1000ms"/>
+
+    <!-- OUTRO: conversational -->
+    <prosody rate="-5%" pitch="-8%">
+      Tell me in the comments below.
+    </prosody>
+
+  </voice>
+</speak>

@@ -1,0 +1,376 @@
+{
+  "title": "MacBook Pro PROLED XDR \u2014 Sentence-Matched Master with Option 2 Unmuted Hook",
+  "totalDurationSeconds": 270.47,
+  "totalDurationFrames": 8114,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "soundtrack": "macbook_pro_m5/assets/audio/master_documentary_soundtrack.mp3",
+  "scenes": [
+    {
+      "id": "scene00_hook",
+      "act": 0,
+      "actTitle": "Option 2: Official PROLED XDR Reveal (Unmuted)",
+      "type": "soundbite",
+      "speaker": "Apple Launch Narrator",
+      "audioFile": "macbook_pro_m5/assets/audio/hook01_apple_proled_unmuted.mp3",
+      "durationSec": 12.0,
+      "durationFrames": 360,
+      "globalStartFrame": 0,
+      "globalEndFrame": 360,
+      "isUnmuted": true,
+      "videoCuts": [
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/hook01_apple_proled_unmuted.mp4",
+          "startFrame": 0,
+          "durationFrames": 360,
+          "isUnmuted": true
+        }
+      ]
+    },
+    {
+      "id": "scene01",
+      "act": 1,
+      "actTitle": "The Screen That Failed & The Nostalgia Hook",
+      "type": "voiceover",
+      "speaker": "Host",
+      "audioFile": "macbook_pro_m5/assets/audio/safe_vo/vo_v5_act01.mp3",
+      "durationSec": 54.36,
+      "durationFrames": 1631,
+      "globalStartFrame": 360,
+      "globalEndFrame": 1991,
+      "isUnmuted": false,
+      "videoCuts": [
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/archival01_touch_bar_intro.mp4",
+          "startFrame": 0,
+          "durationFrames": 190
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/archival03_touch_bar_controls.mp4",
+          "startFrame": 190,
+          "durationFrames": 190
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/archival04_touch_bar_full_layout.mp4",
+          "startFrame": 380,
+          "durationFrames": 191
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/archival02_classic_glowing_logo.mp4",
+          "startFrame": 571,
+          "durationFrames": 191
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe14_lid_closing_hero_fade.mp4",
+          "startFrame": 762,
+          "durationFrames": 191
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe18_one_finger_lid_open.mp4",
+          "startFrame": 953,
+          "durationFrames": 92
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe02_apple_touch_reveal.mp4",
+          "startFrame": 1045,
+          "durationFrames": 93
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe05_glowing_logo_reveal.mp4",
+          "startFrame": 1138,
+          "durationFrames": 100
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe12_space_black_lid_macro.mp4",
+          "startFrame": 1238,
+          "durationFrames": 101
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe33_keynote_pricing_slide.mp4",
+          "startFrame": 1339,
+          "durationFrames": 161
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe35_space_black_hero_closing.mp4",
+          "startFrame": 1500,
+          "durationFrames": 131
+        }
+      ],
+      "telemetry": {
+        "component": "ApplePriceBadge",
+        "startFrame": 1350,
+        "durationFrames": 180
+      }
+    },
+    {
+      "id": "scene02",
+      "act": 2,
+      "actTitle": "The Two Inventions That Fixed Hardware",
+      "type": "voiceover",
+      "speaker": "Host",
+      "audioFile": "macbook_pro_m5/assets/audio/safe_vo/vo_v5_act02.mp3",
+      "durationSec": 64.49,
+      "durationFrames": 1935,
+      "globalStartFrame": 1991,
+      "globalEndFrame": 3926,
+      "isUnmuted": false,
+      "videoCuts": [
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe03_touch_mesh_rotation.mp4",
+          "startFrame": 0,
+          "durationFrames": 140
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe17_two_finger_pinch_zoom.mp4",
+          "startFrame": 140,
+          "durationFrames": 140
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom01_touch_experience.mp4",
+          "startFrame": 280,
+          "durationFrames": 138
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe37_newsroom_hinge_unibody_montage.mp4",
+          "startFrame": 418,
+          "durationFrames": 140
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe19_cam_spring_hinge_cutaway.mp4",
+          "startFrame": 558,
+          "durationFrames": 180
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom03_family_profile.mp4",
+          "startFrame": 738,
+          "durationFrames": 140
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe13_cnc_lid_milling_cutter.mp4",
+          "startFrame": 878,
+          "durationFrames": 140
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe38_touch_glass_stability_macro.mp4",
+          "startFrame": 1018,
+          "durationFrames": 140
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe06_unibody_cooling_vents.mp4",
+          "startFrame": 1158,
+          "durationFrames": 119
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe09_subpixel_emitter_macro.mp4",
+          "startFrame": 1277,
+          "durationFrames": 190
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe39_in_cell_touch_sensor_macro.mp4",
+          "startFrame": 1467,
+          "durationFrames": 191
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe04_tandem_oled_milkyway.mp4",
+          "startFrame": 1658,
+          "durationFrames": 142
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe08_apple_proled_keynote.mp4",
+          "startFrame": 1800,
+          "durationFrames": 135
+        }
+      ],
+      "telemetry": {
+        "component": "DualTensionHingeTelemetry",
+        "startFrame": 558,
+        "durationFrames": 300
+      }
+    },
+    {
+      "id": "scene03",
+      "act": 3,
+      "actTitle": "The Living Room vs. The Desk \u2014 Real Ergonomics",
+      "type": "voiceover",
+      "speaker": "Host",
+      "audioFile": "macbook_pro_m5/assets/audio/safe_vo/vo_v5_act03.mp3",
+      "durationSec": 40.58,
+      "durationFrames": 1218,
+      "globalStartFrame": 3926,
+      "globalEndFrame": 5144,
+      "isUnmuted": false,
+      "videoCuts": [
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe40_ergonomic_hands_desk_workstation.mp4",
+          "startFrame": 0,
+          "durationFrames": 227
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe32_touch_id_sapphire_sensor.mp4",
+          "startFrame": 227,
+          "durationFrames": 227
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe28_final_cut_pro_8k_scrub.mp4",
+          "startFrame": 454,
+          "durationFrames": 123
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe29_blender_cycles_viewport.mp4",
+          "startFrame": 577,
+          "durationFrames": 124
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom08_quicktime_touch.mp4",
+          "startFrame": 701,
+          "durationFrames": 129
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe16_touch_logic_pro_piano.mp4",
+          "startFrame": 830,
+          "durationFrames": 130
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom04_cinema_4d_touch.mp4",
+          "startFrame": 960,
+          "durationFrames": 130
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe41_newsroom_lifestyle_casual_montage.mp4",
+          "startFrame": 1090,
+          "durationFrames": 128
+        }
+      ]
+    },
+    {
+      "id": "scene04",
+      "act": 4,
+      "actTitle": "The Nostalgia Play \u2014 Glowing Logo & M5 Silicon",
+      "type": "voiceover",
+      "speaker": "Host",
+      "audioFile": "macbook_pro_m5/assets/audio/safe_vo/vo_v5_act04.mp3",
+      "durationSec": 39.24,
+      "durationFrames": 1177,
+      "globalStartFrame": 5144,
+      "globalEndFrame": 6321,
+      "isUnmuted": false,
+      "videoCuts": [
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe42_classic_aluminum_lid_nostalgia.mp4",
+          "startFrame": 0,
+          "durationFrames": 193
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe43_rear_oled_emitter_mirror_cutaway.mp4",
+          "startFrame": 193,
+          "durationFrames": 193
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe44_ambient_sensor_logo_dimming.mp4",
+          "startFrame": 386,
+          "durationFrames": 193
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe21_copper_vapor_chamber_fans.mp4",
+          "startFrame": 579,
+          "durationFrames": 149
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom05_lm_studio_ai.mp4",
+          "startFrame": 728,
+          "durationFrames": 150
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe27_terminal_70b_llm_inference.mp4",
+          "startFrame": 878,
+          "durationFrames": 150
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe26_gpu_dynamic_caching.mp4",
+          "startFrame": 1028,
+          "durationFrames": 149
+        }
+      ],
+      "telemetry": {
+        "component": "SiliconDieMatrix",
+        "startFrame": 878,
+        "durationFrames": 200
+      }
+    },
+    {
+      "id": "scene05",
+      "act": 5,
+      "actTitle": "The Viewer Reality Check \u2014 Feature or Marketing Trap?",
+      "type": "voiceover",
+      "speaker": "Host",
+      "audioFile": "macbook_pro_m5/assets/audio/safe_vo/vo_v5_act05.mp3",
+      "durationSec": 59.76,
+      "durationFrames": 1793,
+      "globalStartFrame": 6321,
+      "globalEndFrame": 8114,
+      "isUnmuted": false,
+      "videoCuts": [
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom02_family_lineup.mp4",
+          "startFrame": 0,
+          "durationFrames": 180
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/newsroom06_connectivity_ports.mp4",
+          "startFrame": 180,
+          "durationFrames": 180
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe22_space_black_unibody_edge.mp4",
+          "startFrame": 360,
+          "durationFrames": 175
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe31_thunderbolt5_ports_layout.mp4",
+          "startFrame": 535,
+          "durationFrames": 178
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe45_newsroom_pro_workflows_montage.mp4",
+          "startFrame": 713,
+          "durationFrames": 164
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe46_newsroom_display_realities_montage.mp4",
+          "startFrame": 877,
+          "durationFrames": 165
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe10_colorist_reference_studio.mp4",
+          "startFrame": 1042,
+          "durationFrames": 263
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe07_unibody_hero_flyover.mp4",
+          "startFrame": 1305,
+          "durationFrames": 135
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe47_newsroom_hero_family_montage.mp4",
+          "startFrame": 1440,
+          "durationFrames": 210
+        },
+        {
+          "clip": "macbook_pro_m5/assets/footage/subclips_safe/safe48_closing_hero_glow_fade.mp4",
+          "startFrame": 1650,
+          "durationFrames": 143
+        }
+      ],
+      "telemetry": {
+        "component": "ApplePriceTrapMatrix",
+        "startFrame": 0,
+        "durationFrames": 360
+      },
+      "endScreenFunnel": {
+        "startFrame": 1650,
+        "durationFrames": 143
+      }
+    }
+  ]
+}

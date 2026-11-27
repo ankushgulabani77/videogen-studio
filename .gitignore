@@ -1,0 +1,36 @@
+node_modules/
+build/
+dist/
+dist-electron/
+coverage/
+out/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local-only AI usage and secrets
+.local/
+.env.local
+*.secret
+
+# Heavy working media & scratch caches (stored in Google Drive instead of Git)
+public/
+scratch/
+assets/03_muse/
+assets/brand/*.jpg
+tools/video-shotcraft/
+
+# Root test & raw media outputs
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+test_*.jpg
+test_*.png

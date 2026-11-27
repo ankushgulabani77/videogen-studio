@@ -1,0 +1,342 @@
+[
+  {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.22
+  },
+  {
+    "word": "politicians",
+    "start": 0.22,
+    "end": 0.7
+  },
+  {
+    "word": "attacking",
+    "start": 0.7,
+    "end": 1.32
+  },
+  {
+    "word": "Jensen",
+    "start": 1.32,
+    "end": 1.78
+  },
+  {
+    "word": "think",
+    "start": 1.78,
+    "end": 2.18
+  },
+  {
+    "word": "he's",
+    "start": 2.18,
+    "end": 2.8
+  },
+  {
+    "word": "vulnerable",
+    "start": 2.8,
+    "end": 3.18
+  },
+  {
+    "word": "because",
+    "start": 3.18,
+    "end": 3.8
+  },
+  {
+    "word": "he's",
+    "start": 3.8,
+    "end": 4.12
+  },
+  {
+    "word": "wealthy.",
+    "start": 4.12,
+    "end": 4.5
+  },
+  {
+    "word": "They",
+    "start": 5.08,
+    "end": 5.2
+  },
+  {
+    "word": "don't",
+    "start": 5.2,
+    "end": 5.32
+  },
+  {
+    "word": "understand",
+    "start": 5.32,
+    "end": 5.7
+  },
+  {
+    "word": "where",
+    "start": 5.7,
+    "end": 5.96
+  },
+  {
+    "word": "he",
+    "start": 5.96,
+    "end": 6.1
+  },
+  {
+    "word": "came",
+    "start": 6.1,
+    "end": 6.32
+  },
+  {
+    "word": "from.",
+    "start": 6.32,
+    "end": 6.66
+  },
+  {
+    "word": "When",
+    "start": 7.18,
+    "end": 7.24
+  },
+  {
+    "word": "his",
+    "start": 7.24,
+    "end": 7.36
+  },
+  {
+    "word": "parents",
+    "start": 7.36,
+    "end": 7.66
+  },
+  {
+    "word": "sent",
+    "start": 7.66,
+    "end": 7.98
+  },
+  {
+    "word": "him",
+    "start": 7.98,
+    "end": 8.14
+  },
+  {
+    "word": "to",
+    "start": 8.14,
+    "end": 8.28
+  },
+  {
+    "word": "America",
+    "start": 8.28,
+    "end": 8.58
+  },
+  {
+    "word": "from",
+    "start": 8.58,
+    "end": 8.88
+  },
+  {
+    "word": "Taiwan,",
+    "start": 8.88,
+    "end": 9.32
+  },
+  {
+    "word": "he",
+    "start": 9.86,
+    "end": 10.0
+  },
+  {
+    "word": "was",
+    "start": 10.0,
+    "end": 10.14
+  },
+  {
+    "word": "accidentally",
+    "start": 10.14,
+    "end": 10.58
+  },
+  {
+    "word": "enrolled",
+    "start": 10.58,
+    "end": 11.26
+  },
+  {
+    "word": "in",
+    "start": 11.26,
+    "end": 11.62
+  },
+  {
+    "word": "a",
+    "start": 11.62,
+    "end": 11.7
+  },
+  {
+    "word": "Kentucky",
+    "start": 11.7,
+    "end": 12.0
+  },
+  {
+    "word": "reform",
+    "start": 12.0,
+    "end": 12.5
+  },
+  {
+    "word": "school",
+    "start": 12.5,
+    "end": 13.0
+  },
+  {
+    "word": "for",
+    "start": 13.0,
+    "end": 13.32
+  },
+  {
+    "word": "delinquent",
+    "start": 13.32,
+    "end": 13.7
+  },
+  {
+    "word": "teenagers.",
+    "start": 13.7,
+    "end": 14.2
+  },
+  {
+    "word": "He",
+    "start": 14.78,
+    "end": 14.96
+  },
+  {
+    "word": "was",
+    "start": 14.96,
+    "end": 15.08
+  },
+  {
+    "word": "forced",
+    "start": 15.08,
+    "end": 15.26
+  },
+  {
+    "word": "to",
+    "start": 15.26,
+    "end": 15.46
+  },
+  {
+    "word": "clean",
+    "start": 15.46,
+    "end": 15.68
+  },
+  {
+    "word": "tobacco",
+    "start": 15.68,
+    "end": 16.06
+  },
+  {
+    "word": "fields",
+    "start": 16.06,
+    "end": 16.68
+  },
+  {
+    "word": "every",
+    "start": 16.68,
+    "end": 17.28
+  },
+  {
+    "word": "morning.",
+    "start": 17.28,
+    "end": 17.62
+  },
+  {
+    "word": "He",
+    "start": 18.04,
+    "end": 18.2
+  },
+  {
+    "word": "was",
+    "start": 18.2,
+    "end": 18.34
+  },
+  {
+    "word": "bullied",
+    "start": 18.34,
+    "end": 18.7
+  },
+  {
+    "word": "relentlessly.",
+    "start": 18.7,
+    "end": 19.44
+  },
+  {
+    "word": "At",
+    "start": 19.94,
+    "end": 20.06
+  },
+  {
+    "word": "15,",
+    "start": 20.06,
+    "end": 20.42
+  },
+  {
+    "word": "he",
+    "start": 20.84,
+    "end": 20.94
+  },
+  {
+    "word": "got",
+    "start": 20.94,
+    "end": 21.06
+  },
+  {
+    "word": "his",
+    "start": 21.06,
+    "end": 21.18
+  },
+  {
+    "word": "first",
+    "start": 21.18,
+    "end": 21.4
+  },
+  {
+    "word": "job",
+    "start": 21.4,
+    "end": 21.64
+  },
+  {
+    "word": "at",
+    "start": 21.64,
+    "end": 21.78
+  },
+  {
+    "word": "Denny's.",
+    "start": 21.78,
+    "end": 22.22
+  },
+  {
+    "word": "He",
+    "start": 22.64,
+    "end": 22.74
+  },
+  {
+    "word": "washed",
+    "start": 22.74,
+    "end": 23.02
+  },
+  {
+    "word": "dishes,",
+    "start": 23.02,
+    "end": 23.54
+  },
+  {
+    "word": "bus",
+    "start": 23.54,
+    "end": 24.16
+  },
+  {
+    "word": "tables,",
+    "start": 24.16,
+    "end": 24.58
+  },
+  {
+    "word": "and",
+    "start": 24.96,
+    "end": 25.22
+  },
+  {
+    "word": "clean",
+    "start": 25.22,
+    "end": 25.46
+  },
+  {
+    "word": "bathrooms.",
+    "start": 25.46,
+    "end": 25.92
+  }
+]

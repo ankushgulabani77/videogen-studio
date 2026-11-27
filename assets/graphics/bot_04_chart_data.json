@@ -1,0 +1,20 @@
+{
+  "title": "Automated vs Human Web Traffic",
+  "source": "Thales / Imperva Bad Bot Report",
+  "years": [
+    2024,
+    2025
+  ],
+  "bot_pct": [
+    51,
+    53
+  ],
+  "human_pct": [
+    49,
+    47
+  ],
+  "colors": {
+    "bot": "#DC2626",
+    "human": "#16A34A"
+  }
+}

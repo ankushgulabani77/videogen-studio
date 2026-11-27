@@ -1,0 +1,602 @@
+{
+  "acts": [
+    {
+      "act_num": 1,
+      "name": "Act 1: The Manhattan Paradox",
+      "global_start": 0,
+      "items": [
+        {
+          "type": "vo",
+          "id": "vo_v2_01_hook_studio",
+          "file": "vo_v2_01_hook_studio.mp3",
+          "dur": 328,
+          "clip": "atomic_archive_blast_wave.mp4",
+          "global_start": 0,
+          "global_end": 328,
+          "scene_start": 0,
+          "scene_end": 328
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 328,
+          "global_end": 340,
+          "scene_start": 328,
+          "scene_end": 340
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_02_gates_credibility",
+          "file": "vo_v2_02_gates_credibility.mp3",
+          "dur": 317,
+          "clip": "gates_studio_wide_intro.mp4",
+          "global_start": 340,
+          "global_end": 657,
+          "scene_start": 340,
+          "scene_end": 657
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 657,
+          "global_end": 669,
+          "scene_start": 657,
+          "scene_end": 669
+        },
+        {
+          "type": "speech",
+          "id": "speech_1",
+          "file": "gates_hook_speech.mp4",
+          "dur": 675,
+          "clip": "gates_hook_speech.mp4",
+          "global_start": 669,
+          "global_end": 1344,
+          "scene_start": 669,
+          "scene_end": 1344
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 1344,
+          "global_end": 1360,
+          "scene_start": 1344,
+          "scene_end": 1360
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_03_the_warning",
+          "file": "vo_v2_03_the_warning.mp3",
+          "dur": 237,
+          "clip": "senate_ai_committee_hawley.mp4",
+          "global_start": 1360,
+          "global_end": 1597,
+          "scene_start": 1360,
+          "scene_end": 1597
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 1597,
+          "global_end": 1609,
+          "scene_start": 1597,
+          "scene_end": 1609
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_04_nuclear_comparison",
+          "file": "vo_v2_04_nuclear_comparison.mp3",
+          "dur": 497,
+          "clip": "cspan_senate_blumenthal.mp4",
+          "global_start": 1609,
+          "global_end": 2106,
+          "scene_start": 1609,
+          "scene_end": 2106
+        },
+        {
+          "type": "pause",
+          "dur": 20,
+          "global_start": 2106,
+          "global_end": 2126,
+          "scene_start": 2106,
+          "scene_end": 2126
+        }
+      ],
+      "global_end": 2126,
+      "dur": 2126
+    },
+    {
+      "act_num": 2,
+      "name": "Act 2: The Atomic Shadow",
+      "global_start": 2126,
+      "items": [
+        {
+          "type": "vo",
+          "id": "vo_v2_05_atomic_shadow",
+          "file": "vo_v2_05_atomic_shadow.mp3",
+          "dur": 195,
+          "clip": "bloomberg_space_grid_lights.mp4",
+          "global_start": 2126,
+          "global_end": 2321,
+          "scene_start": 0,
+          "scene_end": 195
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 2321,
+          "global_end": 2333,
+          "scene_start": 195,
+          "scene_end": 207
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_06_uranium_centrifuges",
+          "file": "vo_v2_06_uranium_centrifuges.mp3",
+          "dur": 259,
+          "clip": "afp_uranium_centrifuges.mp4",
+          "global_start": 2333,
+          "global_end": 2592,
+          "scene_start": 207,
+          "scene_end": 466
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 2592,
+          "global_end": 2604,
+          "scene_start": 466,
+          "scene_end": 478
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_07_satellites_iaea",
+          "file": "vo_v2_07_satellites_iaea.mp3",
+          "dur": 436,
+          "clip": "bloomberg_grid_high_voltage_datacenter.mp4",
+          "global_start": 2604,
+          "global_end": 3040,
+          "scene_start": 478,
+          "scene_end": 914
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 3040,
+          "global_end": 3052,
+          "scene_start": 914,
+          "scene_end": 926
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_08_only_nine_nations",
+          "file": "vo_v2_08_only_nine_nations.mp3",
+          "dur": 415,
+          "clip": "bloomberg_satellite_nuclear_complex.mp4",
+          "global_start": 3052,
+          "global_end": 3467,
+          "scene_start": 926,
+          "scene_end": 1341
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 3467,
+          "global_end": 3479,
+          "scene_start": 1341,
+          "scene_end": 1353
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_09_ai_inverts_physics",
+          "file": "vo_v2_09_ai_inverts_physics.mp3",
+          "dur": 368,
+          "clip": "cleanroom_silicon_wafer_robot.mp4",
+          "global_start": 3479,
+          "global_end": 3847,
+          "scene_start": 1353,
+          "scene_end": 1721
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 3847,
+          "global_end": 3859,
+          "scene_start": 1721,
+          "scene_end": 1733
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_10_speed_of_software",
+          "file": "vo_v2_10_speed_of_software.mp3",
+          "dur": 370,
+          "clip": "terminal_code_download_cli.mp4",
+          "global_start": 3859,
+          "global_end": 4229,
+          "scene_start": 1733,
+          "scene_end": 2103
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 4229,
+          "global_end": 4245,
+          "scene_start": 2103,
+          "scene_end": 2119
+        }
+      ],
+      "global_end": 4245,
+      "dur": 2119
+    },
+    {
+      "act_num": 3,
+      "name": "Act 3: Threshold One \u2014 The Electric Grid",
+      "global_start": 4245,
+      "items": [
+        {
+          "type": "vo",
+          "id": "vo_v2_11_threshold_one_grid",
+          "file": "vo_v2_11_threshold_one_grid.mp3",
+          "dur": 246,
+          "clip": "bloomberg_grid_pylons.mp4",
+          "global_start": 4245,
+          "global_end": 4491,
+          "scene_start": 0,
+          "scene_end": 246
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 4491,
+          "global_end": 4503,
+          "scene_start": 246,
+          "scene_end": 258
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_12_legacy_code",
+          "file": "vo_v2_12_legacy_code.mp3",
+          "dur": 562,
+          "clip": "bloomberg_grid_turbines.mp4",
+          "global_start": 4503,
+          "global_end": 5065,
+          "scene_start": 258,
+          "scene_end": 820
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 5065,
+          "global_end": 5081,
+          "scene_start": 820,
+          "scene_end": 836
+        },
+        {
+          "type": "speech",
+          "id": "speech_2",
+          "file": "gates_code_exploit.mp4",
+          "dur": 684,
+          "clip": "gates_code_exploit.mp4",
+          "global_start": 5081,
+          "global_end": 5765,
+          "scene_start": 836,
+          "scene_end": 1520
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 5765,
+          "global_end": 5781,
+          "scene_start": 1520,
+          "scene_end": 1536
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_13_the_inversion",
+          "file": "vo_v2_13_the_inversion.mp3",
+          "dur": 235,
+          "clip": "bloomberg_grid_transmission_workers.mp4",
+          "global_start": 5781,
+          "global_end": 6016,
+          "scene_start": 1536,
+          "scene_end": 1771
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 6016,
+          "global_end": 6028,
+          "scene_start": 1771,
+          "scene_end": 1783
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_14_hospital_water_failure",
+          "file": "vo_v2_14_hospital_water_failure.mp3",
+          "dur": 385,
+          "clip": "municipal_water_pumps.mp4",
+          "global_start": 6028,
+          "global_end": 6413,
+          "scene_start": 1783,
+          "scene_end": 2168
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 6413,
+          "global_end": 6425,
+          "scene_start": 2168,
+          "scene_end": 2180
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_15_no_missile_needed",
+          "file": "vo_v2_15_no_missile_needed.mp3",
+          "dur": 316,
+          "clip": "bloomberg_grid_datacenter_clean.mp4",
+          "global_start": 6425,
+          "global_end": 6741,
+          "scene_start": 2180,
+          "scene_end": 2496
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 6741,
+          "global_end": 6757,
+          "scene_start": 2496,
+          "scene_end": 2512
+        }
+      ],
+      "global_end": 6757,
+      "dur": 2512
+    },
+    {
+      "act_num": 4,
+      "name": "Act 4: Threshold Two \u2014 The Desktop Pathogen",
+      "global_start": 6757,
+      "items": [
+        {
+          "type": "vo",
+          "id": "vo_v2_16_threshold_two_bio",
+          "file": "vo_v2_16_threshold_two_bio.mp3",
+          "dur": 183,
+          "clip": "bsl4_positive_pressure_suits.mp4",
+          "global_start": 6757,
+          "global_end": 6940,
+          "scene_start": 0,
+          "scene_end": 183
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 6940,
+          "global_end": 6952,
+          "scene_start": 183,
+          "scene_end": 195
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_17_historical_bioweapons",
+          "file": "vo_v2_17_historical_bioweapons.mp3",
+          "dur": 521,
+          "clip": "bsl4_neidl_airlock_corridor.mp4",
+          "global_start": 6952,
+          "global_end": 7473,
+          "scene_start": 195,
+          "scene_end": 716
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 7473,
+          "global_end": 7485,
+          "scene_start": 716,
+          "scene_end": 728
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_18_dna_printers",
+          "file": "vo_v2_18_dna_printers.mp3",
+          "dur": 173,
+          "clip": "automated_dna_synthesis_robot.mp4",
+          "global_start": 7485,
+          "global_end": 7658,
+          "scene_start": 728,
+          "scene_end": 901
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 7658,
+          "global_end": 7674,
+          "scene_start": 901,
+          "scene_end": 917
+        },
+        {
+          "type": "speech",
+          "id": "speech_3",
+          "file": "gates_bioweapon_small_group.mp4",
+          "dur": 990,
+          "clip": "gates_bioweapon_small_group.mp4",
+          "global_start": 7674,
+          "global_end": 8664,
+          "scene_start": 917,
+          "scene_end": 1907
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 8664,
+          "global_end": 8680,
+          "scene_start": 1907,
+          "scene_end": 1923
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_19_evasive_pathogens",
+          "file": "vo_v2_19_evasive_pathogens.mp3",
+          "dur": 433,
+          "clip": "ginkgo_bioworks_robotic_foundry.mp4",
+          "global_start": 8680,
+          "global_end": 9113,
+          "scene_start": 1923,
+          "scene_end": 2356
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 9113,
+          "global_end": 9125,
+          "scene_start": 2356,
+          "scene_end": 2368
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_20_small_groups",
+          "file": "vo_v2_20_small_groups.mp3",
+          "dur": 288,
+          "clip": "ginkgo_autonomous_dna_robot.mp4",
+          "global_start": 9125,
+          "global_end": 9413,
+          "scene_start": 2368,
+          "scene_end": 2656
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 9413,
+          "global_end": 9429,
+          "scene_start": 2656,
+          "scene_end": 2672
+        }
+      ],
+      "global_end": 9429,
+      "dur": 2672
+    },
+    {
+      "act_num": 5,
+      "name": "Act 5: The Oppenheimer Parallel & The Silence",
+      "global_start": 9429,
+      "items": [
+        {
+          "type": "vo",
+          "id": "vo_v2_21_oppenheimer_parallel",
+          "file": "vo_v2_21_oppenheimer_parallel.mp3",
+          "dur": 302,
+          "clip": "oppenheimer_1965_interview.mp4",
+          "global_start": 9429,
+          "global_end": 9731,
+          "scene_start": 0,
+          "scene_end": 302
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 9731,
+          "global_end": 9743,
+          "scene_start": 302,
+          "scene_end": 314
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_22_treaties_mandated",
+          "file": "vo_v2_22_treaties_mandated.mp3",
+          "dur": 375,
+          "clip": "un_general_assembly_hall.mp4",
+          "global_start": 9743,
+          "global_end": 10118,
+          "scene_start": 314,
+          "scene_end": 689
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 10118,
+          "global_end": 10130,
+          "scene_start": 689,
+          "scene_end": 701
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_23_complete_silence",
+          "file": "vo_v2_23_complete_silence.mp3",
+          "dur": 258,
+          "clip": "whitehouse_ai_summit.mp4",
+          "global_start": 10130,
+          "global_end": 10388,
+          "scene_start": 701,
+          "scene_end": 959
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 10388,
+          "global_end": 10404,
+          "scene_start": 959,
+          "scene_end": 975
+        },
+        {
+          "type": "speech",
+          "id": "speech_4",
+          "file": "gates_unmuted_safety_fda.mp4",
+          "dur": 570,
+          "clip": "gates_unmuted_safety_fda.mp4",
+          "global_start": 10404,
+          "global_end": 10974,
+          "scene_start": 975,
+          "scene_end": 1545
+        },
+        {
+          "type": "pause",
+          "dur": 16,
+          "global_start": 10974,
+          "global_end": 10990,
+          "scene_start": 1545,
+          "scene_end": 1561
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_24_trillion_dollar_race",
+          "file": "vo_v2_24_trillion_dollar_race.mp3",
+          "dur": 395,
+          "clip": "bloomberg_city_grid_sunset_lights.mp4",
+          "global_start": 10990,
+          "global_end": 11385,
+          "scene_start": 1561,
+          "scene_end": 1956
+        },
+        {
+          "type": "pause",
+          "dur": 12,
+          "global_start": 11385,
+          "global_end": 11397,
+          "scene_start": 1956,
+          "scene_end": 1968
+        },
+        {
+          "type": "vo",
+          "id": "vo_v2_25_closing_question",
+          "file": "vo_v2_25_closing_question.mp3",
+          "dur": 561,
+          "clip": "nasa_earth_night_orbit.mp4",
+          "global_start": 11397,
+          "global_end": 11958,
+          "scene_start": 1968,
+          "scene_end": 2529
+        },
+        {
+          "type": "pause",
+          "dur": 30,
+          "global_start": 11958,
+          "global_end": 11988,
+          "scene_start": 2529,
+          "scene_end": 2559
+        }
+      ],
+      "global_end": 11988,
+      "dur": 2559
+    }
+  ],
+  "total_frames": 11988,
+  "total_seconds": 399.6
+}

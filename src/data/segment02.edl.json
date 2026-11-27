@@ -1,0 +1,232 @@
+{
+  "id": "segment02",
+  "voFile": "assets/minute02/vo_minute02.wav",
+  "musicFile": "assets/audio/music_scene02_discovery.mp3",
+  "totalDurationInFrames": 1882,
+  "beats": [
+    {
+      "id": "beat1_scale",
+      "start": 0,
+      "durationInFrames": 515,
+      "videoCuts": [
+        {
+          "id": "v1",
+          "video": "assets/broll/m2_005_data_center_servers.mp4",
+          "start": 0,
+          "durationInFrames": 206,
+          "direction": "left",
+          "intensity": 0.05
+        },
+        {
+          "id": "v2",
+          "video": "assets/broll/m2_019_india_hospital_exterior.mp4",
+          "start": 206,
+          "durationInFrames": 154,
+          "direction": "right",
+          "intensity": 0.05
+        },
+        {
+          "id": "v3",
+          "video": "assets/broll/m2_022_india_city_aerial.mp4",
+          "start": 360,
+          "durationInFrames": 155,
+          "direction": "left",
+          "intensity": 0.05
+        }
+      ],
+      "overlay": {
+        "type": "splitScreenDuel",
+        "leftLabel": "STANDARD CARE",
+        "rightLabel": "AI PREDICTION",
+        "leftTarget": 40,
+        "rightTarget": 40,
+        "leftGrowStart": 30,
+        "leftGrowEnd": 90,
+        "rightGrowStart": 150,
+        "rightGrowEnd": 210,
+        "snapAtFrame": 286,
+        "snapToValue": 80,
+        "durationInFrames": 515,
+        "leftVideoCuts": [
+          {
+            "video": "assets/broll/m2_005_data_center_servers.mp4",
+            "start": 0,
+            "durationInFrames": 515,
+            "direction": "left",
+            "intensity": 0.05
+          }
+        ],
+        "rightVideoCuts": [
+          {
+            "video": "assets/broll/m2_019_india_hospital_exterior.mp4",
+            "start": 0,
+            "durationInFrames": 515,
+            "direction": "right",
+            "intensity": 0.05
+          }
+        ]
+      },
+      "proof": {
+        "imgPath": "assets/papers/m2_proof_ncrp_india.png",
+        "citation": "GLOBOCAN / NCRP India (2024)",
+        "highlightTopPct": 75,
+        "showAt": 286,
+        "holdFrames": 120,
+        "side": "right"
+      },
+      "gradeFilter": "saturate(0.8) contrast(1.1) brightness(0.9)"
+    },
+    {
+      "id": "beat2_symptoms",
+      "start": 515,
+      "durationInFrames": 384,
+      "videoCuts": [
+        {
+          "id": "v4",
+          "video": "assets/broll/m2_020_india_clinic_waiting.mp4",
+          "start": 0,
+          "durationInFrames": 192,
+          "direction": "up",
+          "intensity": 0.03
+        },
+        {
+          "id": "v5",
+          "video": "assets/broll/m2_021_india_doctor_consult.mp4",
+          "start": 192,
+          "durationInFrames": 192,
+          "direction": "down",
+          "intensity": 0.03
+        }
+      ],
+      "overlay": {
+        "type": "kineticType",
+        "leadIn": "The early symptoms?",
+        "leadInAt": 0,
+        "question": "Has anyone in your family ever had symptoms they kept ignoring?",
+        "questionAt": 268,
+        "wordStagger": 8
+      },
+      "gradeFilter": "sepia(0.2) contrast(1.1) brightness(0.8)"
+    },
+    {
+      "id": "beat3_direct",
+      "start": 899,
+      "durationInFrames": 269,
+      "videoCuts": [
+        {
+          "id": "v6",
+          "video": "assets/broll/m2_012_patient_hand_closeup.mp4",
+          "start": 0,
+          "durationInFrames": 269,
+          "direction": "none",
+          "intensity": 0
+        }
+      ],
+      "overlay": {
+        "type": "montageConvergence",
+        "cells": [
+          {
+            "video": "assets/broll/m2_019_india_hospital_exterior.mp4",
+            "gridPos": "tl",
+            "direction": "static",
+            "intensity": 0
+          },
+          {
+            "video": "assets/broll/m2_020_india_clinic_waiting.mp4",
+            "gridPos": "tr",
+            "direction": "static",
+            "intensity": 0
+          },
+          {
+            "video": "assets/broll/m2_021_india_doctor_consult.mp4",
+            "gridPos": "bl",
+            "direction": "static",
+            "intensity": 0
+          },
+          {
+            "video": "assets/broll/m2_012_patient_hand_closeup.mp4",
+            "gridPos": "br",
+            "direction": "zoom-in",
+            "intensity": 0.05
+          }
+        ],
+        "heroPos": "br",
+        "durationInFrames": 269,
+        "collapseStart": 161,
+        "collapseEnd": 242,
+        "counterValue": 22982,
+        "counterStart": 30,
+        "counterDuration": 90,
+        "labelStates": [
+          {
+            "triggerFrame": 0,
+            "label": "DIAGNOSED",
+            "underline": false
+          },
+          {
+            "triggerFrame": 107,
+            "label": "MISDIAGNOSED",
+            "underline": true
+          }
+        ],
+        "finalSnapFrame": 215,
+        "finalValue": "80%",
+        "finalLabel": "LATE STAGE DISCOVERY",
+        "finalCitation": "Indian Council of Medical Research (2024)"
+      },
+      "chapterTitle": {
+        "number": "02",
+        "title": "THE REALITY"
+      },
+      "gradeFilter": "saturate(0.7) contrast(1.2) brightness(0.7)"
+    },
+    {
+      "id": "beat4_redmod",
+      "start": 1168,
+      "durationInFrames": 714,
+      "videoCuts": [
+        {
+          "id": "v7",
+          "video": "assets/broll/m2_001_lab_researcher_wide.mp4",
+          "start": 0,
+          "durationInFrames": 235,
+          "direction": "left",
+          "intensity": 0.05
+        },
+        {
+          "id": "v8",
+          "video": "assets/broll/m2_024_india_ct_scanner.mp4",
+          "start": 235,
+          "durationInFrames": 235,
+          "direction": "right",
+          "intensity": 0.05
+        },
+        {
+          "id": "v9",
+          "video": "assets/broll/m2_023_india_lab_tech.mp4",
+          "start": 471,
+          "durationInFrames": 243,
+          "direction": "up",
+          "intensity": 0.05
+        }
+      ],
+      "overlay": {
+        "type": "glassRadar",
+        "title": "AI DETECTION",
+        "citation": "Tata Memorial & AIIMS Deployments",
+        "startLabel": "TUMOR SCANNED",
+        "endLabel": "AI PREDICTION",
+        "panelHeightPct": 65
+      },
+      "proof": {
+        "imgPath": "assets/papers/m2_proof_tata_ai.png",
+        "citation": "Times of India (2025)",
+        "highlightTopPct": 60,
+        "showAt": 687,
+        "holdFrames": 90,
+        "side": "center"
+      },
+      "gradeFilter": "saturate(0.9) contrast(1.1) brightness(1.1)"
+    }
+  ]
+}

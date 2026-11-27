@@ -1,0 +1,357 @@
+[
+  {
+    "word": "He\u2019s",
+    "start": 0.0,
+    "end": 0.295
+  },
+  {
+    "word": "right.",
+    "start": 0.295,
+    "end": 0.738
+  },
+  {
+    "word": "They",
+    "start": 0.738,
+    "end": 1.034
+  },
+  {
+    "word": "don\u2019t",
+    "start": 1.034,
+    "end": 1.403
+  },
+  {
+    "word": "buy",
+    "start": 1.403,
+    "end": 1.624
+  },
+  {
+    "word": "Nvidia",
+    "start": 1.624,
+    "end": 2.067
+  },
+  {
+    "word": "because",
+    "start": 2.067,
+    "end": 2.584
+  },
+  {
+    "word": "they\u2019re",
+    "start": 2.584,
+    "end": 3.101
+  },
+  {
+    "word": "trapped.",
+    "start": 3.101,
+    "end": 3.691
+  },
+  {
+    "word": "They",
+    "start": 3.691,
+    "end": 3.987
+  },
+  {
+    "word": "buy",
+    "start": 3.987,
+    "end": 4.208
+  },
+  {
+    "word": "Nvidia",
+    "start": 4.208,
+    "end": 4.651
+  },
+  {
+    "word": "because",
+    "start": 4.651,
+    "end": 5.168
+  },
+  {
+    "word": "it\u2019s",
+    "start": 5.168,
+    "end": 5.463
+  },
+  {
+    "word": "cheaper.",
+    "start": 5.463,
+    "end": 6.054
+  },
+  {
+    "word": "Anyone",
+    "start": 6.054,
+    "end": 6.497
+  },
+  {
+    "word": "can",
+    "start": 6.497,
+    "end": 6.718
+  },
+  {
+    "word": "print",
+    "start": 6.718,
+    "end": 7.087
+  },
+  {
+    "word": "silicon.",
+    "start": 7.087,
+    "end": 7.678
+  },
+  {
+    "word": "But",
+    "start": 7.678,
+    "end": 7.9
+  },
+  {
+    "word": "Nvidia",
+    "start": 7.9,
+    "end": 8.342
+  },
+  {
+    "word": "spent",
+    "start": 8.342,
+    "end": 8.712
+  },
+  {
+    "word": "eighteen",
+    "start": 8.712,
+    "end": 9.302
+  },
+  {
+    "word": "years",
+    "start": 9.302,
+    "end": 9.671
+  },
+  {
+    "word": "writing",
+    "start": 9.671,
+    "end": 10.188
+  },
+  {
+    "word": "software.",
+    "start": 10.188,
+    "end": 10.853
+  },
+  {
+    "word": "Five",
+    "start": 10.853,
+    "end": 11.148
+  },
+  {
+    "word": "million",
+    "start": 11.148,
+    "end": 11.665
+  },
+  {
+    "word": "developers",
+    "start": 11.665,
+    "end": 12.403
+  },
+  {
+    "word": "write",
+    "start": 12.403,
+    "end": 12.772
+  },
+  {
+    "word": "CUDA",
+    "start": 12.772,
+    "end": 13.067
+  },
+  {
+    "word": "code",
+    "start": 13.067,
+    "end": 13.363
+  },
+  {
+    "word": "because",
+    "start": 13.363,
+    "end": 13.88
+  },
+  {
+    "word": "it",
+    "start": 13.88,
+    "end": 14.027
+  },
+  {
+    "word": "runs",
+    "start": 14.027,
+    "end": 14.323
+  },
+  {
+    "word": "everywhere.",
+    "start": 14.323,
+    "end": 15.135
+  },
+  {
+    "word": "If",
+    "start": 15.135,
+    "end": 15.282
+  },
+  {
+    "word": "a",
+    "start": 15.282,
+    "end": 15.356
+  },
+  {
+    "word": "cloud",
+    "start": 15.356,
+    "end": 15.725
+  },
+  {
+    "word": "provider",
+    "start": 15.725,
+    "end": 16.316
+  },
+  {
+    "word": "buys",
+    "start": 16.316,
+    "end": 16.611
+  },
+  {
+    "word": "an",
+    "start": 16.611,
+    "end": 16.759
+  },
+  {
+    "word": "alternative",
+    "start": 16.759,
+    "end": 17.571
+  },
+  {
+    "word": "chip,",
+    "start": 17.571,
+    "end": 17.94
+  },
+  {
+    "word": "their",
+    "start": 17.94,
+    "end": 18.309
+  },
+  {
+    "word": "engineering",
+    "start": 18.309,
+    "end": 19.121
+  },
+  {
+    "word": "costs",
+    "start": 19.121,
+    "end": 19.49
+  },
+  {
+    "word": "quadruple",
+    "start": 19.49,
+    "end": 20.155
+  },
+  {
+    "word": "trying",
+    "start": 20.155,
+    "end": 20.598
+  },
+  {
+    "word": "to",
+    "start": 20.598,
+    "end": 20.746
+  },
+  {
+    "word": "get",
+    "start": 20.746,
+    "end": 20.967
+  },
+  {
+    "word": "basic",
+    "start": 20.967,
+    "end": 21.336
+  },
+  {
+    "word": "PyTorch",
+    "start": 21.336,
+    "end": 21.853
+  },
+  {
+    "word": "models",
+    "start": 21.853,
+    "end": 22.296
+  },
+  {
+    "word": "to",
+    "start": 22.296,
+    "end": 22.444
+  },
+  {
+    "word": "compile.",
+    "start": 22.444,
+    "end": 23.034
+  },
+  {
+    "word": "Nvidia",
+    "start": 23.034,
+    "end": 23.477
+  },
+  {
+    "word": "isn't",
+    "start": 23.477,
+    "end": 23.846
+  },
+  {
+    "word": "a",
+    "start": 23.846,
+    "end": 23.92
+  },
+  {
+    "word": "hardware",
+    "start": 23.92,
+    "end": 24.511
+  },
+  {
+    "word": "company.",
+    "start": 24.511,
+    "end": 25.101
+  },
+  {
+    "word": "It's",
+    "start": 25.101,
+    "end": 25.397
+  },
+  {
+    "word": "a",
+    "start": 25.397,
+    "end": 25.47
+  },
+  {
+    "word": "software",
+    "start": 25.47,
+    "end": 26.061
+  },
+  {
+    "word": "ecosystem",
+    "start": 26.061,
+    "end": 26.726
+  },
+  {
+    "word": "wrapped",
+    "start": 26.726,
+    "end": 27.242
+  },
+  {
+    "word": "in",
+    "start": 27.242,
+    "end": 27.39
+  },
+  {
+    "word": "copper",
+    "start": 27.39,
+    "end": 27.833
+  },
+  {
+    "word": "and",
+    "start": 27.833,
+    "end": 28.054
+  },
+  {
+    "word": "liquid",
+    "start": 28.054,
+    "end": 28.497
+  },
+  {
+    "word": "cooling.",
+    "start": 28.497,
+    "end": 29.088
+  }
+]

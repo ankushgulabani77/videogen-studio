@@ -1,0 +1,29 @@
+{
+    "folders": [
+        {
+            "path": "C:\\Users\\dell\\Downloads\\videogen-studio",
+            "name": "VideoGen Studio"
+        }
+    ],
+    "settings": {
+        "terminal.integrated.cwd": "C:\\Users\\dell\\Downloads\\videogen-studio",
+        "terminal.integrated.defaultProfile.windows": "PowerShell",
+        "editor.formatOnSave": true,
+        "typescript.preferences.importModuleSpecifier": "relative",
+        "continue.enableTabAutocomplete": true,
+        "github.copilot.enable": { "*": true },
+        "geminicodeassist.enable": true
+    },
+    "extensions": {
+        "recommendations": [
+            "google.geminicodeassist",
+            "continue.continue",
+            "github.copilot",
+            "rooveterinaryinc.roo-cline",
+            "hidenobunagai.nvidia-nim-provider",
+            "codeium.codeium",
+            "tabnine.tabnine-vscode",
+            "ms-toolsai.jupyter"
+        ]
+    }
+}

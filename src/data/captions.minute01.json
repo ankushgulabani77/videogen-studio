@@ -1,0 +1,12 @@
+[
+  { "text": "She had no symptoms. No family history. No reason to worry.", "startFrame": 90, "endFrame": 180 },
+  { "text": "In 2025, her doctor reviewed her scan. Completely normal. She went home.", "startFrame": 180, "endFrame": 390 },
+  { "text": "Six months later, she was diagnosed with Stage 3 pancreatic cancer.", "startFrame": 390, "endFrame": 480 },
+  { "text": "Three years. In the same scans. That her doctors called normal.", "startFrame": 480, "endFrame": 660 },
+  { "text": "More than 85% of pancreatic cancer patients are diagnosed after it has spread.", "startFrame": 660, "endFrame": 850 },
+  { "text": "Five-year survival rate is less than fifteen percent.", "startFrame": 850, "endFrame": 1050 },
+  { "text": "In April 2026, researchers at Mayo Clinic published a study.", "startFrame": 1050, "endFrame": 1250 },
+  { "text": "They built an AI to analyze scans cleared as normal.", "startFrame": 1250, "endFrame": 1500 },
+  { "text": "The AI found cancer. Three years before diagnosis.", "startFrame": 1500, "endFrame": 1650 },
+  { "text": "On the same scan the doctor called normal.", "startFrame": 1650, "endFrame": 1800 }
+]

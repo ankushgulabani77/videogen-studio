@@ -1,0 +1,1691 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "vo_duration": 21.02,
+  "total_chunks": 30,
+  "vo_chunks": [
+    {
+      "start": 0.5,
+      "end": 2.46,
+      "text": "Starship flight seven roars",
+      "words": [
+        {
+          "word": "Starship",
+          "start": 0.5,
+          "end": 1.04
+        },
+        {
+          "word": "flight",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "word": "seven",
+          "start": 1.34,
+          "end": 1.94
+        },
+        {
+          "word": "roars",
+          "start": 1.94,
+          "end": 2.46
+        }
+      ],
+      "chunk_id": 1
+    },
+    {
+      "start": 2.46,
+      "end": 3.46,
+      "text": "into the Texas sky,",
+      "words": [
+        {
+          "word": "into",
+          "start": 2.46,
+          "end": 2.62
+        },
+        {
+          "word": "the",
+          "start": 2.62,
+          "end": 2.74
+        },
+        {
+          "word": "Texas",
+          "start": 2.74,
+          "end": 3.02
+        },
+        {
+          "word": "sky,",
+          "start": 3.02,
+          "end": 3.46
+        }
+      ],
+      "chunk_id": 2
+    },
+    {
+      "start": 3.88,
+      "end": 6.24,
+      "text": "33 Raptor engines burning",
+      "words": [
+        {
+          "word": "33",
+          "start": 3.88,
+          "end": 4.4
+        },
+        {
+          "word": "Raptor",
+          "start": 4.4,
+          "end": 5.08
+        },
+        {
+          "word": "engines",
+          "start": 5.08,
+          "end": 5.54
+        },
+        {
+          "word": "burning",
+          "start": 5.54,
+          "end": 6.24
+        }
+      ],
+      "chunk_id": 3
+    },
+    {
+      "start": 6.24,
+      "end": 7.9,
+      "text": "in unison, carrying the",
+      "words": [
+        {
+          "word": "in",
+          "start": 6.24,
+          "end": 6.58
+        },
+        {
+          "word": "unison,",
+          "start": 6.58,
+          "end": 7.06
+        },
+        {
+          "word": "carrying",
+          "start": 7.5,
+          "end": 7.7
+        },
+        {
+          "word": "the",
+          "start": 7.7,
+          "end": 7.9
+        }
+      ],
+      "chunk_id": 4
+    },
+    {
+      "start": 7.9,
+      "end": 8.96,
+      "text": "first batch of next",
+      "words": [
+        {
+          "word": "first",
+          "start": 7.9,
+          "end": 8.22
+        },
+        {
+          "word": "batch",
+          "start": 8.22,
+          "end": 8.48
+        },
+        {
+          "word": "of",
+          "start": 8.48,
+          "end": 8.7
+        },
+        {
+          "word": "next",
+          "start": 8.7,
+          "end": 8.96
+        }
+      ],
+      "chunk_id": 5
+    },
+    {
+      "start": 8.96,
+      "end": 10.96,
+      "text": "-gen Starlink satellites toward",
+      "words": [
+        {
+          "word": "-gen",
+          "start": 8.96,
+          "end": 9.26
+        },
+        {
+          "word": "Starlink",
+          "start": 9.26,
+          "end": 9.98
+        },
+        {
+          "word": "satellites",
+          "start": 9.98,
+          "end": 10.52
+        },
+        {
+          "word": "toward",
+          "start": 10.52,
+          "end": 10.96
+        }
+      ],
+      "chunk_id": 6
+    },
+    {
+      "start": 10.96,
+      "end": 11.3,
+      "text": "orbit.",
+      "words": [
+        {
+          "word": "orbit.",
+          "start": 10.96,
+          "end": 11.3
+        }
+      ],
+      "chunk_id": 7
+    },
+    {
+      "start": 11.78,
+      "end": 12.56,
+      "text": "Staging is clean,",
+      "words": [
+        {
+          "word": "Staging",
+          "start": 11.78,
+          "end": 12.14
+        },
+        {
+          "word": "is",
+          "start": 12.14,
+          "end": 12.32
+        },
+        {
+          "word": "clean,",
+          "start": 12.32,
+          "end": 12.56
+        }
+      ],
+      "chunk_id": 8
+    },
+    {
+      "start": 13.16,
+      "end": 14.4,
+      "text": "but minutes later an",
+      "words": [
+        {
+          "word": "but",
+          "start": 13.16,
+          "end": 13.28
+        },
+        {
+          "word": "minutes",
+          "start": 13.28,
+          "end": 13.52
+        },
+        {
+          "word": "later",
+          "start": 13.52,
+          "end": 13.94
+        },
+        {
+          "word": "an",
+          "start": 13.94,
+          "end": 14.4
+        }
+      ],
+      "chunk_id": 9
+    },
+    {
+      "start": 14.4,
+      "end": 16.04,
+      "text": "unexpected engine shut down",
+      "words": [
+        {
+          "word": "unexpected",
+          "start": 14.4,
+          "end": 14.92
+        },
+        {
+          "word": "engine",
+          "start": 14.92,
+          "end": 15.42
+        },
+        {
+          "word": "shut",
+          "start": 15.42,
+          "end": 15.74
+        },
+        {
+          "word": "down",
+          "start": 15.74,
+          "end": 16.04
+        }
+      ],
+      "chunk_id": 10
+    },
+    {
+      "start": 16.04,
+      "end": 17.28,
+      "text": "triggers and in flight",
+      "words": [
+        {
+          "word": "triggers",
+          "start": 16.04,
+          "end": 16.5
+        },
+        {
+          "word": "and",
+          "start": 16.5,
+          "end": 16.92
+        },
+        {
+          "word": "in",
+          "start": 16.92,
+          "end": 17.04
+        },
+        {
+          "word": "flight",
+          "start": 17.04,
+          "end": 17.28
+        }
+      ],
+      "chunk_id": 11
+    },
+    {
+      "start": 17.28,
+      "end": 17.78,
+      "text": "anomaly.",
+      "words": [
+        {
+          "word": "anomaly.",
+          "start": 17.28,
+          "end": 17.78
+        }
+      ],
+      "chunk_id": 12
+    },
+    {
+      "start": 18.3,
+      "end": 19.94,
+      "text": "Flight controllers race to",
+      "words": [
+        {
+          "word": "Flight",
+          "start": 18.3,
+          "end": 18.5
+        },
+        {
+          "word": "controllers",
+          "start": 18.5,
+          "end": 19.08
+        },
+        {
+          "word": "race",
+          "start": 19.08,
+          "end": 19.46
+        },
+        {
+          "word": "to",
+          "start": 19.46,
+          "end": 19.94
+        }
+      ],
+      "chunk_id": 13
+    },
+    {
+      "start": 19.94,
+      "end": 21.52,
+      "text": "diagnose the telemetry.",
+      "words": [
+        {
+          "word": "diagnose",
+          "start": 19.94,
+          "end": 20.48
+        },
+        {
+          "word": "the",
+          "start": 20.48,
+          "end": 20.92
+        },
+        {
+          "word": "telemetry.",
+          "start": 20.92,
+          "end": 21.52
+        }
+      ],
+      "chunk_id": 14
+    }
+  ],
+  "dialogue_chunks": [
+    {
+      "start": 22.86,
+      "end": 24.26,
+      "text": "I'm on anomaly 2, we",
+      "words": [
+        {
+          "word": "I'm",
+          "start": 22.86,
+          "end": 23.44
+        },
+        {
+          "word": "on",
+          "start": 23.44,
+          "end": 23.46
+        },
+        {
+          "word": "anomaly",
+          "start": 23.46,
+          "end": 23.74
+        },
+        {
+          "word": "2,",
+          "start": 23.74,
+          "end": 24.02
+        },
+        {
+          "word": "we",
+          "start": 24.18,
+          "end": 24.26
+        }
+      ],
+      "chunk_id": 15
+    },
+    {
+      "start": 24.26,
+      "end": 25.78,
+      "text": "just got confirmation that we",
+      "words": [
+        {
+          "word": "just",
+          "start": 24.26,
+          "end": 24.4
+        },
+        {
+          "word": "got",
+          "start": 24.4,
+          "end": 24.6
+        },
+        {
+          "word": "confirmation",
+          "start": 24.6,
+          "end": 25.02
+        },
+        {
+          "word": "that",
+          "start": 25.02,
+          "end": 25.56
+        },
+        {
+          "word": "we",
+          "start": 25.56,
+          "end": 25.78
+        }
+      ],
+      "chunk_id": 16
+    },
+    {
+      "start": 25.78,
+      "end": 27.08,
+      "text": "are no go for orbit",
+      "words": [
+        {
+          "word": "are",
+          "start": 25.78,
+          "end": 25.92
+        },
+        {
+          "word": "no",
+          "start": 25.92,
+          "end": 26.36
+        },
+        {
+          "word": "go",
+          "start": 26.36,
+          "end": 26.52
+        },
+        {
+          "word": "for",
+          "start": 26.52,
+          "end": 26.78
+        },
+        {
+          "word": "orbit",
+          "start": 26.78,
+          "end": 27.08
+        }
+      ],
+      "chunk_id": 17
+    },
+    {
+      "start": 27.08,
+      "end": 28.94,
+      "text": "with this e6 premature shutdown.",
+      "words": [
+        {
+          "word": "with",
+          "start": 27.08,
+          "end": 27.4
+        },
+        {
+          "word": "this",
+          "start": 27.4,
+          "end": 27.7
+        },
+        {
+          "word": "e6",
+          "start": 27.7,
+          "end": 28.06
+        },
+        {
+          "word": "premature",
+          "start": 28.06,
+          "end": 28.42
+        },
+        {
+          "word": "shutdown.",
+          "start": 28.42,
+          "end": 28.94
+        }
+      ],
+      "chunk_id": 18
+    },
+    {
+      "start": 30.0,
+      "end": 31.94,
+      "text": "We've set it multiple times,",
+      "words": [
+        {
+          "word": "We've",
+          "start": 30.0,
+          "end": 30.48
+        },
+        {
+          "word": "set",
+          "start": 30.48,
+          "end": 30.72
+        },
+        {
+          "word": "it",
+          "start": 30.72,
+          "end": 30.9
+        },
+        {
+          "word": "multiple",
+          "start": 30.9,
+          "end": 31.34
+        },
+        {
+          "word": "times,",
+          "start": 31.34,
+          "end": 31.94
+        }
+      ],
+      "chunk_id": 19
+    },
+    {
+      "start": 31.94,
+      "end": 33.62,
+      "text": "we are only going to",
+      "words": [
+        {
+          "word": "we",
+          "start": 31.94,
+          "end": 32.34
+        },
+        {
+          "word": "are",
+          "start": 32.34,
+          "end": 32.52
+        },
+        {
+          "word": "only",
+          "start": 32.52,
+          "end": 33.04
+        },
+        {
+          "word": "going",
+          "start": 33.04,
+          "end": 33.36
+        },
+        {
+          "word": "to",
+          "start": 33.36,
+          "end": 33.62
+        }
+      ],
+      "chunk_id": 20
+    },
+    {
+      "start": 33.62,
+      "end": 35.66,
+      "text": "an orbit, we are extremely",
+      "words": [
+        {
+          "word": "an",
+          "start": 33.62,
+          "end": 33.82
+        },
+        {
+          "word": "orbit,",
+          "start": 33.82,
+          "end": 34.16
+        },
+        {
+          "word": "we",
+          "start": 34.6,
+          "end": 34.72
+        },
+        {
+          "word": "are",
+          "start": 34.72,
+          "end": 34.9
+        },
+        {
+          "word": "extremely",
+          "start": 34.9,
+          "end": 35.66
+        }
+      ],
+      "chunk_id": 21
+    },
+    {
+      "start": 35.66,
+      "end": 37.34,
+      "text": "confident in the health of",
+      "words": [
+        {
+          "word": "confident",
+          "start": 35.66,
+          "end": 36.36
+        },
+        {
+          "word": "in",
+          "start": 36.36,
+          "end": 36.66
+        },
+        {
+          "word": "the",
+          "start": 36.66,
+          "end": 36.8
+        },
+        {
+          "word": "health",
+          "start": 36.8,
+          "end": 37.0
+        },
+        {
+          "word": "of",
+          "start": 37.0,
+          "end": 37.34
+        }
+      ],
+      "chunk_id": 22
+    },
+    {
+      "start": 37.34,
+      "end": 37.88,
+      "text": "the vehicle.",
+      "words": [
+        {
+          "word": "the",
+          "start": 37.34,
+          "end": 37.48
+        },
+        {
+          "word": "vehicle.",
+          "start": 37.48,
+          "end": 37.88
+        }
+      ],
+      "chunk_id": 23
+    },
+    {
+      "start": 38.64,
+      "end": 39.76,
+      "text": "It sounds like they're not",
+      "words": [
+        {
+          "word": "It",
+          "start": 38.64,
+          "end": 39.12
+        },
+        {
+          "word": "sounds",
+          "start": 39.12,
+          "end": 39.26
+        },
+        {
+          "word": "like",
+          "start": 39.26,
+          "end": 39.44
+        },
+        {
+          "word": "they're",
+          "start": 39.44,
+          "end": 39.62
+        },
+        {
+          "word": "not",
+          "start": 39.62,
+          "end": 39.76
+        }
+      ],
+      "chunk_id": 24
+    },
+    {
+      "start": 39.76,
+      "end": 40.46,
+      "text": "committing orbit.",
+      "words": [
+        {
+          "word": "committing",
+          "start": 39.76,
+          "end": 40.1
+        },
+        {
+          "word": "orbit.",
+          "start": 40.1,
+          "end": 40.46
+        }
+      ],
+      "chunk_id": 25
+    },
+    {
+      "start": 41.24,
+      "end": 43.42,
+      "text": "If they don't commit orbit,",
+      "words": [
+        {
+          "word": "If",
+          "start": 41.24,
+          "end": 41.24
+        },
+        {
+          "word": "they",
+          "start": 41.24,
+          "end": 42.8
+        },
+        {
+          "word": "don't",
+          "start": 42.8,
+          "end": 42.94
+        },
+        {
+          "word": "commit",
+          "start": 42.94,
+          "end": 43.08
+        },
+        {
+          "word": "orbit,",
+          "start": 43.08,
+          "end": 43.42
+        }
+      ],
+      "chunk_id": 26
+    },
+    {
+      "start": 43.7,
+      "end": 44.18,
+      "text": "do we have a plan",
+      "words": [
+        {
+          "word": "do",
+          "start": 43.7,
+          "end": 43.72
+        },
+        {
+          "word": "we",
+          "start": 43.72,
+          "end": 43.82
+        },
+        {
+          "word": "have",
+          "start": 43.82,
+          "end": 43.92
+        },
+        {
+          "word": "a",
+          "start": 43.92,
+          "end": 43.98
+        },
+        {
+          "word": "plan",
+          "start": 43.98,
+          "end": 44.18
+        }
+      ],
+      "chunk_id": 27
+    },
+    {
+      "start": 44.18,
+      "end": 46.12,
+      "text": "for what we're doing? I",
+      "words": [
+        {
+          "word": "for",
+          "start": 44.18,
+          "end": 44.38
+        },
+        {
+          "word": "what",
+          "start": 44.38,
+          "end": 44.48
+        },
+        {
+          "word": "we're",
+          "start": 44.48,
+          "end": 44.62
+        },
+        {
+          "word": "doing?",
+          "start": 44.62,
+          "end": 44.82
+        },
+        {
+          "word": "I",
+          "start": 44.82,
+          "end": 46.12
+        }
+      ],
+      "chunk_id": 28
+    },
+    {
+      "start": 46.12,
+      "end": 47.84,
+      "text": "don't know if they will",
+      "words": [
+        {
+          "word": "don't",
+          "start": 46.12,
+          "end": 46.62
+        },
+        {
+          "word": "know",
+          "start": 46.62,
+          "end": 47.02
+        },
+        {
+          "word": "if",
+          "start": 47.02,
+          "end": 47.46
+        },
+        {
+          "word": "they",
+          "start": 47.46,
+          "end": 47.64
+        },
+        {
+          "word": "will",
+          "start": 47.64,
+          "end": 47.84
+        }
+      ],
+      "chunk_id": 29
+    },
+    {
+      "start": 47.84,
+      "end": 48.78,
+      "text": "dispense the satellites.",
+      "words": [
+        {
+          "word": "dispense",
+          "start": 47.84,
+          "end": 48.28
+        },
+        {
+          "word": "the",
+          "start": 48.28,
+          "end": 48.42
+        },
+        {
+          "word": "satellites.",
+          "start": 48.42,
+          "end": 48.78
+        }
+      ],
+      "chunk_id": 30
+    }
+  ],
+  "all_chunks": [
+    {
+      "start": 0.5,
+      "end": 2.46,
+      "text": "Starship flight seven roars",
+      "words": [
+        {
+          "word": "Starship",
+          "start": 0.5,
+          "end": 1.04
+        },
+        {
+          "word": "flight",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "word": "seven",
+          "start": 1.34,
+          "end": 1.94
+        },
+        {
+          "word": "roars",
+          "start": 1.94,
+          "end": 2.46
+        }
+      ],
+      "chunk_id": 1
+    },
+    {
+      "start": 2.46,
+      "end": 3.46,
+      "text": "into the Texas sky,",
+      "words": [
+        {
+          "word": "into",
+          "start": 2.46,
+          "end": 2.62
+        },
+        {
+          "word": "the",
+          "start": 2.62,
+          "end": 2.74
+        },
+        {
+          "word": "Texas",
+          "start": 2.74,
+          "end": 3.02
+        },
+        {
+          "word": "sky,",
+          "start": 3.02,
+          "end": 3.46
+        }
+      ],
+      "chunk_id": 2
+    },
+    {
+      "start": 3.88,
+      "end": 6.24,
+      "text": "33 Raptor engines burning",
+      "words": [
+        {
+          "word": "33",
+          "start": 3.88,
+          "end": 4.4
+        },
+        {
+          "word": "Raptor",
+          "start": 4.4,
+          "end": 5.08
+        },
+        {
+          "word": "engines",
+          "start": 5.08,
+          "end": 5.54
+        },
+        {
+          "word": "burning",
+          "start": 5.54,
+          "end": 6.24
+        }
+      ],
+      "chunk_id": 3
+    },
+    {
+      "start": 6.24,
+      "end": 7.9,
+      "text": "in unison, carrying the",
+      "words": [
+        {
+          "word": "in",
+          "start": 6.24,
+          "end": 6.58
+        },
+        {
+          "word": "unison,",
+          "start": 6.58,
+          "end": 7.06
+        },
+        {
+          "word": "carrying",
+          "start": 7.5,
+          "end": 7.7
+        },
+        {
+          "word": "the",
+          "start": 7.7,
+          "end": 7.9
+        }
+      ],
+      "chunk_id": 4
+    },
+    {
+      "start": 7.9,
+      "end": 8.96,
+      "text": "first batch of next",
+      "words": [
+        {
+          "word": "first",
+          "start": 7.9,
+          "end": 8.22
+        },
+        {
+          "word": "batch",
+          "start": 8.22,
+          "end": 8.48
+        },
+        {
+          "word": "of",
+          "start": 8.48,
+          "end": 8.7
+        },
+        {
+          "word": "next",
+          "start": 8.7,
+          "end": 8.96
+        }
+      ],
+      "chunk_id": 5
+    },
+    {
+      "start": 8.96,
+      "end": 10.96,
+      "text": "-gen Starlink satellites toward",
+      "words": [
+        {
+          "word": "-gen",
+          "start": 8.96,
+          "end": 9.26
+        },
+        {
+          "word": "Starlink",
+          "start": 9.26,
+          "end": 9.98
+        },
+        {
+          "word": "satellites",
+          "start": 9.98,
+          "end": 10.52
+        },
+        {
+          "word": "toward",
+          "start": 10.52,
+          "end": 10.96
+        }
+      ],
+      "chunk_id": 6
+    },
+    {
+      "start": 10.96,
+      "end": 11.3,
+      "text": "orbit.",
+      "words": [
+        {
+          "word": "orbit.",
+          "start": 10.96,
+          "end": 11.3
+        }
+      ],
+      "chunk_id": 7
+    },
+    {
+      "start": 11.78,
+      "end": 12.56,
+      "text": "Staging is clean,",
+      "words": [
+        {
+          "word": "Staging",
+          "start": 11.78,
+          "end": 12.14
+        },
+        {
+          "word": "is",
+          "start": 12.14,
+          "end": 12.32
+        },
+        {
+          "word": "clean,",
+          "start": 12.32,
+          "end": 12.56
+        }
+      ],
+      "chunk_id": 8
+    },
+    {
+      "start": 13.16,
+      "end": 14.4,
+      "text": "but minutes later an",
+      "words": [
+        {
+          "word": "but",
+          "start": 13.16,
+          "end": 13.28
+        },
+        {
+          "word": "minutes",
+          "start": 13.28,
+          "end": 13.52
+        },
+        {
+          "word": "later",
+          "start": 13.52,
+          "end": 13.94
+        },
+        {
+          "word": "an",
+          "start": 13.94,
+          "end": 14.4
+        }
+      ],
+      "chunk_id": 9
+    },
+    {
+      "start": 14.4,
+      "end": 16.04,
+      "text": "unexpected engine shut down",
+      "words": [
+        {
+          "word": "unexpected",
+          "start": 14.4,
+          "end": 14.92
+        },
+        {
+          "word": "engine",
+          "start": 14.92,
+          "end": 15.42
+        },
+        {
+          "word": "shut",
+          "start": 15.42,
+          "end": 15.74
+        },
+        {
+          "word": "down",
+          "start": 15.74,
+          "end": 16.04
+        }
+      ],
+      "chunk_id": 10
+    },
+    {
+      "start": 16.04,
+      "end": 17.28,
+      "text": "triggers and in flight",
+      "words": [
+        {
+          "word": "triggers",
+          "start": 16.04,
+          "end": 16.5
+        },
+        {
+          "word": "and",
+          "start": 16.5,
+          "end": 16.92
+        },
+        {
+          "word": "in",
+          "start": 16.92,
+          "end": 17.04
+        },
+        {
+          "word": "flight",
+          "start": 17.04,
+          "end": 17.28
+        }
+      ],
+      "chunk_id": 11
+    },
+    {
+      "start": 17.28,
+      "end": 17.78,
+      "text": "anomaly.",
+      "words": [
+        {
+          "word": "anomaly.",
+          "start": 17.28,
+          "end": 17.78
+        }
+      ],
+      "chunk_id": 12
+    },
+    {
+      "start": 18.3,
+      "end": 19.94,
+      "text": "Flight controllers race to",
+      "words": [
+        {
+          "word": "Flight",
+          "start": 18.3,
+          "end": 18.5
+        },
+        {
+          "word": "controllers",
+          "start": 18.5,
+          "end": 19.08
+        },
+        {
+          "word": "race",
+          "start": 19.08,
+          "end": 19.46
+        },
+        {
+          "word": "to",
+          "start": 19.46,
+          "end": 19.94
+        }
+      ],
+      "chunk_id": 13
+    },
+    {
+      "start": 19.94,
+      "end": 21.52,
+      "text": "diagnose the telemetry.",
+      "words": [
+        {
+          "word": "diagnose",
+          "start": 19.94,
+          "end": 20.48
+        },
+        {
+          "word": "the",
+          "start": 20.48,
+          "end": 20.92
+        },
+        {
+          "word": "telemetry.",
+          "start": 20.92,
+          "end": 21.52
+        }
+      ],
+      "chunk_id": 14
+    },
+    {
+      "start": 22.86,
+      "end": 24.26,
+      "text": "I'm on anomaly 2, we",
+      "words": [
+        {
+          "word": "I'm",
+          "start": 22.86,
+          "end": 23.44
+        },
+        {
+          "word": "on",
+          "start": 23.44,
+          "end": 23.46
+        },
+        {
+          "word": "anomaly",
+          "start": 23.46,
+          "end": 23.74
+        },
+        {
+          "word": "2,",
+          "start": 23.74,
+          "end": 24.02
+        },
+        {
+          "word": "we",
+          "start": 24.18,
+          "end": 24.26
+        }
+      ],
+      "chunk_id": 15
+    },
+    {
+      "start": 24.26,
+      "end": 25.78,
+      "text": "just got confirmation that we",
+      "words": [
+        {
+          "word": "just",
+          "start": 24.26,
+          "end": 24.4
+        },
+        {
+          "word": "got",
+          "start": 24.4,
+          "end": 24.6
+        },
+        {
+          "word": "confirmation",
+          "start": 24.6,
+          "end": 25.02
+        },
+        {
+          "word": "that",
+          "start": 25.02,
+          "end": 25.56
+        },
+        {
+          "word": "we",
+          "start": 25.56,
+          "end": 25.78
+        }
+      ],
+      "chunk_id": 16
+    },
+    {
+      "start": 25.78,
+      "end": 27.08,
+      "text": "are no go for orbit",
+      "words": [
+        {
+          "word": "are",
+          "start": 25.78,
+          "end": 25.92
+        },
+        {
+          "word": "no",
+          "start": 25.92,
+          "end": 26.36
+        },
+        {
+          "word": "go",
+          "start": 26.36,
+          "end": 26.52
+        },
+        {
+          "word": "for",
+          "start": 26.52,
+          "end": 26.78
+        },
+        {
+          "word": "orbit",
+          "start": 26.78,
+          "end": 27.08
+        }
+      ],
+      "chunk_id": 17
+    },
+    {
+      "start": 27.08,
+      "end": 28.94,
+      "text": "with this e6 premature shutdown.",
+      "words": [
+        {
+          "word": "with",
+          "start": 27.08,
+          "end": 27.4
+        },
+        {
+          "word": "this",
+          "start": 27.4,
+          "end": 27.7
+        },
+        {
+          "word": "e6",
+          "start": 27.7,
+          "end": 28.06
+        },
+        {
+          "word": "premature",
+          "start": 28.06,
+          "end": 28.42
+        },
+        {
+          "word": "shutdown.",
+          "start": 28.42,
+          "end": 28.94
+        }
+      ],
+      "chunk_id": 18
+    },
+    {
+      "start": 30.0,
+      "end": 31.94,
+      "text": "We've set it multiple times,",
+      "words": [
+        {
+          "word": "We've",
+          "start": 30.0,
+          "end": 30.48
+        },
+        {
+          "word": "set",
+          "start": 30.48,
+          "end": 30.72
+        },
+        {
+          "word": "it",
+          "start": 30.72,
+          "end": 30.9
+        },
+        {
+          "word": "multiple",
+          "start": 30.9,
+          "end": 31.34
+        },
+        {
+          "word": "times,",
+          "start": 31.34,
+          "end": 31.94
+        }
+      ],
+      "chunk_id": 19
+    },
+    {
+      "start": 31.94,
+      "end": 33.62,
+      "text": "we are only going to",
+      "words": [
+        {
+          "word": "we",
+          "start": 31.94,
+          "end": 32.34
+        },
+        {
+          "word": "are",
+          "start": 32.34,
+          "end": 32.52
+        },
+        {
+          "word": "only",
+          "start": 32.52,
+          "end": 33.04
+        },
+        {
+          "word": "going",
+          "start": 33.04,
+          "end": 33.36
+        },
+        {
+          "word": "to",
+          "start": 33.36,
+          "end": 33.62
+        }
+      ],
+      "chunk_id": 20
+    },
+    {
+      "start": 33.62,
+      "end": 35.66,
+      "text": "an orbit, we are extremely",
+      "words": [
+        {
+          "word": "an",
+          "start": 33.62,
+          "end": 33.82
+        },
+        {
+          "word": "orbit,",
+          "start": 33.82,
+          "end": 34.16
+        },
+        {
+          "word": "we",
+          "start": 34.6,
+          "end": 34.72
+        },
+        {
+          "word": "are",
+          "start": 34.72,
+          "end": 34.9
+        },
+        {
+          "word": "extremely",
+          "start": 34.9,
+          "end": 35.66
+        }
+      ],
+      "chunk_id": 21
+    },
+    {
+      "start": 35.66,
+      "end": 37.34,
+      "text": "confident in the health of",
+      "words": [
+        {
+          "word": "confident",
+          "start": 35.66,
+          "end": 36.36
+        },
+        {
+          "word": "in",
+          "start": 36.36,
+          "end": 36.66
+        },
+        {
+          "word": "the",
+          "start": 36.66,
+          "end": 36.8
+        },
+        {
+          "word": "health",
+          "start": 36.8,
+          "end": 37.0
+        },
+        {
+          "word": "of",
+          "start": 37.0,
+          "end": 37.34
+        }
+      ],
+      "chunk_id": 22
+    },
+    {
+      "start": 37.34,
+      "end": 37.88,
+      "text": "the vehicle.",
+      "words": [
+        {
+          "word": "the",
+          "start": 37.34,
+          "end": 37.48
+        },
+        {
+          "word": "vehicle.",
+          "start": 37.48,
+          "end": 37.88
+        }
+      ],
+      "chunk_id": 23
+    },
+    {
+      "start": 38.64,
+      "end": 39.76,
+      "text": "It sounds like they're not",
+      "words": [
+        {
+          "word": "It",
+          "start": 38.64,
+          "end": 39.12
+        },
+        {
+          "word": "sounds",
+          "start": 39.12,
+          "end": 39.26
+        },
+        {
+          "word": "like",
+          "start": 39.26,
+          "end": 39.44
+        },
+        {
+          "word": "they're",
+          "start": 39.44,
+          "end": 39.62
+        },
+        {
+          "word": "not",
+          "start": 39.62,
+          "end": 39.76
+        }
+      ],
+      "chunk_id": 24
+    },
+    {
+      "start": 39.76,
+      "end": 40.46,
+      "text": "committing orbit.",
+      "words": [
+        {
+          "word": "committing",
+          "start": 39.76,
+          "end": 40.1
+        },
+        {
+          "word": "orbit.",
+          "start": 40.1,
+          "end": 40.46
+        }
+      ],
+      "chunk_id": 25
+    },
+    {
+      "start": 41.24,
+      "end": 43.42,
+      "text": "If they don't commit orbit,",
+      "words": [
+        {
+          "word": "If",
+          "start": 41.24,
+          "end": 41.24
+        },
+        {
+          "word": "they",
+          "start": 41.24,
+          "end": 42.8
+        },
+        {
+          "word": "don't",
+          "start": 42.8,
+          "end": 42.94
+        },
+        {
+          "word": "commit",
+          "start": 42.94,
+          "end": 43.08
+        },
+        {
+          "word": "orbit,",
+          "start": 43.08,
+          "end": 43.42
+        }
+      ],
+      "chunk_id": 26
+    },
+    {
+      "start": 43.7,
+      "end": 44.18,
+      "text": "do we have a plan",
+      "words": [
+        {
+          "word": "do",
+          "start": 43.7,
+          "end": 43.72
+        },
+        {
+          "word": "we",
+          "start": 43.72,
+          "end": 43.82
+        },
+        {
+          "word": "have",
+          "start": 43.82,
+          "end": 43.92
+        },
+        {
+          "word": "a",
+          "start": 43.92,
+          "end": 43.98
+        },
+        {
+          "word": "plan",
+          "start": 43.98,
+          "end": 44.18
+        }
+      ],
+      "chunk_id": 27
+    },
+    {
+      "start": 44.18,
+      "end": 46.12,
+      "text": "for what we're doing? I",
+      "words": [
+        {
+          "word": "for",
+          "start": 44.18,
+          "end": 44.38
+        },
+        {
+          "word": "what",
+          "start": 44.38,
+          "end": 44.48
+        },
+        {
+          "word": "we're",
+          "start": 44.48,
+          "end": 44.62
+        },
+        {
+          "word": "doing?",
+          "start": 44.62,
+          "end": 44.82
+        },
+        {
+          "word": "I",
+          "start": 44.82,
+          "end": 46.12
+        }
+      ],
+      "chunk_id": 28
+    },
+    {
+      "start": 46.12,
+      "end": 47.84,
+      "text": "don't know if they will",
+      "words": [
+        {
+          "word": "don't",
+          "start": 46.12,
+          "end": 46.62
+        },
+        {
+          "word": "know",
+          "start": 46.62,
+          "end": 47.02
+        },
+        {
+          "word": "if",
+          "start": 47.02,
+          "end": 47.46
+        },
+        {
+          "word": "they",
+          "start": 47.46,
+          "end": 47.64
+        },
+        {
+          "word": "will",
+          "start": 47.64,
+          "end": 47.84
+        }
+      ],
+      "chunk_id": 29
+    },
+    {
+      "start": 47.84,
+      "end": 48.78,
+      "text": "dispense the satellites.",
+      "words": [
+        {
+          "word": "dispense",
+          "start": 47.84,
+          "end": 48.28
+        },
+        {
+          "word": "the",
+          "start": 48.28,
+          "end": 48.42
+        },
+        {
+          "word": "satellites.",
+          "start": 48.42,
+          "end": 48.78
+        }
+      ],
+      "chunk_id": 30
+    }
+  ]
+}

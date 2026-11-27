@@ -1,0 +1,10 @@
+Every company is building, but here is the dirty accounting secret nobody
+wants to say out loud. When an airline buys an airplane, that jet flies for 25 years.
+When an energy company builds a hydroelectric dam, it lasts 50 years. An AI chip lasts three years.
+These $40,000 processors run at boiling temperatures 24 hours a day, seven days a week.
+Buy year three, thermal fatigue, and obsolescence make them useless. Big tech has bought over
+$700 billion of these chips, but instead of dispensing them over three years, they've stretched
+the accounting out to five and six years to keep their reported profits looking high.
+Around 2027, that hardware dies. Hundreds of billions of dollars of server hardware
+will have to be written off the books at once. When that depreciation cliff hits,
+the paper profits will vanish overnight.

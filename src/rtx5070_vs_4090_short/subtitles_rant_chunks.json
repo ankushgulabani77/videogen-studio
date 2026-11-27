@@ -1,0 +1,1019 @@
+{
+  "total_chunks": 48,
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "start": 0.0,
+      "end": 0.78,
+      "text": "people talk about",
+      "words": [
+        {
+          "word": "people",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "talk",
+          "start": 0.22,
+          "end": 0.48
+        },
+        {
+          "word": "about",
+          "start": 0.48,
+          "end": 0.78
+        }
+      ]
+    },
+    {
+      "chunk_id": 1,
+      "start": 0.78,
+      "end": 2.68,
+      "text": "AI reducing jobs,",
+      "words": [
+        {
+          "word": "AI",
+          "start": 0.78,
+          "end": 1.78
+        },
+        {
+          "word": "reducing",
+          "start": 1.78,
+          "end": 2.26
+        },
+        {
+          "word": "jobs,",
+          "start": 2.26,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "chunk_id": 2,
+      "start": 3.32,
+      "end": 3.7,
+      "text": "complete nonsense.",
+      "words": [
+        {
+          "word": "complete",
+          "start": 3.32,
+          "end": 3.34
+        },
+        {
+          "word": "nonsense.",
+          "start": 3.34,
+          "end": 3.7
+        }
+      ]
+    },
+    {
+      "chunk_id": 3,
+      "start": 4.02,
+      "end": 4.28,
+      "text": "The first with",
+      "words": [
+        {
+          "word": "The",
+          "start": 4.02,
+          "end": 4.02
+        },
+        {
+          "word": "first",
+          "start": 4.02,
+          "end": 4.1
+        },
+        {
+          "word": "with",
+          "start": 4.1,
+          "end": 4.28
+        }
+      ]
+    },
+    {
+      "chunk_id": 4,
+      "start": 4.28,
+      "end": 5.82,
+      "text": "a salary is",
+      "words": [
+        {
+          "word": "a",
+          "start": 4.28,
+          "end": 4.38
+        },
+        {
+          "word": "salary",
+          "start": 4.38,
+          "end": 5.02
+        },
+        {
+          "word": "is",
+          "start": 5.02,
+          "end": 5.82
+        }
+      ]
+    },
+    {
+      "chunk_id": 5,
+      "start": 5.82,
+      "end": 7.64,
+      "text": "now producing nearly",
+      "words": [
+        {
+          "word": "now",
+          "start": 5.82,
+          "end": 6.02
+        },
+        {
+          "word": "producing",
+          "start": 6.02,
+          "end": 6.74
+        },
+        {
+          "word": "nearly",
+          "start": 6.74,
+          "end": 7.64
+        }
+      ]
+    },
+    {
+      "chunk_id": 6,
+      "start": 7.64,
+      "end": 9.02,
+      "text": "three times as",
+      "words": [
+        {
+          "word": "three",
+          "start": 7.64,
+          "end": 8.22
+        },
+        {
+          "word": "times",
+          "start": 8.22,
+          "end": 8.74
+        },
+        {
+          "word": "as",
+          "start": 8.74,
+          "end": 9.02
+        }
+      ]
+    },
+    {
+      "chunk_id": 7,
+      "start": 9.02,
+      "end": 9.9,
+      "text": "much output.",
+      "words": [
+        {
+          "word": "much",
+          "start": 9.02,
+          "end": 9.36
+        },
+        {
+          "word": "output.",
+          "start": 9.36,
+          "end": 9.9
+        }
+      ]
+    },
+    {
+      "chunk_id": 8,
+      "start": 11.3,
+      "end": 12.46,
+      "text": "It's effectively",
+      "words": [
+        {
+          "word": "It's",
+          "start": 11.3,
+          "end": 11.8
+        },
+        {
+          "word": "effectively",
+          "start": 11.8,
+          "end": 12.46
+        }
+      ]
+    },
+    {
+      "chunk_id": 9,
+      "start": 12.46,
+      "end": 14.48,
+      "text": "of $9 trillion",
+      "words": [
+        {
+          "word": "of",
+          "start": 12.46,
+          "end": 13.26
+        },
+        {
+          "word": "$9",
+          "start": 13.26,
+          "end": 13.8
+        },
+        {
+          "word": "trillion",
+          "start": 13.8,
+          "end": 14.48
+        }
+      ]
+    },
+    {
+      "chunk_id": 10,
+      "start": 14.48,
+      "end": 17.44,
+      "text": "productivity from",
+      "words": [
+        {
+          "word": "productivity",
+          "start": 14.48,
+          "end": 16.58
+        },
+        {
+          "word": "from",
+          "start": 16.58,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "chunk_id": 11,
+      "start": 17.44,
+      "end": 19.42,
+      "text": "$3 trillion of",
+      "words": [
+        {
+          "word": "$3",
+          "start": 17.44,
+          "end": 17.98
+        },
+        {
+          "word": "trillion",
+          "start": 17.98,
+          "end": 18.92
+        },
+        {
+          "word": "of",
+          "start": 18.92,
+          "end": 19.42
+        }
+      ]
+    },
+    {
+      "chunk_id": 12,
+      "start": 19.42,
+      "end": 19.78,
+      "text": "salaries.",
+      "words": [
+        {
+          "word": "salaries.",
+          "start": 19.42,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "chunk_id": 13,
+      "start": 20.32,
+      "end": 20.64,
+      "text": "Does that make",
+      "words": [
+        {
+          "word": "Does",
+          "start": 20.32,
+          "end": 20.44
+        },
+        {
+          "word": "that",
+          "start": 20.44,
+          "end": 20.5
+        },
+        {
+          "word": "make",
+          "start": 20.5,
+          "end": 20.64
+        }
+      ]
+    },
+    {
+      "chunk_id": 14,
+      "start": 20.64,
+      "end": 21.0,
+      "text": "any sense?",
+      "words": [
+        {
+          "word": "any",
+          "start": 20.64,
+          "end": 20.8
+        },
+        {
+          "word": "sense?",
+          "start": 20.8,
+          "end": 21.0
+        }
+      ]
+    },
+    {
+      "chunk_id": 15,
+      "start": 21.8,
+      "end": 22.94,
+      "text": "The difference is",
+      "words": [
+        {
+          "word": "The",
+          "start": 21.8,
+          "end": 22.2
+        },
+        {
+          "word": "difference",
+          "start": 22.2,
+          "end": 22.64
+        },
+        {
+          "word": "is",
+          "start": 22.64,
+          "end": 22.94
+        }
+      ]
+    },
+    {
+      "chunk_id": 16,
+      "start": 22.94,
+      "end": 24.44,
+      "text": "absolutely extraordinary.",
+      "words": [
+        {
+          "word": "absolutely",
+          "start": 22.94,
+          "end": 23.78
+        },
+        {
+          "word": "extraordinary.",
+          "start": 23.78,
+          "end": 24.44
+        }
+      ]
+    },
+    {
+      "chunk_id": 17,
+      "start": 24.94,
+      "end": 25.3,
+      "text": "This is the,",
+      "words": [
+        {
+          "word": "This",
+          "start": 24.94,
+          "end": 25.02
+        },
+        {
+          "word": "is",
+          "start": 25.02,
+          "end": 25.16
+        },
+        {
+          "word": "the,",
+          "start": 25.16,
+          "end": 25.3
+        }
+      ]
+    },
+    {
+      "chunk_id": 18,
+      "start": 25.5,
+      "end": 26.94,
+      "text": "it's causing more",
+      "words": [
+        {
+          "word": "it's",
+          "start": 25.5,
+          "end": 25.66
+        },
+        {
+          "word": "causing",
+          "start": 25.66,
+          "end": 26.52
+        },
+        {
+          "word": "more",
+          "start": 26.52,
+          "end": 26.94
+        }
+      ]
+    },
+    {
+      "chunk_id": 19,
+      "start": 26.94,
+      "end": 27.84,
+      "text": "software engineers",
+      "words": [
+        {
+          "word": "software",
+          "start": 26.94,
+          "end": 27.38
+        },
+        {
+          "word": "engineers",
+          "start": 27.38,
+          "end": 27.84
+        }
+      ]
+    },
+    {
+      "chunk_id": 20,
+      "start": 27.84,
+      "end": 28.58,
+      "text": "to be hired",
+      "words": [
+        {
+          "word": "to",
+          "start": 27.84,
+          "end": 28.2
+        },
+        {
+          "word": "be",
+          "start": 28.2,
+          "end": 28.32
+        },
+        {
+          "word": "hired",
+          "start": 28.32,
+          "end": 28.58
+        }
+      ]
+    },
+    {
+      "chunk_id": 21,
+      "start": 28.58,
+      "end": 29.08,
+      "text": "and the reason",
+      "words": [
+        {
+          "word": "and",
+          "start": 28.58,
+          "end": 28.76
+        },
+        {
+          "word": "the",
+          "start": 28.76,
+          "end": 28.86
+        },
+        {
+          "word": "reason",
+          "start": 28.86,
+          "end": 29.08
+        }
+      ]
+    },
+    {
+      "chunk_id": 22,
+      "start": 29.08,
+      "end": 29.38,
+      "text": "for that.",
+      "words": [
+        {
+          "word": "for",
+          "start": 29.08,
+          "end": 29.26
+        },
+        {
+          "word": "that.",
+          "start": 29.26,
+          "end": 29.38
+        }
+      ]
+    },
+    {
+      "chunk_id": 23,
+      "start": 29.38,
+      "end": 30.04,
+      "text": "It's very simple.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 29.38,
+          "end": 29.52
+        },
+        {
+          "word": "very",
+          "start": 29.52,
+          "end": 29.66
+        },
+        {
+          "word": "simple.",
+          "start": 29.66,
+          "end": 30.04
+        }
+      ]
+    },
+    {
+      "chunk_id": 24,
+      "start": 31.04,
+      "end": 31.58,
+      "text": "If you can",
+      "words": [
+        {
+          "word": "If",
+          "start": 31.04,
+          "end": 31.34
+        },
+        {
+          "word": "you",
+          "start": 31.34,
+          "end": 31.44
+        },
+        {
+          "word": "can",
+          "start": 31.44,
+          "end": 31.58
+        }
+      ]
+    },
+    {
+      "chunk_id": 25,
+      "start": 31.58,
+      "end": 32.18,
+      "text": "hire a software",
+      "words": [
+        {
+          "word": "hire",
+          "start": 31.58,
+          "end": 31.84
+        },
+        {
+          "word": "a",
+          "start": 31.84,
+          "end": 32.02
+        },
+        {
+          "word": "software",
+          "start": 32.02,
+          "end": 32.18
+        }
+      ]
+    },
+    {
+      "chunk_id": 26,
+      "start": 32.18,
+      "end": 33.56,
+      "text": "engineer and you",
+      "words": [
+        {
+          "word": "engineer",
+          "start": 32.18,
+          "end": 32.62
+        },
+        {
+          "word": "and",
+          "start": 32.62,
+          "end": 33.44
+        },
+        {
+          "word": "you",
+          "start": 33.44,
+          "end": 33.56
+        }
+      ]
+    },
+    {
+      "chunk_id": 27,
+      "start": 33.56,
+      "end": 35.6,
+      "text": "could generate $9",
+      "words": [
+        {
+          "word": "could",
+          "start": 33.56,
+          "end": 33.7
+        },
+        {
+          "word": "generate",
+          "start": 33.7,
+          "end": 34.24
+        },
+        {
+          "word": "$9",
+          "start": 34.24,
+          "end": 35.6
+        }
+      ]
+    },
+    {
+      "chunk_id": 28,
+      "start": 35.6,
+      "end": 36.86,
+      "text": "trillion worth of",
+      "words": [
+        {
+          "word": "trillion",
+          "start": 35.6,
+          "end": 36.04
+        },
+        {
+          "word": "worth",
+          "start": 36.04,
+          "end": 36.66
+        },
+        {
+          "word": "of",
+          "start": 36.66,
+          "end": 36.86
+        }
+      ]
+    },
+    {
+      "chunk_id": 29,
+      "start": 36.86,
+      "end": 38.58,
+      "text": "productive work,",
+      "words": [
+        {
+          "word": "productive",
+          "start": 36.86,
+          "end": 38.16
+        },
+        {
+          "word": "work,",
+          "start": 38.16,
+          "end": 38.58
+        }
+      ]
+    },
+    {
+      "chunk_id": 30,
+      "start": 38.78,
+      "end": 39.38,
+      "text": "why wouldn't you",
+      "words": [
+        {
+          "word": "why",
+          "start": 38.78,
+          "end": 39.08
+        },
+        {
+          "word": "wouldn't",
+          "start": 39.08,
+          "end": 39.24
+        },
+        {
+          "word": "you",
+          "start": 39.24,
+          "end": 39.38
+        }
+      ]
+    },
+    {
+      "chunk_id": 31,
+      "start": 39.38,
+      "end": 39.74,
+      "text": "want to hire",
+      "words": [
+        {
+          "word": "want",
+          "start": 39.38,
+          "end": 39.5
+        },
+        {
+          "word": "to",
+          "start": 39.5,
+          "end": 39.58
+        },
+        {
+          "word": "hire",
+          "start": 39.58,
+          "end": 39.74
+        }
+      ]
+    },
+    {
+      "chunk_id": 32,
+      "start": 39.74,
+      "end": 40.58,
+      "text": "more software engineers?",
+      "words": [
+        {
+          "word": "more",
+          "start": 39.74,
+          "end": 39.92
+        },
+        {
+          "word": "software",
+          "start": 39.92,
+          "end": 40.22
+        },
+        {
+          "word": "engineers?",
+          "start": 40.22,
+          "end": 40.58
+        }
+      ]
+    },
+    {
+      "chunk_id": 33,
+      "start": 42.5,
+      "end": 43.72,
+      "text": "If that line",
+      "words": [
+        {
+          "word": "If",
+          "start": 42.5,
+          "end": 42.82
+        },
+        {
+          "word": "that",
+          "start": 42.82,
+          "end": 43.26
+        },
+        {
+          "word": "line",
+          "start": 43.26,
+          "end": 43.72
+        }
+      ]
+    },
+    {
+      "chunk_id": 34,
+      "start": 43.72,
+      "end": 44.44,
+      "text": "was flat,",
+      "words": [
+        {
+          "word": "was",
+          "start": 43.72,
+          "end": 44.04
+        },
+        {
+          "word": "flat,",
+          "start": 44.04,
+          "end": 44.44
+        }
+      ]
+    },
+    {
+      "chunk_id": 35,
+      "start": 45.26,
+      "end": 46.92,
+      "text": "then obviously people",
+      "words": [
+        {
+          "word": "then",
+          "start": 45.26,
+          "end": 45.78
+        },
+        {
+          "word": "obviously",
+          "start": 45.78,
+          "end": 46.6
+        },
+        {
+          "word": "people",
+          "start": 46.6,
+          "end": 46.92
+        }
+      ]
+    },
+    {
+      "chunk_id": 36,
+      "start": 46.92,
+      "end": 47.74,
+      "text": "will hire fewer",
+      "words": [
+        {
+          "word": "will",
+          "start": 46.92,
+          "end": 47.06
+        },
+        {
+          "word": "hire",
+          "start": 47.06,
+          "end": 47.26
+        },
+        {
+          "word": "fewer",
+          "start": 47.26,
+          "end": 47.74
+        }
+      ]
+    },
+    {
+      "chunk_id": 37,
+      "start": 47.74,
+      "end": 48.48,
+      "text": "software engineers.",
+      "words": [
+        {
+          "word": "software",
+          "start": 47.74,
+          "end": 48.06
+        },
+        {
+          "word": "engineers.",
+          "start": 48.06,
+          "end": 48.48
+        }
+      ]
+    },
+    {
+      "chunk_id": 38,
+      "start": 49.04,
+      "end": 49.6,
+      "text": "But because the",
+      "words": [
+        {
+          "word": "But",
+          "start": 49.04,
+          "end": 49.12
+        },
+        {
+          "word": "because",
+          "start": 49.12,
+          "end": 49.4
+        },
+        {
+          "word": "the",
+          "start": 49.4,
+          "end": 49.6
+        }
+      ]
+    },
+    {
+      "chunk_id": 39,
+      "start": 49.6,
+      "end": 50.36,
+      "text": "output is so",
+      "words": [
+        {
+          "word": "output",
+          "start": 49.6,
+          "end": 50.02
+        },
+        {
+          "word": "is",
+          "start": 50.02,
+          "end": 50.22
+        },
+        {
+          "word": "so",
+          "start": 50.22,
+          "end": 50.36
+        }
+      ]
+    },
+    {
+      "chunk_id": 40,
+      "start": 50.36,
+      "end": 50.86,
+      "text": "incredible,",
+      "words": [
+        {
+          "word": "incredible,",
+          "start": 50.36,
+          "end": 50.86
+        }
+      ]
+    },
+    {
+      "chunk_id": 41,
+      "start": 51.34,
+      "end": 51.98,
+      "text": "people want to",
+      "words": [
+        {
+          "word": "people",
+          "start": 51.34,
+          "end": 51.64
+        },
+        {
+          "word": "want",
+          "start": 51.64,
+          "end": 51.88
+        },
+        {
+          "word": "to",
+          "start": 51.88,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "chunk_id": 42,
+      "start": 51.98,
+      "end": 52.54,
+      "text": "hire more software",
+      "words": [
+        {
+          "word": "hire",
+          "start": 51.98,
+          "end": 52.14
+        },
+        {
+          "word": "more",
+          "start": 52.14,
+          "end": 52.32
+        },
+        {
+          "word": "software",
+          "start": 52.32,
+          "end": 52.54
+        }
+      ]
+    },
+    {
+      "chunk_id": 43,
+      "start": 52.54,
+      "end": 52.94,
+      "text": "engineers.",
+      "words": [
+        {
+          "word": "engineers.",
+          "start": 52.54,
+          "end": 52.94
+        }
+      ]
+    },
+    {
+      "chunk_id": 44,
+      "start": 52.94,
+      "end": 53.68,
+      "text": "This is going",
+      "words": [
+        {
+          "word": "This",
+          "start": 52.94,
+          "end": 53.42
+        },
+        {
+          "word": "is",
+          "start": 53.42,
+          "end": 53.58
+        },
+        {
+          "word": "going",
+          "start": 53.58,
+          "end": 53.68
+        }
+      ]
+    },
+    {
+      "chunk_id": 45,
+      "start": 53.68,
+      "end": 54.1,
+      "text": "to show up",
+      "words": [
+        {
+          "word": "to",
+          "start": 53.68,
+          "end": 53.78
+        },
+        {
+          "word": "show",
+          "start": 53.78,
+          "end": 53.96
+        },
+        {
+          "word": "up",
+          "start": 53.96,
+          "end": 54.1
+        }
+      ]
+    },
+    {
+      "chunk_id": 46,
+      "start": 54.1,
+      "end": 54.72,
+      "text": "in our economy",
+      "words": [
+        {
+          "word": "in",
+          "start": 54.1,
+          "end": 54.16
+        },
+        {
+          "word": "our",
+          "start": 54.16,
+          "end": 54.28
+        },
+        {
+          "word": "economy",
+          "start": 54.28,
+          "end": 54.72
+        }
+      ]
+    },
+    {
+      "chunk_id": 47,
+      "start": 54.72,
+      "end": 56.0,
+      "text": "somehow soon.",
+      "words": [
+        {
+          "word": "somehow",
+          "start": 54.72,
+          "end": 55.44
+        },
+        {
+          "word": "soon.",
+          "start": 55.44,
+          "end": 56.0
+        }
+      ]
+    }
+  ]
+}

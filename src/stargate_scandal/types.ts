@@ -1,0 +1,38 @@
+﻿export const TOKENS = {
+  PEACH: '#FF6B4A',
+  PEACH_LIGHT: '#FF8A65',
+  CYAN: '#38BDF8',
+  EMERALD: '#10B981',
+  NAVY: '#060C1A',
+  GLASS_BG: 'rgba(255, 255, 255, 0.22)',
+  GLASS_BORDER: '1.5px solid rgba(255, 255, 255, 0.55)',
+  GLASS_PILL: 'rgba(255, 255, 255, 0.35)',
+  TEXT_WHITE: '#FFFFFF',
+  TEXT_MUTED: 'rgba(255, 255, 255, 0.85)',
+};
+
+export const TIMINGS = {
+  ACT1_START: 0,
+  ACT1_DUR: 855, // 28.51s
+
+  ACT2_START: 855,
+  ACT2_DUR: 1046, // 34.87s
+
+  ACT3_A_START: 1901,
+  ACT3_A_DUR: 1111, // 37.03s
+
+  ACT3_UNMUTED_START: 3012,
+  ACT3_UNMUTED_DUR: 215, // 7.17s
+
+  ACT4_START: 3227,
+  ACT4_DUR: 873, // 29.11s
+
+  ACT5_START: 4100,
+  ACT5_DUR: 688, // 22.94s
+
+  END_CARD_START: 4788,
+  END_CARD_DUR: 312, // 10.4s
+
+  TOTAL_DURATION: 5100, // 170.0s = 2m 50s
+  FPS: 30,
+};
