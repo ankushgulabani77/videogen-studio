@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Sync project assets and approved renders between the repo and Google Drive.
 
-Folder layout under VideoGen-Studio-Cloud (Google Drive):
-  - projects/     (1Dv0y4-Z9ALjFry3Gdf06Zl9a-YLHDFWD)
-  - brand-assets/ (1et2DGvqsDH9Eeg3DSWf8Juz7gl36OYkM)
-  - renders/      (1UQR5e6dVkzN0f284LPoALADuK-q9F1RD)
+Configure optional target folder IDs via environment variables (or .env):
+  - VIDEOGEN_DRIVE_ROOT_ID
+  - VIDEOGEN_DRIVE_PROJECTS_ID
+  - VIDEOGEN_DRIVE_BRAND_ID
+  - VIDEOGEN_DRIVE_RENDERS_ID
 """
 
 from __future__ import annotations
@@ -19,10 +20,18 @@ from pathlib import Path
 
 FOLDER_MIME = "application/vnd.google-apps.folder"
 
-DEFAULT_DRIVE_ROOT_ID = os.environ.get("VIDEOGEN_DRIVE_ROOT_ID", "18rqNxlhVVHFuqgNBQg57L9ldu22UA-dM")
-DEFAULT_PROJECTS_ID = os.environ.get("VIDEOGEN_DRIVE_PROJECTS_ID", "1Dv0y4-Z9ALjFry3Gdf06Zl9a-YLHDFWD")
-DEFAULT_BRAND_ID = os.environ.get("VIDEOGEN_DRIVE_BRAND_ID", "1et2DGvqsDH9Eeg3DSWf8Juz7gl36OYkM")
-DEFAULT_RENDERS_ID = os.environ.get("VIDEOGEN_DRIVE_RENDERS_ID", "1UQR5e6dVkzN0f284LPoALADuK-q9F1RD")
+DEFAULT_DRIVE_ROOT_ID = os.environ.get("VIDEOGEN_DRIVE_ROOT_ID", "")
+DEFAULT_PROJECTS_ID = os.environ.get("VIDEOGEN_DRIVE_PROJECTS_ID", "")
+DEFAULT_BRAND_ID = os.environ.get("VIDEOGEN_DRIVE_BRAND_ID", "")
+DEFAULT_RENDERS_ID = os.environ.get("VIDEOGEN_DRIVE_RENDERS_ID", "")
+
+
+def require_folder_id(folder_id: str, env_name: str) -> str:
+    if not folder_id:
+        raise RuntimeError(
+            f"{env_name} is not set. Configure your Google Drive folder ID in environment variables or skip optional Drive sync (local renders live in output/)."
+        )
+    return folder_id
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -144,14 +153,18 @@ def sync_dir_down(drive_folder_id: str, local_dir: Path, overwrite: bool = False
 
 
 def default_local_render_dir() -> Path:
-    """Return D:\\Generated_Videos on Windows, or ./output on Linux/macOS."""
-    if os.name == "nt":
+    """Return VIDEOGEN_EXPORT_DIR, D:\\Generated_Videos if present on Windows, or ./output."""
+    env_dir = os.environ.get("VIDEOGEN_EXPORT_DIR")
+    if env_dir:
+        return Path(env_dir).expanduser()
+    if os.name == "nt" and Path("D:/Generated_Videos").exists():
         return Path("D:/Generated_Videos")
     return REPO_ROOT / "output"
 
 
 def cmd_list_renders(_args: argparse.Namespace) -> int:
-    items = [i for i in list_folder(DEFAULT_RENDERS_ID) if i.get("mimeType") != FOLDER_MIME]
+    renders_id = require_folder_id(DEFAULT_RENDERS_ID, "VIDEOGEN_DRIVE_RENDERS_ID")
+    items = [i for i in list_folder(renders_id) if i.get("mimeType") != FOLDER_MIME]
     if not items:
         print("No renders found in Google Drive 'renders/' folder.")
         return 0
@@ -164,14 +177,16 @@ def cmd_list_renders(_args: argparse.Namespace) -> int:
 
 
 def cmd_upload_render(args: argparse.Namespace) -> int:
+    renders_id = require_folder_id(DEFAULT_RENDERS_ID, "VIDEOGEN_DRIVE_RENDERS_ID")
     file_path = Path(args.file).expanduser().resolve()
-    file_id = upload_or_update_file(file_path, DEFAULT_RENDERS_ID, skip_existing=False)
+    file_id = upload_or_update_file(file_path, renders_id, skip_existing=False)
     print(f"Uploaded render '{file_path.name}' to Drive renders/ (ID: {file_id}).")
     return 0
 
 
 def cmd_pull_render(args: argparse.Namespace) -> int:
-    items = [i for i in list_folder(DEFAULT_RENDERS_ID) if i.get("mimeType") != FOLDER_MIME]
+    renders_id = require_folder_id(DEFAULT_RENDERS_ID, "VIDEOGEN_DRIVE_RENDERS_ID")
+    items = [i for i in list_folder(renders_id) if i.get("mimeType") != FOLDER_MIME]
     if not items:
         print("No renders found in Drive 'renders/' folder.", file=sys.stderr)
         return 1
@@ -200,7 +215,8 @@ def cmd_pull_render(args: argparse.Namespace) -> int:
 
 
 def cmd_push_project(args: argparse.Namespace) -> int:
-    proj_id = ensure_folder(DEFAULT_PROJECTS_ID, args.project)
+    projects_id = require_folder_id(DEFAULT_PROJECTS_ID, "VIDEOGEN_DRIVE_PROJECTS_ID")
+    proj_id = ensure_folder(projects_id, args.project)
     uploaded = 0
 
     public_dir = REPO_ROOT / "public" / args.project
@@ -216,7 +232,7 @@ def cmd_push_project(args: argparse.Namespace) -> int:
 
     used_ledger = REPO_ROOT / "scratch" / "used_assets_master.txt"
     if used_ledger.is_file():
-        upload_or_update_file(used_ledger, DEFAULT_PROJECTS_ID, skip_existing=False)
+        upload_or_update_file(used_ledger, projects_id, skip_existing=False)
         uploaded += 1
 
     print(f"Pushed {uploaded} file(s) for project '{args.project}' to Drive.")
@@ -224,7 +240,8 @@ def cmd_push_project(args: argparse.Namespace) -> int:
 
 
 def cmd_pull_project(args: argparse.Namespace) -> int:
-    proj_item = find_child(DEFAULT_PROJECTS_ID, args.project, is_folder=True)
+    projects_id = require_folder_id(DEFAULT_PROJECTS_ID, "VIDEOGEN_DRIVE_PROJECTS_ID")
+    proj_item = find_child(projects_id, args.project, is_folder=True)
     if not proj_item:
         print(f"Project '{args.project}' not found in Drive projects/.", file=sys.stderr)
         return 1
@@ -239,7 +256,7 @@ def cmd_pull_project(args: argparse.Namespace) -> int:
         if scr_item:
             downloaded += sync_dir_down(scr_item["id"], REPO_ROOT / "scratch" / args.project, overwrite=args.overwrite)
 
-    used_ledger = find_child(DEFAULT_PROJECTS_ID, "used_assets_master.txt", is_folder=False)
+    used_ledger = find_child(projects_id, "used_assets_master.txt", is_folder=False)
     if used_ledger:
         ledger_dest = REPO_ROOT / "scratch" / "used_assets_master.txt"
         ledger_dest.parent.mkdir(parents=True, exist_ok=True)
@@ -261,10 +278,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_up_r.add_argument("file", help="Path to the rendered MP4 file")
     p_up_r.set_defaults(func=cmd_upload_render)
 
-    p_pull_r = sub.add_parser("pull-render", help="Download a finished render to local D:\\Generated_Videos")
+    p_pull_r = sub.add_parser("pull-render", help="Download a finished render to local output dir")
     p_pull_r.add_argument("name", nargs="?", help="Exact file name in Drive renders/")
     p_pull_r.add_argument("--latest", action="store_true", help="Download the most recently modified render")
-    p_pull_r.add_argument("--out-dir", help="Destination directory (default: D:\\Generated_Videos on Windows)")
+    p_pull_r.add_argument("--out-dir", help="Destination directory (default: VIDEOGEN_EXPORT_DIR or ./output)")
     p_pull_r.set_defaults(func=cmd_pull_render)
 
     p_push_p = sub.add_parser("push-project", help="Sync public/<project> (and optional scratch) up to Drive")

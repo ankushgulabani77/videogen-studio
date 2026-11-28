@@ -41,9 +41,9 @@ Load `scratch/used_assets_master.txt`, `scratch/<project>/copyright_audit.md`, m
 3. **Lean 6–9 Minute Pacing (`10,800 – 16,200` frames)**:
    - High information density beats 18-minute padding on small channels. Every beat must earn its second on screen.
 4. **Hook Subscribe Integration (Frame-Locked Sleek CTA)**:
-   - Include one unobtrusive `DREAMS UNTOLD` interactive subscribe pill in Beat 3/4 (~18–24s) ONLY after delivering the initial 8-second visual payoff. Never interrupt mid-sentence.
+   - Include one subtle circular channel-logo subscribe toast (`public/brand/<channel_logo>.png`, or skip/use user channel brand when running on a forked workspace) ONLY after delivering the initial 8-second visual payoff (e.g., Act 4 / outro). Never interrupt mid-sentence.
 5. **Pre-Publish High-CTR Packaging Pairing (`tools/title.py`)**:
-   - Titles strictly `<= 45` chars (`100/100` on `title.py`), paired with **3-word max** thumbnails featuring official brand icon + live UI/product visual + zero word overlap.
+   - Titles strictly `<= 45`–`55` chars (`100/100` on `python tools/title.py --title "..." --thumb "..."`), paired with **3-word max** thumbnails featuring official brand icon + live UI/product visual + zero word overlap.
 
 ---
 
@@ -95,5 +95,15 @@ Every asset used in `public/<project>/` MUST pass this audit and be logged in `s
 3. **Step 3 — Visual Frame & PTS Verification**: Run `ffmpeg` sample frame extraction + `read_file` visual check on EVERY clip (0 muted faces, 0 YouTuber re-uploads, 0 PTS errors, `+30f` headroom minimum) and cross-check `scratch/used_assets_master.txt`.
 4. **Step 4 — Script Options & Soundbite Mastering**: Master any unmuted soundbites (`Whisper` verified full sentence + 20f breath decay), draft **3–4 distinct Act 1 hook/script angles** + full Act 1 beat-by-beat VO script locked to verified files on disk, check `hookscore.py >= 80`, and **present script + asset plan to user for selection/approval**.
 5. **Step 5 — TTS Generation & Remotion Timeline**: Generate `-14 LUFS` `edge-tts` WAVs, update frame timings cleanly in `src/<project>/act1_data.ts` using `src/motion_master` + `<OffthreadVideo>`.
-6. **Step 6 — Pre-Render QA**: Run `npx tsc --noEmit`, extract `npx remotion still` key frames (Hook, Subscribe CTA, Typography, Soundbite start & end, UI sequences), verify visually via `read_file`, and start Studio preview (`npm run start`).
-7. **Step 7 — Render Gate**: Wait for explicit *"proceed to render"*, then export `output/<project>_final.mp4` in the cloud, audit exported MP4 (`ffprobe` + `ebur128`), upload to Google Drive `renders/` (`python scripts/cloud_drive_sync.py upload-render output/<project>_final.mp4`), pull to `D:\Generated_Videos\<project>_final.mp4` on local PC only when requested (`python scripts/cloud_drive_sync.py pull-render <project>_final.mp4`), and build 4 `100/100` `title.py` thumbnails & metadata.
+6. **Step 6 — Pre-Render QA**: Run `npx tsc --noEmit`, extract `npx remotion still` key frames (Hook, Subscribe CTA, Typography, Soundbite start & end, UI sequences), verify visually via `read_file`, and start Studio preview (`npm run studio`).
+7. **Step 7 — Render Gate**: Wait for explicit *"proceed to render"*, then export `output/<project>_final.mp4`, audit the exported MP4 (`ffprobe` + `ebur128`), optionally upload to Google Drive (`python scripts/cloud_drive_sync.py upload-render output/<project>_final.mp4`) if `VIDEOGEN_DRIVE_RENDERS_ID` is configured (or copy to `VIDEOGEN_EXPORT_DIR` / `D:\Generated_Videos\` when configured locally), and build 4 `100/100` `title.py` thumbnails & metadata under `output/<project>_youtube_metadata.txt`.
+
+---
+
+## 6. PROVEN SMOOTH MASTERWORKFLOW REFERENCE (DIRECT EXECUTION SPEC)
+
+When producing any AI/Tech breakdown under `/ankush`, follow `references/smooth_outlier_production_sop.md` directly (do not reinvent transitions, export caps, or packaging rules):
+- **Pre-Script Outlier Gate**: Pick **48h–10d high-urgency topics** (`3x–20x` views/subs on indie channels via `yt-dlp`).
+- **Smooth Cuts (`src/claude_os/ClaudeOSMaster.tsx` / `src/ag_editor/AgEditorMaster.tsx`)**: Use `XFADE_FRAMES = 9` (`Easing.out(Easing.cubic)` overlap crossfades, matte anti-flash backdrop, `1.014 -> 1.0` settle, `hudOpacity` & `14f` whoosh envelopes).
+- **Render & Audit (`scripts/render_ag_editor_master.mjs` / `render_claude_os_master.mjs`)**: Cross-platform `mini_public` directory links, `BT.709` `-bf 0 -g 30 -crf 18 +faststart`, verified with `ffprobe` + `ebur128` (`~-14.0` to `-15.0 LUFS`, true peak `<= -1.0 dBFS`) and extracted spot frames.
+- **Packaging (Pillow + `tools/title.py`)**: Contrast-first mobile-legible thumbnails zoomed at `2x` for zero watermarks/AI typos, exported as `< 2 MB` `1920x1080` progressive JPEGs (`00_*_GRID.jpg`), paired with `<= 55` char hybrid SEO+hook titles (`tools/title.py`) and `< 500` char verified tags in `output/<project>_youtube_metadata.txt` (optionally mirrored to `VIDEOGEN_EXPORT_DIR`).

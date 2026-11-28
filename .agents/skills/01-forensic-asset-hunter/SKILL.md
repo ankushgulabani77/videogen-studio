@@ -9,7 +9,7 @@ description: Forensic primary-source asset harvesting and visual auditing for Dr
 Never write an abstract script before physical footage exists on disk. An ungrounded script forces editors to scramble for generic stock footage, repeat clips, or mask talking heads. 
 
 All assets reside strictly in:
-`public/<project>/assets/footage/` (relative to repo root; synced to Google Drive `VideoGen-Studio-Cloud/projects/<project>/` in cloud mode)
+`public/<project>/assets/footage/` (relative to repo root; optional Google Drive sync via `scripts/cloud_drive_sync.py` when configured)
 
 ---
 

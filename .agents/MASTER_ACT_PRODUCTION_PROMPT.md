@@ -84,8 +84,8 @@ Every act builds on lessons learned from real production failures and Gemini Neo
 
 ---
 
-## 2. THE REA-VIDEO REVERSE-ENGINEERING & SOURCING ENGINE
-`rea-video` is our automated forensic pipeline tool located in `scratch/rea-video/`. It accelerates the extraction of documentary reference masters (e.g. Bloomberg Originals, WSJ, CNBC documentary specials):
+## 2. REFERENCE DOCUMENTARY EXTRACTION & SOURCING ENGINE
+Extract timing and structure from documentary reference masters using `yt-dlp`, `ffmpeg`, and Whisper cleanly into `scratch/<project>/`:
 
 1. **Reference Ingestion & Subtitle Extraction**:
    ```bash
@@ -95,7 +95,7 @@ Every act builds on lessons learned from real production failures and Gemini Neo
    yt-dlp -f "bestvideo[height<=1080]+bestaudio/best[height<=1080]" --download-sections "*<START>-<END>" -o "scratch/<project>_act_raw.webm" "<YOUTUBE_URL>"
    ```
 2. **Shot Boundary & Cadence Extraction**:
-   - Use `rea-video probe scratch/<project>_act_raw.webm` or OpenCV script to parse scene change timecodes.
+   - Use `ffmpeg -i scratch/<project>_act_raw.webm -vf "select='gt(scene,0.35)',showinfo" -f null -` or `tools/chapters.py` to parse scene changes and pacing intervals.
    - Enforce the **2.5s – 4.5s cut rhythm** seen in professional broadcast documentaries.
 3. **Primary Soundbite Lip-Sync Slicing**:
    - Locate executive speech using word-level timestamp cues from the `.vtt` file.

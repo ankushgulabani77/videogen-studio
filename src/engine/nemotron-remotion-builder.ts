@@ -21,9 +21,7 @@ import path from "path";
 import { DataCore } from "./manifest-types";
 
 const NVIDIA_BASE_URL = "https://integrate.api.nvidia.com/v1";
-const NVIDIA_API_KEY =
-  process.env.NVIDIA_API_KEY ||
-  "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";
+const NVIDIA_API_KEY = process.env.NVIDIA_API_KEY || "";
 const MODEL = "nvidia/nemotron-3-super-120b-a12b";
 
 export interface BuildResult {

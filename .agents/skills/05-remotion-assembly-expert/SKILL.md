@@ -67,12 +67,12 @@ Before declaring any act ready or proposing a review:
    ```
 2. Extract audit still frames across key visual moments:
    ```bash
-   npx remotion still GoogleAiEmpire out/audit_frame_100.jpg --frame=100
+   npx remotion still src/index.ts <CompositionId> output/audit_frame_100.jpg --frame=100
    ```
 3. Inspect the image with `read_file` to verify typography contrast, alignment, and lack of visual bugs.
 4. Launch the local Remotion preview studio so the user can review in the browser:
    ```bash
-   npm run start
+   npm run studio
    ```
 
 ---

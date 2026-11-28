@@ -10,8 +10,8 @@ import urllib.error
 from datetime import date
 from pathlib import Path
 
-PIXABAY_KEY = "56848895-59d71f250db89f3fcc6039dff"
-PEXELS_KEY  = "DHjWUED2XG0WKn2k70Lu2a9KJGVqbYblBdTdBLRVjZ2Re6vddQT5769i"
+PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
+PEXELS_KEY  = os.environ.get("PEXELS_API_KEY", "")
 TODAY       = date.today().isoformat()
 
 BASE_DIR = Path(__file__).parent.resolve()

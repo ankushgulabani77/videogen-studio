@@ -42,7 +42,7 @@ Every 90 seconds (2,700 frames @ 30 FPS), plant a new unanswered question or for
 ## 4. HOOK SCORING (FIRST 15 SECONDS)
 Before finalizing the cold open, evaluate the opening hook against the 5 retention criteria using `tools/hookscore.py`:
 ```bash
-python tools/hookscore.py "YOUR OPENING HOOK SCRIPT"
+python tools/hookscore.py --hook "YOUR OPENING HOOK SCRIPT"
 ```
 - **Passing Threshold**: Score must be **≥ 80/100**.
 - **The 8-Second Payoff**: Deliver visual proof of the hook promise within the first 8 seconds.

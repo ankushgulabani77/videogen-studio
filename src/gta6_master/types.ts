@@ -92,6 +92,11 @@ export interface GTA6SubShot {
   };
   subscribe_toast?: boolean;
   subscribe_outro?: boolean;
+  soundbite_quote?: {
+    speaker: string;
+    title: string;
+    quote: string;
+  };
 }
 
 export interface GTA6TimelineSegment {

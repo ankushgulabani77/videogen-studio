@@ -4,10 +4,10 @@ import json
 import urllib.request
 from pathlib import Path
 
-PEXELS_KEY = "DHjWUED2XG0WKn2k70Lu2a9KJGVqbYblBdTdBLRVjZ2Re6vddQT5769i"
-PIXABAY_KEY = "56848895-59d71f250db89f3fcc6039dff"
+PEXELS_KEY = os.environ.get("PEXELS_API_KEY", "")
+PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
 
-TARGET_DIR = Path(r"C:\Users\dell\Downloads\videogen-studio\dreams-untold-03-premium\assets\video")
+TARGET_DIR = Path(__file__).resolve().parent / "dreams-untold-03-premium" / "assets" / "video"
 TARGET_DIR.mkdir(parents=True, exist_ok=True)
 
 VIDEO_SPECS = [

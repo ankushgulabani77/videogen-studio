@@ -7,9 +7,9 @@ description: YouTube chapter generation, SEO metadata, 30 targeted tags, and ret
 
 ## 1. YOUTUBE CHAPTER VALIDATION (`chapters.py`)
 YouTube requires strict compliance for video chapters to render as clickable scrub-bar markers.
-Validate your timeline chapters before publishing:
+Validate your timeline chapters from a `.srt`, `.vtt`, or Whisper `.json` transcript before publishing:
 ```bash
-python tools/chapters.py --file chapters.txt
+python tools/chapters.py transcript.srt
 ```
 
 ### MANDATORY YOUTUBE CHAPTER RULES:
@@ -56,7 +56,7 @@ Provide 30 high-relevance tags categorized into:
 ## 3. RETENTION CURVE FORENSICS (`retention.py`)
 After publication, analyze YouTube Studio retention analytics using:
 ```bash
-python tools/retention.py --csv audience_retention.csv
+python tools/retention.py audience_retention.csv
 ```
 - **0:00 – 0:30 Cliff Check**: Target >70% viewer retention at the 30-second mark.
 - **Dip Identification**: Flag any drop-off >3% within a 15-second window to detect repetitive B-roll or slow pacing.

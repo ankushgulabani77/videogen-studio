@@ -3,21 +3,16 @@
 
 ---
 
-## 1. CLOUD-FIRST STORAGE & REPOSITORY MANDATE
-- **Portable Repository Root**: All code, scenes, skills, and Remotion scripts live in `<repo-root>` (`D:\videogen-studio` locally, or the cloud Remote Agent workspace in GitHub/cloud mode).
-- **Cloud-First Heavy Processing**: Run asset harvesting (`yt-dlp`), FFmpeg transcoding, Whisper, TTS, QA stills, and Remotion rendering in the cloud so the local PC is never overloaded and jobs run while the PC is shut down.
-- **Zero Heavy Assets on C: Drive or in Git**: Never commit or store raw footage, transcoded clips, rendered videos, `node_modules/`, or scratch files in Git or on `C:\`.
-- **Google Drive Cloud Sync (`VideoGen-Studio-Cloud`)**:
-  * Root (`VideoGen-Studio-Cloud`): `18rqNxlhVVHFuqgNBQg57L9ldu22UA-dM`
-  * Projects media (`projects/`): `1Dv0y4-Z9ALjFry3Gdf06Zl9a-YLHDFWD`
-  * Shared brand assets (`brand-assets/`): `1et2DGvqsDH9Eeg3DSWf8Juz7gl36OYkM`
-  * Approved renders (`renders/`): `1UQR5e6dVkzN0f284LPoALADuK-q9F1RD`
+## 1. PORTABLE WORKSPACE & OPTIONAL CLOUD SYNC
+- **Portable Repository Root**: All code, scenes, skills, and Remotion scripts live in `<repo-root>` (relative paths so the project runs identically on Windows, macOS, Linux, or cloud sandboxes).
+- **Zero Heavy Assets in Git or OS System Drive Bloat**: Never commit or store raw footage, transcoded clips, rendered videos, `node_modules/`, or scratch files in Git. Keep heavy temporary media in repo-relative `public/` and `scratch/` (both gitignored).
+- **Optional Google Drive Cloud Sync (`scripts/cloud_drive_sync.py`)**:
+  * Configured via environment variables (`VIDEOGEN_DRIVE_ROOT_ID`, `VIDEOGEN_DRIVE_PROJECTS_ID`, `VIDEOGEN_DRIVE_BRAND_ID`, `VIDEOGEN_DRIVE_RENDERS_ID`) when a user connects their own Drive CLI. Skip automatically when unset.
 - **Mandatory Asset Storage Paths (Repo-Relative)**:
   * Public footage: `public/<project>/assets/footage/`
   * Public audio: `public/<project>/assets/audio/`
   * Scratch & downloads: `scratch/<project>/`
-  * Cloud render staging: `output/<project>_final.mp4` (uploaded to Drive `renders/` on completion)
-  * Local PC final delivery (pulled only on user request): `D:\Generated_Videos\<project>_final.mp4`
+  * Default render output: `output/<project>_final.mp4` (and optionally copied to `VIDEOGEN_EXPORT_DIR` or `D:\Generated_Videos\` if configured/present locally)
 
 ---
 
@@ -132,8 +127,8 @@ Always import and use the pre-built motion components from `src/motion_master/pa
 ---
 
 ## 9. YOUTUBE UPLOAD PROTOCOL (STUDIO STANDARDS)
-- Render output strictly to `output/<project>_final.mp4` in the cloud, upload it to Google Drive `renders/` (`python scripts/cloud_drive_sync.py upload-render output/<project>_final.mp4`), and pull locally to `D:\Generated_Videos\<project>_final.mp4` only when saving to PC (`python scripts/cloud_drive_sync.py pull-render <project>_final.mp4`).
-- Generate 3 high-CTR title variations based on conflict/stakes (never patch notes).
+- Render output strictly to `output/<project>_final.mp4` (optionally upload via `python scripts/cloud_drive_sync.py upload-render output/<project>_final.mp4` when `VIDEOGEN_DRIVE_RENDERS_ID` is configured, or copy to `VIDEOGEN_EXPORT_DIR`).
+- Generate 3 high-CTR title variations based on conflict/stakes (`python tools/title.py --title "..." --thumb "..."`).
 - Draft complete YouTube metadata: description with chapter timestamps, 30 SEO tags, and thumbnail brief.
 - Pre-render visual audit: extract sample frame with `npx remotion still` and verify before rendering.
 
@@ -148,17 +143,17 @@ Always import and use the pre-built motion components from `src/motion_master/pa
 ---
 
 ## 11. UNIFIED PRODUCTION PIPELINE & CONSOLIDATED SKILL MATRIX
-Every video strictly follows the 7-step human documentary production pipeline. All skills and Python validation tools live permanently in `.agents/skills/` and `tools/` inside the repository (mirrored from `D:\youtube-skills-master` for cloud portability):
+Every video strictly follows the 7-step human documentary production pipeline. All skills and Python validation tools live permanently in `.agents/skills/` and `tools/` inside the repository:
 
 | Phase | Dedicated Master Skill | Folder / Skill Name | Core Tools & Enforced Standards |
 | :--- | :--- | :--- | :--- |
 | **1. Asset Hunting & Audit** | `forensic-asset-hunter` | `01-forensic-asset-hunter` | Inverted Assets-First pipeline. Official 1080p keynotes, silicon fabrication, terminal screen proof. `ffmpeg -vframes 1` sample frame inspection. **Zero muted talking heads**. Fast-decode CRF 18 All-Intra transcoding. |
 | **2. Soundbite Engineering** | `soundbite-mastering` | `02-soundbite-mastering` | Syllable 1 lock, untruncated sentence decay, uncropped 16:9 natural stage framing, **mandatory 18–24 frame natural breath pause**, and 48kHz WAV audio mastering. |
-| **3. Script & Retention** | `human-script-architect` | `03-human-script-architect` | Script written directly to physical assets. **The Literal Screen Sync Law** (spoken word = on-screen visual). 5–8 word spoken beats, contractions, zero corporate jargon. `hookscore.py` (≥80 threshold). `edge-tts` AndrewMultilingualNeural normalized to -14.0 LUFS. |
+| **3. Script & Retention** | `human-script-architect` | `03-human-script-architect` | Script written directly to physical assets. **The Literal Screen Sync Law** (spoken word = on-screen visual). 5–8 word spoken beats, contractions, zero corporate jargon. `python tools/hookscore.py --hook "..."` (≥80 threshold). `edge-tts` AndrewMultilingualNeural normalized to -14.0 LUFS. |
 | **4. Human Motion Graphics** | `human-motion-graphics` | `04-human-motion-graphics` | Pure `ankushskillmg` standard. **Zero container boxes**, zero floating UI cards, zero artificial camera shake. Direct-on-footage `#FFFFFF` typography with dual-tier drop shadow and max ONE `#EF4444` red punch word. 3D tactile paper documents. **Max 1.5s hold on still graphics**. |
 | **5. Remotion Assembly & QA** | `remotion-assembly-expert` | `05-remotion-assembly-expert` | Remotion 4 clean build with **`<OffthreadVideo>` ONLY**. Strict Mathematical Headroom Rule (clip frames >= sequence frames). Dynamic audio ducking matrix. Still frame visual audit (`npx remotion still`). **Strict Rule 10 Render Gate (zero auto-renders)**. |
-| **6. Packaging & Thumbnails** | `packaging-and-thumbnails` | `06-packaging-and-thumbnails` | Title-thumbnail cognitive pairing. `title.py` linter. 3 high-stakes conflict angles. Anti-AI thumbnail architecture (real physical subject, 2–4 punch words, extreme contrast, mobile-first legibility). |
-| **7. Publishing & Retention** | `publishing-and-retention` | `07-publishing-and-retention` | `chapters.py` YouTube validation (0:00 start, >=3 chapters, >=10s each). 30 targeted SEO tags. Post-publish `retention.py` curve diagnostics. |
+| **6. Packaging & Thumbnails** | `packaging-and-thumbnails` | `06-packaging-and-thumbnails` | Title-thumbnail cognitive pairing. `python tools/title.py --title "..." --thumb "..."` linter. 3 high-stakes conflict angles. Anti-AI thumbnail architecture (real physical subject, 2–4 punch words, extreme contrast, mobile-first legibility). |
+| **7. Publishing & Retention** | `publishing-and-retention` | `07-publishing-and-retention` | `python tools/chapters.py <transcript.srt>` YouTube validation (0:00 start, >=3 chapters, >=10s each). 30 targeted SEO tags. Post-publish `python tools/retention.py <retention.csv>` curve diagnostics. |
 
 ---
 
